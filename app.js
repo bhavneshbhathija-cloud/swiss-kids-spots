@@ -1984,12 +1984,12 @@ async function openDetails(spotId, options = {}) {
         }
     }
     const googleSearchUrl = `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${spot.lat},${spot.lng}`;
-    const safeSpotName = (spot.name || '').replace(/'/g, "\\'");
+    const safeSpotName = (spot.name || '').replace(/'/g, "\\'").replace(/"/g, '&quot;');
     const safeSpotImg = encodeURIComponent(spot.imageUrl || '');
     const addPhotoBtnHtml = `<button type="button" class="spot-detail-add-photo-btn" onclick="openPhotoUploadModal('${spot.id}')"><i class="fa-solid fa-camera"></i> Add Photo</button>`;
     const detailAttributionHtml = spot.imageSource 
-        ? `<div class="image-attribution detail-attribution" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.4rem;"><span>📷 ${spot.imageSource} <button type="button" class="spot-detail-report-link" onclick="openTakedownModal('${safeSpotName}', '${safeSpotImg}')"><i class="fa-solid fa-flag"></i> Report</button></span>${addPhotoBtnHtml}</div>` 
-        : `<div style="margin-top: 6px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.4rem;"><button type="button" class="spot-detail-report-link" style="margin-left: 0;" onclick="openTakedownModal('${safeSpotName}', '${safeSpotImg}')"><i class="fa-solid fa-flag"></i> Report photo</button>${addPhotoBtnHtml}</div>`;
+        ? `<div class="detail-attribution" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.4rem; pointer-events: auto;"><span>📷 ${spot.imageSource} <button type="button" class="spot-detail-report-link" onclick="openTakedownModal('${safeSpotName}', '${safeSpotImg}')"><i class="fa-solid fa-flag"></i> Report</button></span>${addPhotoBtnHtml}</div>` 
+        : `<div class="detail-attribution" style="margin-top: 6px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.4rem; pointer-events: auto;"><button type="button" class="spot-detail-report-link" style="margin-left: 0;" onclick="openTakedownModal('${safeSpotName}', '${safeSpotImg}')"><i class="fa-solid fa-flag"></i> Report photo</button>${addPhotoBtnHtml}</div>`;
 
     // Build SVG Elevation Profile chart for hiking routes
     let hikingDetailSectionsHtml = "";
@@ -3765,7 +3765,21 @@ async function handlePhotoUploadSubmit(e) {
             })
         });
         if (res.ok) {
-            alert(`Thank you, ${author}! Your photo(s) have been uploaded successfully.\n\nTo ensure quality for all families, photos are reviewed and approved by an administrator before appearing on the website.`);
+            // Provide immediate in-memory visual feedback on the current spot/hike
+            if (targetSpot && uploadedDataUrls.length > 0) {
+                if (!Array.isArray(targetSpot.images)) {
+                    targetSpot.images = targetSpot.imageUrl ? [targetSpot.imageUrl] : [];
+                }
+                for (let i = uploadedDataUrls.length - 1; i >= 0; i--) {
+                    if (!targetSpot.images.includes(uploadedDataUrls[i])) {
+                        targetSpot.images.unshift(uploadedDataUrls[i]);
+                    }
+                }
+                targetSpot.imageUrl = targetSpot.images[0];
+                const detailImg = document.getElementById("detail-main-img");
+                if (detailImg) detailImg.src = targetSpot.imageUrl;
+            }
+            alert(`Thank you, ${author}! Your photo(s) have been uploaded successfully.\n\nTo ensure quality for all families, photos are reviewed and approved by an administrator before appearing publicly.`);
         } else {
             alert("Could not complete upload. Please check your network connection and try again.");
         }
@@ -5703,7 +5717,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const adminModal = document.getElementById("admin-modal");
 
     // Modal Close triggers
-    document.querySelectorAll(".modal-close, #add-spot-cancel, #feedback-cancel, #cancel-upload-photo-btn, #close-upload-photo-modal, #close-admin-modal").forEach(btn => {
+    document.querySelectorAll(".modal-close, #add-spot-cancel, #feedback-cancel, #close-admin-modal").forEach(btn => {
         btn.addEventListener("click", () => {
             addSpotModal.style.display = "none";
             detailModal.style.display = "none";
@@ -5713,6 +5727,14 @@ document.addEventListener("DOMContentLoaded", () => {
             if (uploadPhotoModal) uploadPhotoModal.style.display = "none";
             if (adminModal) adminModal.style.display = "none";
             closeGroupRadarModal();
+        });
+    });
+
+    // Dedicated Close for Photo Upload Modal (returns user to current spot/hike detail modal)
+    document.querySelectorAll("#cancel-upload-photo-btn, #close-upload-photo-modal").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            if (uploadPhotoModal) uploadPhotoModal.style.display = "none";
         });
     });
 
