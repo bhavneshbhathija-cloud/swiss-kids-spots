@@ -456,7 +456,7 @@ function blogPostPage(slug, requestedLang) {
     </div>`;
   }
 
-  const locationLabel = isDe ? '📍 Standort &amp; ÖV:' : '📍 Location &amp; Transit:';
+  const locationLabel = isDe ? '📍 Standort &amp; Anreise:' : '📍 Location &amp; Getting There:';
   const tipLabel = isDe ? '💡 Familien-Tipp:' : '💡 Parent Tip:';
   const factSheetLabel = (isHike) => isDe ? (isHike ? 'Routen-Details' : 'Ausflugsziel-Details') : (isHike ? 'Route Fact Sheet' : 'Spot Fact Sheet');
 
