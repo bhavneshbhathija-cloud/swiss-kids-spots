@@ -1,4 +1,13 @@
 User-agent: *
 Allow: /
+Disallow: /api/admin/
+Disallow: /api/analytics/
+Disallow: /stats
+Disallow: /stats.html
+Disallow: /marketing.html
+Disallow: /analytics.json
+Disallow: /group_checkins.json
+Disallow: /feedback.json
+Disallow: /community_submissions.json
 
 Sitemap: https://swissforkids.ch/sitemap.xml

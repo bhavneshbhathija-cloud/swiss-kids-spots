@@ -2,6 +2,7 @@
 // Pages are built from the same JSON files the app uses. Each page links into the app via /?spot=ID or /?hike=ID.
 const fs = require('fs');
 const path = require('path');
+const { execFileSync } = require('child_process');
 const BLOG_POSTS = require('./blog_posts');
 
 const SITE = 'https://swissforkids.ch';
@@ -40,6 +41,21 @@ function uniqueSlug(base, used) {
 }
 function isGenericName(name) {
   return /^(playground|swimming pool|indoor play center|spielplatz|schwimmbad) (in|at) /i.test(name || '');
+}
+function gitLastMod(dir, relFile, fallbackDate) {
+  try {
+    const out = execFileSync('git', ['-C', dir, 'log', '-1', '--format=%cs', '--', relFile], {
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+      timeout: 1500
+    }).trim();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(out)) return out;
+  } catch (e) {}
+  return fallbackDate;
+}
+function fullImageUrl(u) {
+  if (!u) return undefined;
+  return u.startsWith('http') ? u : `${SITE}${u.startsWith('/') ? '' : '/'}${u}`;
 }
 
 function build() {
@@ -124,7 +140,19 @@ function build() {
     (hikesByCanton[hk.canton] ||= []).push(hk);
   }
 
-  state = { spots, spotById, curatedPages, sections, groups, hikes, hikeById, hikesByCanton, builtAt: new Date().toISOString().slice(0, 10) };
+  const spotsLastMod = gitLastMod(pub, 'base_spots.json', '2026-11-19');
+  const hikesLastMod = gitLastMod(pub, 'hikes.json', '2026-11-13');
+  const enDates = BLOG_POSTS.filter(p => p.lang !== 'de').map(p => p.updatedAt || p.publishedAt || '2026-11-23').sort();
+  const deDates = BLOG_POSTS.filter(p => p.lang === 'de').map(p => p.updatedAt || p.publishedAt || '2026-11-23').sort();
+  const latestEnBlogDate = enDates[enDates.length - 1] || '2026-12-01';
+  const latestDeBlogDate = deDates[deDates.length - 1] || '2026-12-01';
+  const latestBlogDate = [latestEnBlogDate, latestDeBlogDate].sort().pop() || '2026-12-01';
+
+  state = {
+    spots, spotById, curatedPages, sections, groups, hikes, hikeById, hikesByCanton,
+    spotsLastMod, hikesLastMod, latestEnBlogDate, latestDeBlogDate, latestBlogDate,
+    builtAt: latestBlogDate
+  };
 }
 
 // ---------- HTML ----------
@@ -205,7 +233,8 @@ a{color:#1b6fa8}.muted{color:var(--muted);font-size:.9rem}footer{color:var(--mut
   <a class="brand" href="/"><img src="/favicon.png" alt="SwissForKids Logo" width="38" height="38">SwissFor<span>Kids</span></a>
   <nav>
     <a href="/">Interactive Map</a>
-    <a href="/blog">Family Guides &amp; Blog</a>
+    <a href="/blog">Family Guides (EN)</a>
+    <a href="/de/blog">Ratgeber (DE)</a>
     <a href="/spielplaetze">Spielplätze</a>
     <a href="/schwimmbaeder">Badis &amp; Pools</a>
     <a href="/wandern">Family Hikes</a>
@@ -213,16 +242,17 @@ a{color:#1b6fa8}.muted{color:var(--muted);font-size:.9rem}footer{color:var(--mut
 </header>
 <main>${crumbs.length ? `<nav class="bc">${crumbs.map(c => `<a href="${c[1]}">${esc(c[0])}</a>`).join(' › ')}</nav>` : ''}
 <h1>${esc(h1)}</h1>${body}</main>
-<footer><a href="/blog">Family Blog &amp; Top 10 Guides</a> · <a href="/spielplaetze">Spielplätze</a> · <a href="/schwimmbaeder">Schwimmbäder</a> · <a href="/indoor-spielplaetze">Indoor-Spielplätze</a> · <a href="/wandern">Familienwanderungen</a> · <a href="/wandern/kinderwagen">Kinderwagen-Wanderungen</a> · <a href="/wandern/winter">Winterwanderungen</a> · <a href="/stats">📊 Stats</a></footer>
+<footer><a href="/blog">Family Blog &amp; Top 10 Guides</a> · <a href="/de/blog">Schweizer Familien-Ratgeber (DE)</a> · <a href="/spielplaetze">Spielplätze</a> · <a href="/schwimmbaeder">Schwimmbäder</a> · <a href="/indoor-spielplaetze">Indoor-Spielplätze</a> · <a href="/wandern">Familienwanderungen</a> · <a href="/wandern/kinderwagen">Kinderwagen-Wanderungen</a> · <a href="/wandern/winter">Winterwanderungen</a> · <a href="/stats" rel="nofollow">📊 Stats</a></footer>
 <script src="/analytics-client.js" defer></script>
 </body></html>`;
 }
-const appLink = (param, id, label) => `<p><a class="btn" href="/?${param}=${encodeURIComponent(id)}">${esc(label)}</a></p>`;
+const appLink = (param, id, label) => `<p><a class="btn" href="/?${param}=${encodeURIComponent(id)}" rel="nofollow">${esc(label)}</a></p>`;
 
 function spotLine(s) {
   const label = s.generic ? `${TYPE_DE[s.type] || 'Ort'} in ${s.city}` : s.name;
   const href = s.curated ? `/ausflug/${s.slug}` : `/?spot=${encodeURIComponent(s.id)}`;
-  return `<li><a href="${href}">${esc(label)}</a> <span class="muted">${esc(s.zip || '')} ${esc(s.city)}</span></li>`;
+  const rel = s.curated ? '' : ' rel="nofollow"';
+  return `<li><a href="${href}"${rel}>${esc(label)}</a> <span class="muted">${esc(s.zip || '')} ${esc(s.city)}</span></li>`;
 }
 function sortItems(items) {
   return items.slice().sort((a, b) => (b.curated - a.curated) || (a.generic - b.generic) || a.name.localeCompare(b.name, 'de'));
@@ -291,15 +321,37 @@ function curatedPage(slug) {
   const cn = CANTONS[s.canton], ks = slugify(cn);
   const facts = [['Ort', `${s.zip} ${s.city}`], ['Kanton', cn], s.fees && ['Eintritt', s.fees], s.hours && ['Öffnungszeiten', s.hours]].filter(Boolean)
     .map(([k, v]) => `<div><b>${esc(k)}</b>${esc(v)}</div>`).join('');
+  const heroImg = s.imageUrl && !s.imageUrl.includes('unsplash.com/photo-') ? s.imageUrl : '';
+  const attractionSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'TouristAttraction',
+    name: s.name,
+    description: s.description || `${def[1].singular} für Kinder und Familien in ${s.city} (${cn}).`,
+    url: `${SITE}/ausflug/${slug}`,
+    image: fullImageUrl(heroImg),
+    isAccessibleForFree: !s.fees || /free|gratis|kostenlos/i.test(s.fees),
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: s.address || undefined,
+      postalCode: String(s.zip || ''),
+      addressLocality: s.city,
+      addressRegion: cn,
+      addressCountry: 'CH'
+    },
+    geo: (s.lat != null && s.lng != null) ? { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lng } : undefined
+  };
   return page({
     title: `${s.name}, ${s.city} – ${TYPE_DE[s.type] || 'Ausflug'} für Kinder | SwissForKids`,
     description: `${s.name} in ${s.city}: ${(s.description || '').slice(0, 130)}`,
     canonical: `/ausflug/${slug}`, h1: `${s.name}, ${s.city}`,
+    ogImage: fullImageUrl(heroImg),
+    extraSchema: attractionSchema,
     breadcrumbs: [['Start', '/'], [def[1].title, `/${def[0]}`], [cn, `/${def[0]}/${ks}`], [s.name, `/ausflug/${slug}`]],
-    body: `<div class="facts">${facts}</div>${s.description ? `<div class="card"><p>${esc(s.description)}</p></div>` : ''}
+    body: `${heroImg ? `<p><img src="${esc(heroImg)}" alt="${esc(s.name)}" style="width:100%;max-height:360px;object-fit:cover;border-radius:12px" loading="lazy" referrerpolicy="no-referrer"></p>` : ''}
+<div class="facts">${facts}</div>${s.description ? `<div class="card"><p>${esc(s.description)}</p></div>` : ''}
 ${s.amenities.length ? `<p class="tags">${s.amenities.map(a => `<span>${esc(a)}</span>`).join('')}</p>` : ''}
 <p>Adresse: ${esc(s.address || '')}</p>${appLink('spot', s.id, 'Auf der Karte öffnen – mit Wetter & ÖV')}
-<p><a href="/${def[0]}/${ks}/${slugify(s.city)}">Weitere ${esc(def[1].title)} in ${esc(s.city)}</a></p>`
+<p><a href="/${def[0]}/${ks}/${slugify(s.city)}">Weitere ${esc(def[1].title)} in ${esc(s.city)}</a> · <a href="/${def[0]}/${ks}">Alle ${esc(def[1].title)} im Kanton ${esc(cn)}</a></p>`
   });
 }
 
@@ -331,15 +383,29 @@ function hikePage(slug) {
     ['Aufstieg / Abstieg', h.ascentM != null && `↑ ${h.ascentM} m / ↓ ${h.descentM} m`], ['Höhe', h.minEl != null && `${h.minEl}–${h.maxEl} m ü. M.`],
     ['Saison', h.season], ['Start', h.startStop], ['Ziel', h.endStop], ['Kinderwagen', h.stroller ? 'geeignet' : 'nicht empfohlen'],
     ['Winterwanderweg', h.winter ? 'ja' : null]].filter(x => x[1]).map(([k, v]) => `<div><b>${k}</b>${esc(v)}</div>`).join('');
+  const heroImg = h.imageUrl && !h.imageUrl.includes('unsplash.com/photo-') ? h.imageUrl : '';
+  const hikeSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'TouristAttraction',
+    name: h.name,
+    description: h.description,
+    url: `${SITE}/wandern/${slug}`,
+    image: fullImageUrl(heroImg),
+    address: { '@type': 'PostalAddress', addressLocality: h.city || h.startStop || undefined, addressRegion: cn, addressCountry: 'CH' },
+    geo: (h.lat != null && h.lng != null) ? { '@type': 'GeoCoordinates', latitude: h.lat, longitude: h.lng } : undefined
+  };
   return page({
     title: `${h.name} – Familienwanderung${h.winter ? ' & Winterwanderung' : ''} (${h.distanceKm} km) | SwissForKids`,
     description: `${h.name}: ${h.distanceKm} km, ${h.durationText}, ${h.difficulty}. ${h.description}`.slice(0, 155),
     canonical: `/wandern/${slug}`, h1: h.name,
+    ogImage: fullImageUrl(heroImg),
+    extraSchema: hikeSchema,
     breadcrumbs: [['Start', '/'], ['Wandern', '/wandern'], [cn, `/wandern/kanton/${slugify(cn)}`], [h.name, `/wandern/${slug}`]],
-    body: `<div class="facts">${f}</div><div class="card"><p>${esc(h.description)}</p></div>
+    body: `${heroImg ? `<p><img src="${esc(heroImg)}" alt="${esc(h.name)}" style="width:100%;max-height:360px;object-fit:cover;border-radius:12px" loading="lazy" referrerpolicy="no-referrer"></p>` : ''}
+<div class="facts">${f}</div><div class="card"><p>${esc(h.description)}</p></div>
 ${appLink('hike', h.id, 'Route, Höhenprofil & ÖV-Verbindung öffnen')}
 ${h.officialUrl ? `<p class="muted">Offizielle Routeninfo: <a href="${esc(h.officialUrl)}" rel="nofollow noopener">${esc(new URL(h.officialUrl).hostname)}</a></p>` : ''}
-<p><a href="/wandern/kanton/${slugify(cn)}">Weitere Familienwanderungen im Kanton ${esc(cn)}</a></p>`
+<p><a href="/wandern/kanton/${slugify(cn)}">Weitere Familienwanderungen im Kanton ${esc(cn)}</a> · <a href="/wandern">Alle Schweizer Familienwanderungen</a></p>`
   });
 }
 
@@ -475,6 +541,10 @@ function blogPostPage(slug, requestedLang) {
       ? (item.hikeId ? 'Wanderroute &amp; SBB' : (item.spotId ? 'Auf interaktiver Karte öffnen' : (item.actionLabel || 'Auf Karte ansehen')))
       : (item.hikeId ? 'Open Trail Map, Elevation &amp; SBB' : (item.spotId ? 'Open on Interactive Map &amp; Weather' : (item.actionLabel || 'Explore on Interactive Map')));
 
+    const mapRel = mapHref.startsWith('/?') ? ' rel="nofollow"' : '';
+    const imgLinkHref = seoHref || mapHref;
+    const imgLinkRel = (!seoHref && mapHref.startsWith('/?')) ? ' rel="nofollow"' : '';
+
     return `<article class="card" id="rank-${item.rank}">
       <div style="display:flex;align-items:center;margin-bottom:10px;flex-wrap:wrap;gap:6px">
         <span class="rank-badge">${item.rank}</span>
@@ -482,13 +552,13 @@ function blogPostPage(slug, requestedLang) {
         <span class="badge">${esc(item.badge)}</span>
       </div>
       <div class="spot-guide-card">
-        ${imgUrl ? `<a href="${mapHref}"><img class="spot-guide-img" src="${esc(imgUrl)}" alt="${esc(item.name)}" loading="lazy" referrerpolicy="no-referrer"></a>` : ''}
+        ${imgUrl ? `<a href="${imgLinkHref}"${imgLinkRel}><img class="spot-guide-img" src="${esc(imgUrl)}" alt="${esc(item.name)}" loading="lazy" referrerpolicy="no-referrer"></a>` : ''}
         <div>
           <p class="muted" style="margin:0 0 8px"><strong>${locationLabel}</strong> ${esc(item.location)}</p>
           <p style="margin:0 0 10px">${esc(item.summary)}</p>
           ${item.tip ? `<div class="tip-box"><strong>${tipLabel}</strong> ${esc(item.tip)}</div>` : ''}
           <div>
-            <a class="btn" href="${mapHref}">${primaryLabel}</a>
+            <a class="btn" href="${mapHref}"${mapRel}>${primaryLabel}</a>
             ${seoHref ? `<a class="btn-sec" href="${seoHref}">${factSheetLabel(isHike)}</a>` : ''}
           </div>
         </div>
@@ -515,7 +585,9 @@ function blogPostPage(slug, requestedLang) {
 
   const firstItem = post.items[0];
   const firstRef = firstItem && (firstItem.spotId ? state.spotById[firstItem.spotId] : (firstItem.hikeId ? state.hikeById[firstItem.hikeId] : null));
-  const ogImage = (firstItem && firstItem.imageUrl) || (firstRef && firstRef.imageUrl) || post.heroImage;
+  const rawOgImage = (firstItem && firstItem.imageUrl) || (firstRef && firstRef.imageUrl) || post.heroImage;
+  const ogImage = fullImageUrl(rawOgImage);
+  const postDate = post.updatedAt || post.publishedAt || state.latestBlogDate;
 
   const extraSchema = [
     {
@@ -524,7 +596,7 @@ function blogPostPage(slug, requestedLang) {
       headline: post.title,
       description: post.metaDescription,
       datePublished: post.publishedAt,
-      dateModified: state.builtAt,
+      dateModified: postDate,
       author: { '@type': 'Organization', name: 'SwissForKids', url: SITE },
       publisher: { '@type': 'Organization', name: 'SwissForKids', url: SITE },
       mainEntityOfPage: `${SITE}${canonical}`,
@@ -536,15 +608,18 @@ function blogPostPage(slug, requestedLang) {
       '@type': 'ItemList',
       name: post.title,
       numberOfItems: post.items.length,
-      itemListElement: post.items.map(it => ({
-        '@type': 'ListItem',
-        position: it.rank,
-        name: it.name,
-        description: it.summary,
-        url: it.hikeId
-          ? `${SITE}/?hike=${encodeURIComponent(it.hikeId)}`
-          : (it.spotId ? `${SITE}/?spot=${encodeURIComponent(it.spotId)}` : `${SITE}${canonical}#rank-${it.rank}`)
-      }))
+      itemListElement: post.items.map(it => {
+        const ref = it.hikeId ? state.hikeById[it.hikeId] : (it.spotId ? state.spotById[it.spotId] : null);
+        const seoUrl = ref && ref.slug ? (it.hikeId ? `${SITE}/wandern/${ref.slug}` : (ref.curated ? `${SITE}/ausflug/${ref.slug}` : null)) : null;
+        const cleanAction = (it.actionHref && !it.actionHref.startsWith('/?')) ? `${SITE}${it.actionHref}` : null;
+        return {
+          '@type': 'ListItem',
+          position: it.rank,
+          name: it.name,
+          description: it.summary,
+          url: seoUrl || cleanAction || `${SITE}${canonical}#rank-${it.rank}`
+        };
+      })
     }
   ];
 
@@ -564,7 +639,7 @@ function blogPostPage(slug, requestedLang) {
     breadcrumbs,
     body: `${langSwitcherHtml}
     <p class="subtitle">${esc(post.subtitle)}</p>
-    <p><span class="badge">${esc(post.category)}</span> <span class="muted">${isDe ? 'Aktualisiert' : 'Updated'} ${esc(state.builtAt)} &bull; ${esc(post.readTime)}</span></p>
+    <p><span class="badge">${esc(post.category)}</span> <span class="muted">${isDe ? 'Veröffentlicht' : 'Published'} ${esc(postDate)} &bull; ${esc(post.readTime)}</span></p>
     <div class="card"><p style="margin:0;font-size:1.03rem">${esc(post.intro)}</p></div>
     ${tableHtml}
     ${itemCards}
@@ -634,30 +709,76 @@ function render(pathname) {
   return null;
 }
 
-function sitemapUrls() {
-  const blogUrls = ['/blog'];
-  if (BLOG_POSTS.some(p => p.lang === 'de')) blogUrls.push('/de/blog');
-  for (const p of BLOG_POSTS) {
-    if (p.lang === 'de') blogUrls.push(`/de/blog/${p.slug}`);
-    else blogUrls.push(`/blog/${p.slug}`);
+function buildSitemapBuckets() {
+  const core = [
+    { loc: '/', lastmod: state.latestBlogDate },
+    { loc: '/blog', lastmod: state.latestEnBlogDate }
+  ];
+  if (BLOG_POSTS.some(p => p.lang === 'de')) {
+    core.push({ loc: '/de/blog', lastmod: state.latestDeBlogDate });
   }
-  const urls = ['/', ...blogUrls, '/wandern', '/wandern/kinderwagen', '/wandern/winter'];
+  for (const p of BLOG_POSTS) {
+    const loc = p.lang === 'de' ? `/de/blog/${p.slug}` : `/blog/${p.slug}`;
+    core.push({ loc, lastmod: p.updatedAt || p.publishedAt || state.latestBlogDate });
+  }
+  for (const sec of Object.keys(state.groups)) {
+    core.push({ loc: `/${sec}`, lastmod: state.spotsLastMod });
+  }
+  core.push(
+    { loc: '/wandern', lastmod: state.hikesLastMod },
+    { loc: '/wandern/kinderwagen', lastmod: state.hikesLastMod },
+    { loc: '/wandern/winter', lastmod: state.hikesLastMod }
+  );
+
+  const spots = [];
+  for (const slug of Object.keys(state.curatedPages)) {
+    spots.push({ loc: `/ausflug/${slug}`, lastmod: state.spotsLastMod });
+  }
   for (const [sec, g] of Object.entries(state.groups)) {
-    urls.push(`/${sec}`);
     for (const [kt, cities] of Object.entries(g)) {
       const ks = slugify(CANTONS[kt]);
-      if (Object.values(cities).reduce((t, a) => t + a.length, 0) >= MIN_ITEMS_TO_INDEX) urls.push(`/${sec}/${ks}`);
-      for (const [city, items] of Object.entries(cities)) if (items.length >= MIN_ITEMS_TO_INDEX) urls.push(`/${sec}/${ks}/${slugify(city)}`);
+      if (Object.values(cities).reduce((t, a) => t + a.length, 0) >= MIN_ITEMS_TO_INDEX) {
+        spots.push({ loc: `/${sec}/${ks}`, lastmod: state.spotsLastMod });
+      }
+      for (const [city, items] of Object.entries(cities)) {
+        if (items.length >= MIN_ITEMS_TO_INDEX) {
+          spots.push({ loc: `/${sec}/${ks}/${slugify(city)}`, lastmod: state.spotsLastMod });
+        }
+      }
     }
   }
-  for (const slug of Object.keys(state.curatedPages)) urls.push(`/ausflug/${slug}`);
-  for (const [kt, items] of Object.entries(state.hikesByCanton)) if (items.length >= MIN_ITEMS_TO_INDEX) urls.push(`/wandern/kanton/${slugify(CANTONS[kt] || kt)}`);
-  for (const slug of Object.keys(state.hikes)) urls.push(`/wandern/${slug}`);
-  return [...new Set(urls)];
+
+  const hikes = [];
+  for (const [kt, items] of Object.entries(state.hikesByCanton)) {
+    if (items.length >= MIN_ITEMS_TO_INDEX) {
+      hikes.push({ loc: `/wandern/kanton/${slugify(CANTONS[kt] || kt)}`, lastmod: state.hikesLastMod });
+    }
+  }
+  for (const slug of Object.keys(state.hikes)) {
+    hikes.push({ loc: `/wandern/${slug}`, lastmod: state.hikesLastMod });
+  }
+
+  const dedup = (arr) => {
+    const seen = new Set();
+    return arr.filter(x => !seen.has(x.loc) && seen.add(x.loc));
+  };
+  return { core: dedup(core), spots: dedup(spots), hikes: dedup(hikes) };
 }
-function sitemapXml() {
+
+function sitemapUrls() {
+  const b = buildSitemapBuckets();
+  return [...new Set([...b.core, ...b.spots, ...b.hikes].map(x => x.loc))];
+}
+function renderUrlsetXml(entries) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-    sitemapUrls().map(u => `<url><loc>${SITE}${encodeURI(u)}</loc><lastmod>${state.builtAt}</lastmod></url>`).join('\n') + '\n</urlset>\n';
+    entries.map(e => `<url><loc>${SITE}${encodeURI(e.loc)}</loc><lastmod>${e.lastmod}</lastmod></url>`).join('\n') + '\n</urlset>\n';
+}
+function renderSitemapIndexXml() {
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+    `<sitemap><loc>${SITE}/sitemap-core.xml</loc><lastmod>${state.latestBlogDate}</lastmod></sitemap>\n` +
+    `<sitemap><loc>${SITE}/sitemap-spots.xml</loc><lastmod>${state.spotsLastMod}</lastmod></sitemap>\n` +
+    `<sitemap><loc>${SITE}/sitemap-hikes.xml</loc><lastmod>${state.hikesLastMod}</lastmod></sitemap>\n` +
+    `</sitemapindex>\n`;
 }
 
 module.exports = {
@@ -667,9 +788,12 @@ module.exports = {
   // Returns true if the request was handled.
   handle(req, res, pathname) {
     if (!state || (req.method !== 'GET' && req.method !== 'HEAD')) return false;
-    if (pathname === '/sitemap.xml') {
+    if (pathname === '/sitemap.xml' || pathname === '/sitemap-core.xml' || pathname === '/sitemap-spots.xml' || pathname === '/sitemap-hikes.xml') {
+      const xml = pathname === '/sitemap.xml'
+        ? renderSitemapIndexXml()
+        : renderUrlsetXml(buildSitemapBuckets()[pathname === '/sitemap-core.xml' ? 'core' : (pathname === '/sitemap-spots.xml' ? 'spots' : 'hikes')]);
       res.writeHead(200, { 'Content-Type': 'application/xml; charset=utf-8', 'Cache-Control': 'public, max-age=3600' });
-      res.end(req.method === 'HEAD' ? undefined : sitemapXml());
+      res.end(req.method === 'HEAD' ? undefined : xml);
       return true;
     }
     if (pathname.startsWith('/api/') || /\.[a-z0-9]{2,5}$/i.test(pathname)) return false;
