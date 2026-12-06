@@ -422,8 +422,8 @@ async function loadSpots() {
     window.communityPhotosBySpotId = {};
     try {
         const [baseResponse, hikesResponse, eventsResponse, commResponse] = await Promise.all([
-            fetch("base_spots.json?v=17"),
-            fetch("hikes.json?v=17"),
+            fetch("base_spots.json?v=18"),
+            fetch("hikes.json?v=18"),
             fetch("/api/events?v=" + Date.now()).catch(() => fetch("events.json?v=" + Date.now())),
             fetch("/api/community/submissions?v=" + Date.now()).catch(() => null)
         ]);

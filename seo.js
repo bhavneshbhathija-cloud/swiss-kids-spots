@@ -211,8 +211,22 @@ nav.bc{font-size:.85rem;color:var(--muted);margin-bottom:8px}nav.bc a{color:var(
 .lang-pill:hover{background:#e2e8f0}
 .lang-pill.active{background:var(--acc);color:#fff}
 .rank-badge{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;margin-right:10px;flex-shrink:0}
-.spot-guide-card{display:grid;grid-template-columns:220px 1fr;gap:18px;align-items:start}
-.spot-guide-img{width:100%;height:165px;object-fit:cover;border-radius:10px;background:#eef3f5}
+.spot-guide-card{display:grid;grid-template-columns:260px 1fr;gap:18px;align-items:start}
+.spot-gallery{display:flex;flex-direction:column;gap:6px}
+.spot-main-wrap{position:relative;border-radius:10px;overflow:hidden;cursor:zoom-in;background:#eef3f5}
+.spot-guide-img{width:100%;height:180px;object-fit:cover;display:block;border-radius:10px;background:#eef3f5;transition:transform .2s ease}
+.spot-main-wrap:hover .spot-guide-img{transform:scale(1.02)}
+.spot-photo-badge{position:absolute;bottom:8px;right:8px;background:rgba(15,23,42,.78);color:#fff;font-size:.73rem;font-weight:700;padding:2px 8px;border-radius:999px;pointer-events:none;backdrop-filter:blur(4px)}
+.spot-thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.spot-thumb{width:100%;height:54px;object-fit:cover;border-radius:7px;cursor:pointer;opacity:.7;border:2px solid transparent;background:#eef3f5;transition:opacity .15s,border-color .15s}
+.spot-thumb:hover,.spot-thumb.active{opacity:1;border-color:var(--acc)}
+.sfk-lb{position:fixed;inset:0;background:rgba(15,23,42,.92);z-index:9999;display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px}
+.sfk-lb.open{display:flex}
+.sfk-lb img{max-width:92vw;max-height:80vh;object-fit:contain;border-radius:10px;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+.sfk-lb-bar{display:flex;align-items:center;gap:14px;margin-top:14px;color:#fff;font-weight:600;font-size:.92rem}
+.sfk-lb-btn{background:rgba(255,255,255,.16);color:#fff;border:none;border-radius:999px;padding:7px 16px;font-size:.95rem;font-weight:700;cursor:pointer}
+.sfk-lb-btn:hover{background:rgba(255,255,255,.28)}
+.sfk-lb-close{position:absolute;top:16px;right:20px;background:rgba(255,255,255,.16);color:#fff;border:none;width:40px;height:40px;border-radius:50%;font-size:1.3rem;cursor:pointer}
 .tip-box{background:#f0fdf4;border-left:4px solid var(--acc2);padding:10px 14px;border-radius:6px;font-size:.92rem;margin:10px 0}
 .blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:18px 0}
 .blog-card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .15s ease,box-shadow .15s ease}
@@ -243,6 +257,62 @@ a{color:#1b6fa8}.muted{color:var(--muted);font-size:.9rem}footer{color:var(--mut
 <main>${crumbs.length ? `<nav class="bc">${crumbs.map(c => `<a href="${c[1]}">${esc(c[0])}</a>`).join(' › ')}</nav>` : ''}
 <h1>${esc(h1)}</h1>${body}</main>
 <footer><a href="/blog">Family Blog &amp; Top 10 Guides</a> · <a href="/de/blog">Schweizer Familien-Ratgeber (DE)</a> · <a href="/spielplaetze">Spielplätze</a> · <a href="/schwimmbaeder">Schwimmbäder</a> · <a href="/indoor-spielplaetze">Indoor-Spielplätze</a> · <a href="/wandern">Familienwanderungen</a> · <a href="/wandern/kinderwagen">Kinderwagen-Wanderungen</a> · <a href="/wandern/winter">Winterwanderungen</a> · <a href="/stats" rel="nofollow">📊 Stats</a></footer>
+<div id="sfk-lb" class="sfk-lb" onclick="if(event.target===this)sfkLbClose()">
+  <button type="button" class="sfk-lb-close" onclick="sfkLbClose()" aria-label="Close">&times;</button>
+  <img id="sfk-lb-img" src="" alt="">
+  <div class="sfk-lb-bar">
+    <button type="button" class="sfk-lb-btn" onclick="sfkLbStep(-1)">&larr; Prev</button>
+    <span id="sfk-lb-cap"></span>
+    <button type="button" class="sfk-lb-btn" onclick="sfkLbStep(1)">Next &rarr;</button>
+  </div>
+</div>
+<script>
+(function(){
+  var curList=[], curIdx=0, curTitle='';
+  window.sfkPickThumb=function(el,idx){
+    var gal=el.closest('.spot-gallery');
+    if(!gal)return;
+    var main=gal.querySelector('.spot-guide-img');
+    var badge=gal.querySelector('.spot-photo-badge');
+    var list=JSON.parse(gal.getAttribute('data-imgs')||'[]');
+    if(main&&list[idx]){main.src=list[idx];gal.setAttribute('data-idx',String(idx));}
+    if(badge&&list.length>1){badge.textContent='📷 '+(idx+1)+' / '+list.length;}
+    gal.querySelectorAll('.spot-thumb').forEach(function(t,i){t.classList.toggle('active',i===idx);});
+  };
+  window.sfkOpenLb=function(wrap){
+    var gal=wrap.closest('.spot-gallery');
+    if(!gal)return;
+    curList=JSON.parse(gal.getAttribute('data-imgs')||'[]');
+    curIdx=parseInt(gal.getAttribute('data-idx')||'0',10)||0;
+    curTitle=gal.getAttribute('data-title')||'';
+    if(!curList.length)return;
+    sfkRenderLb();
+    document.getElementById('sfk-lb').classList.add('open');
+  };
+  function sfkRenderLb(){
+    var img=document.getElementById('sfk-lb-img');
+    var cap=document.getElementById('sfk-lb-cap');
+    if(img){img.src=curList[curIdx];img.alt=curTitle;}
+    if(cap){cap.textContent=curTitle+' ('+(curIdx+1)+' / '+curList.length+')';}
+  }
+  window.sfkLbStep=function(d){
+    if(!curList.length)return;
+    curIdx=(curIdx+d+curList.length)%curList.length;
+    sfkRenderLb();
+  };
+  window.sfkLbClose=function(){
+    var lb=document.getElementById('sfk-lb');
+    if(lb)lb.classList.remove('open');
+  };
+  document.addEventListener('keydown',function(e){
+    var lb=document.getElementById('sfk-lb');
+    if(!lb||!lb.classList.contains('open'))return;
+    if(e.key==='Escape')sfkLbClose();
+    if(e.key==='ArrowLeft')sfkLbStep(-1);
+    if(e.key==='ArrowRight')sfkLbStep(1);
+  });
+})();
+</script>
 <script src="/analytics-client.js" defer></script>
 </body></html>`;
 }
@@ -545,6 +615,20 @@ function blogPostPage(slug, requestedLang) {
     const imgLinkHref = seoHref || mapHref;
     const imgLinkRel = (!seoHref && mapHref.startsWith('/?')) ? ' rel="nofollow"' : '';
 
+    const imgs = (Array.isArray(item.images) && item.images.length > 0)
+      ? item.images
+      : (imgUrl ? [imgUrl] : []);
+    const primaryImg = imgs[0] || imgUrl;
+    const galleryBlock = primaryImg ? `<div class="spot-gallery" data-imgs="${esc(JSON.stringify(imgs))}" data-idx="0" data-title="${esc(item.name)}">
+          <div class="spot-main-wrap" onclick="sfkOpenLb(this)" title="${isDe ? 'Foto vergrössern' : 'Click to enlarge photos'}">
+            <img class="spot-guide-img" src="${esc(primaryImg)}" alt="${esc(item.name)}" loading="lazy" onerror="this.onerror=null;this.src='/favicon.png';this.style.objectFit='contain';this.style.padding='18px'">
+            ${imgs.length > 1 ? `<span class="spot-photo-badge">📷 1 / ${imgs.length}</span>` : ''}
+          </div>
+          ${imgs.length > 1 ? `<div class="spot-thumbs">${imgs.slice(0, 4).map((u, idx) =>
+            `<img class="spot-thumb${idx === 0 ? ' active' : ''}" src="${esc(u)}" alt="${esc(item.name)} ${idx + 1}" loading="lazy" onclick="sfkPickThumb(this,${idx})" onerror="this.style.display='none'">`
+          ).join('')}</div>` : ''}
+        </div>` : '';
+
     return `<article class="card" id="rank-${item.rank}">
       <div style="display:flex;align-items:center;margin-bottom:10px;flex-wrap:wrap;gap:6px">
         <span class="rank-badge">${item.rank}</span>
@@ -552,7 +636,7 @@ function blogPostPage(slug, requestedLang) {
         <span class="badge">${esc(item.badge)}</span>
       </div>
       <div class="spot-guide-card">
-        ${imgUrl ? `<a href="${imgLinkHref}"${imgLinkRel}><img class="spot-guide-img" src="${esc(imgUrl)}" alt="${esc(item.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/favicon.png';this.style.objectFit='contain';this.style.padding='18px'"></a>` : ''}
+        ${galleryBlock}
         <div>
           <p class="muted" style="margin:0 0 8px"><strong>${locationLabel}</strong> ${esc(item.location)}</p>
           <p style="margin:0 0 10px">${esc(item.summary)}</p>

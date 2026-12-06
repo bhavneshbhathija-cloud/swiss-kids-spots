@@ -106,11 +106,11 @@
     "schweizMobilUrlEn": "https://www.engelberg.ch/en/activities/hiking/summer-hiking/truebsee-circular-trail",
     "schweizMobilUrlDe": "https://www.engelberg.ch/aktivitaeten/wandern/sommerwandern/truebsee-rundweg",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_574_213_vor_Truebsee_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-custom-trubsee-lake-loop-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_574_213_vor_Truebsee_F_900x720.jpg",
-      "https://lh3.googleusercontent.com/grass-cs/AABkmLdTlrOfMLltoq1evLLFPIbSpB66tHiHy16bY4_QaY_rIZ0HxWZStsMSm_21HmHjz3vtD7Fs_9YaWqNOBaeBZIqj0BNzZv-VjLFet7VXdFCMjsxv4dOIMSSZl1VF-fAoC3zNz8auWJiF4qb9=s4800-w1200",
-      "https://lh3.googleusercontent.com/grass-cs/AABkmLd0TaNd3rXd14n6HbGBxQL41_XOPpnT08bmfIPi2Eq1yjiYOsMvjycuJuoBK0S5ssAfoCbG06vN5dKeEK3OfZ08r2t7ZWEBSpM-ha_W4EPM5u2cdqfW_3ynsLgZHeHcIYgd51Gf8JY1Ar0=s4800-w1200"
+      "/images/blogs/hike-hike-custom-trubsee-lake-loop-1.jpg",
+      "/images/blogs/hike-hike-custom-trubsee-lake-loop-2.jpg",
+      "/images/blogs/hike-hike-custom-trubsee-lake-loop-3.jpg"
     ],
     "imageSource": "Titlis Engelberg Tourismus",
     "imageCredit": "Titlis Bergbahnen / SchweizMobil",
@@ -336,10 +336,11 @@
     "schweizMobilUrlEn": "https://www.engelberg.ch/en/activities/hiking/summer-hiking/engelberg-untertruebsee-truebsee",
     "schweizMobilUrlDe": "https://www.engelberg.ch/aktivitaeten/wandern/sommerwandern/engelberg-untertruebsee-truebsee",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_574_213_vor_Truebsee_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-custom-engelberg-to-trubsee-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_574_213_vor_Truebsee_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_574_150_Hintern_Soeimboden_F_900x720.jpg"
+      "/images/blogs/hike-hike-custom-engelberg-to-trubsee-1.jpg",
+      "/images/blogs/hike-hike-custom-engelberg-to-trubsee-2.jpg",
+      "/images/blogs/hike-hike-custom-engelberg-to-trubsee-3.webp"
     ],
     "imageSource": "Titlis Engelberg Tourismus",
     "imageCredit": "Titlis Bergbahnen / SchweizMobil",
@@ -572,7 +573,9 @@
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en&E=9.4113&N=47.28465&zoom=8",
     "imageUrl": "/images/blogs/blog-hike-iconic-ebenalp-seealpsee-wasserauen.jpg",
     "images": [
-      "/images/blogs/blog-hike-iconic-ebenalp-seealpsee-wasserauen.jpg"
+      "/images/blogs/blog-hike-iconic-ebenalp-seealpsee-wasserauen.jpg",
+      "/images/blogs/hike-hike-iconic-ebenalp-seealpsee-wasseraue-2.jpg",
+      "/images/blogs/hike-hike-iconic-ebenalp-seealpsee-wasseraue-3.jpg"
     ],
     "imageSource": "© Appenzellerland Tourismus / Wikimedia Commons",
     "imageCredit": "© Appenzellerland Tourismus / Wikimedia Commons",
@@ -828,7 +831,9 @@
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en&E=8.05402&N=46.6601&zoom=8",
     "imageUrl": "/images/blogs/blog-hike-iconic-first-bachalpsee-grindelwald.jpg",
     "images": [
-      "/images/blogs/blog-hike-iconic-first-bachalpsee-grindelwald.jpg"
+      "/images/blogs/blog-hike-iconic-first-bachalpsee-grindelwald.jpg",
+      "/images/blogs/hike-hike-iconic-first-bachalpsee-grindelwal-2.jpg",
+      "/images/blogs/hike-hike-iconic-first-bachalpsee-grindelwal-3.jpg"
     ],
     "imageSource": "© Jungfrau Region / Wikimedia Commons",
     "imageCredit": "© Jungfrau Region / Wikimedia Commons",
@@ -1093,7 +1098,9 @@
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en&E=7.94109&N=46.61327&zoom=8",
     "imageUrl": "/images/blogs/blog-hike-iconic-maennlichen-kleine-scheidegg-panoramaw.jpg",
     "images": [
-      "/images/blogs/blog-hike-iconic-maennlichen-kleine-scheidegg-panoramaw.jpg"
+      "/images/blogs/blog-hike-iconic-maennlichen-kleine-scheidegg-panoramaw.jpg",
+      "/images/blogs/hike-hike-iconic-maennlichen-kleine-scheideg-2.jpg",
+      "/images/blogs/hike-hike-iconic-maennlichen-kleine-scheideg-3.jpg"
     ],
     "imageSource": "© Jungfrau Railways / SchweizMobil",
     "imageCredit": "© Jungfrau Railways / SchweizMobil",
@@ -1346,7 +1353,9 @@
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en&E=7.76532&N=45.98443&zoom=8",
     "imageUrl": "/images/blogs/blog-hike-iconic-rotenboden-riffelsee-riffelberg-zermat.jpg",
     "images": [
-      "/images/blogs/blog-hike-iconic-rotenboden-riffelsee-riffelberg-zermat.jpg"
+      "/images/blogs/blog-hike-iconic-rotenboden-riffelsee-riffelberg-zermat.jpg",
+      "/images/blogs/hike-hike-iconic-rotenboden-riffelsee-riffel-2.jpg",
+      "/images/blogs/hike-hike-iconic-rotenboden-riffelsee-riffel-3.jpg"
     ],
     "imageSource": "© Zermatt Tourismus / Gornergrat Bahn",
     "imageCredit": "© Zermatt Tourismus / Gornergrat Bahn",
@@ -1853,7 +1862,9 @@
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en&E=8.3204&N=46.61434&zoom=8",
     "imageUrl": "/images/blogs/blog-hike-iconic-gelmersee-rundwanderung-grimsel.jpg",
     "images": [
-      "/images/blogs/blog-hike-iconic-gelmersee-rundwanderung-grimsel.jpg"
+      "/images/blogs/blog-hike-iconic-gelmersee-rundwanderung-grimsel.jpg",
+      "/images/blogs/hike-hike-iconic-gelmersee-rundwanderung-gri-2.jpg",
+      "/images/blogs/hike-hike-iconic-gelmersee-rundwanderung-gri-3.jpg"
     ],
     "imageSource": "© Grimselwelt / KWO / Wikimedia Commons",
     "imageCredit": "© Grimselwelt / KWO / Wikimedia Commons",
@@ -2119,12 +2130,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/tour/163368",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/tour/163368",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en&E=7.90248&N=46.54546&zoom=8",
-    "imageUrl": "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "/images/blogs/hike-hike-iconic-lauterbrunnen-stechelberg-w-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=1200&q=80",
-      "https://lh3.googleusercontent.com/grass-cs/AABkmLc067hH4SLmrXOSzR509xyNap4FaLHEvNy3erCk_NCZ7FZAdHksxhlAeHQLBJ8DDXeUiNNbowvn-3VxIJv-AFXZUcoXTe08gAjbui3JKvDMGCPrnx6X6TyZHNrOOWKbxv1rgW_Q=s4800-w1200",
-      "https://lh3.googleusercontent.com/grass-cs/AABkmLcIWPsWs_C_KOox55TJ4-uxkOpI8gD4wCpU6otT77Cfx10ox0A1ghWCJIcnbrYOjki5NXsqlUvCzxjdTEXR4Pz-SY3O4WNo_p8CngdZSqIPEnYnsLpNGzuQNhpUii7lIWOvFCnfEQ=s4800-w1080",
-      "https://lh3.googleusercontent.com/grass-cs/AABkmLdRKx8H6ucYAOek63EnEY8QXa6Ps6j8cSQUTXPh7Y6__fan7QhpGl9xonlMNWWb95TnqYnu17DRawN0JJ-ZOkFZPR2Lzc3a5EoEvqkdHVK7BJhuY2a12p92IbZS_Q88cDcTjihV1A=s4800-w1200"
+      "/images/blogs/hike-hike-iconic-lauterbrunnen-stechelberg-w-1.jpg",
+      "/images/blogs/hike-hike-iconic-lauterbrunnen-stechelberg-w-2.jpg",
+      "/images/blogs/hike-hike-iconic-lauterbrunnen-stechelberg-w-3.jpg"
     ],
     "imageSource": "© Jungfrau Region / Lauterbrunnen Tourismus",
     "imageCredit": "© Jungfrau Region / Lauterbrunnen Tourismus",
@@ -2381,7 +2391,9 @@
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en&E=8.18406&N=46.72754&zoom=8",
     "imageUrl": "/images/blogs/blog-hike-iconic-aareschlucht-gorge-meiringen.jpg",
     "images": [
-      "/images/blogs/blog-hike-iconic-aareschlucht-gorge-meiringen.jpg"
+      "/images/blogs/blog-hike-iconic-aareschlucht-gorge-meiringen.jpg",
+      "/images/blogs/hike-hike-iconic-aareschlucht-gorge-meiringe-2.jpg",
+      "/images/blogs/hike-hike-iconic-aareschlucht-gorge-meiringe-3.jpg"
     ],
     "imageSource": "© Aareschlucht AG / Haslital Tourismus",
     "imageCredit": "© Aareschlucht AG / Haslital Tourismus",
@@ -2646,7 +2658,9 @@
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en&E=7.90769&N=46.74443&zoom=8",
     "imageUrl": "/images/blogs/blog-hike-iconic-augstmatthorn-ibex-ridge-lombachalp.jpg",
     "images": [
-      "/images/blogs/blog-hike-iconic-augstmatthorn-ibex-ridge-lombachalp.jpg"
+      "/images/blogs/blog-hike-iconic-augstmatthorn-ibex-ridge-lombachalp.jpg",
+      "/images/blogs/hike-hike-iconic-augstmatthorn-ibex-ridge-lo-2.jpg",
+      "/images/blogs/hike-hike-iconic-augstmatthorn-ibex-ridge-lo-3.jpg"
     ],
     "imageSource": "© Interlaken Tourismus / Wikimedia Commons",
     "imageCredit": "© Interlaken Tourismus / Wikimedia Commons",
@@ -2865,16 +2879,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-1/stage-13",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-1/etappe-13",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en&E=2622000&N=1150200&zoom=8",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WL_001_13_IMG_1419_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-oeschinensee-panorama-loop-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WL_001_13_IMG_1419_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_001_13_IMG_1407_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_001_13_IMG_1410_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_001_13_IMG_1424_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_001_13_IMG_1428_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_001_13_IMG_1445_R_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_001_13_IMG_1398_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_001_13_IMG_1448_g.jpg"
+      "/images/blogs/hike-hike-sm-oeschinensee-panorama-loop-1.jpg",
+      "/images/blogs/hike-hike-sm-oeschinensee-panorama-loop-2.jpg",
+      "/images/blogs/hike-hike-sm-oeschinensee-panorama-loop-3.jpg"
     ],
     "imageSource": "© Fabian Béboux / SchweizMobil",
     "imageCredit": "© Fabian Béboux / SchweizMobil",
@@ -3415,16 +3424,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-146",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-146",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_146_hf_IMG_4141_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-146-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_146_hf_IMG_4141_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_146_hf_IMG_4147_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_146_hf_IMG_4188_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_146_hf_IMG_4202_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_146_hf_IMG_4132_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_146_hf_IMG_4149_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_146_hf_IMG_4159_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_146_hf_IMG_4169_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-146-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-146-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-146-0-3.jpg"
     ],
     "imageSource": "© Fabian Béboux / SchweizMobil",
     "imageCredit": "© Fabian Béboux / SchweizMobil",
@@ -12741,16 +12745,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-558",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-558",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_558_00_08_Rigiwildmannli_900x720.JPG",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-558-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_558_00_08_Rigiwildmannli_900x720.JPG",
-      "https://images.schweizmobil.ch/image/WL_558_00_09_Chaenzeli_Aussichtsplattform_900x720.JPG",
-      "https://images.schweizmobil.ch/image/WL_558_Aussicht_Kaenzeli_Rigi_T_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_558_Aussicht_Rigi_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_558_cp308350080705_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_558_00_02_Gondel_900x720.JPG",
-      "https://images.schweizmobil.ch/image/WL_558_00_04_Eingang_Felsenkapelle_900x720.JPG",
-      "https://images.schweizmobil.ch/image/WL_558_00_05_Felsenkapelle_900x720.JPG"
+      "/images/blogs/hike-hike-sm-hike-558-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-558-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-558-0-3.jpg"
     ],
     "imageSource": "© SchweizMobil / SchweizMobil",
     "imageCredit": "© SchweizMobil / SchweizMobil",
@@ -13325,16 +13324,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-560",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-560",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_560_hf_IMG_5974_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-560-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_560_hf_IMG_5974_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_560_hf_IMG_5999_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_560_hf_IMG_6023_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_560_hf_IMG_6031_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_560_hf_IMG_5967_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_560_hf_IMG_5977_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_560_hf_IMG_5992_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_560_hf_IMG_6010_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-560-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-560-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-560-0-3.jpg"
     ],
     "imageSource": "© Fabian Béboux / SchweizMobil",
     "imageCredit": "© Fabian Béboux / SchweizMobil",
@@ -15588,16 +15582,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-649",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-649",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_649_hf_014_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-649-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_649_hf_014_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_649_hf_026_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_649_hf_068_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_649_hf_078_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_649_hf_002_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_649_hf_019_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_649_hf_029_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_649_hf_046_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-649-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-649-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-649-0-3.jpg"
     ],
     "imageSource": "© Vreni Braun / SchweizMobil",
     "imageCredit": "© Vreni Braun / SchweizMobil",
@@ -16410,16 +16399,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-653",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-653",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_653_00_05_ascona_schiffstation.JPG",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-653-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_653_00_05_ascona_schiffstation.JPG",
-      "https://images.schweizmobil.ch/image/WL_653_00_09_ascona_quai.JPG",
-      "https://images.schweizmobil.ch/image/WL_653_00_12_ascona_quai.JPG",
-      "https://images.schweizmobil.ch/image/WL_653_00_16_ascona_see.JPG",
-      "https://images.schweizmobil.ch/image/WL_653_00_19_ascona_strand.JPG",
-      "https://images.schweizmobil.ch/image/WL_653_00_20_ascona_hafen.JPG",
-      "https://images.schweizmobil.ch/image/WL_653_00_29_ascona_quai.JPG",
-      "https://images.schweizmobil.ch/image-big/WL_653_HFW_28_ascona_quai_g.jpg"
+      "/images/blogs/hike-hike-sm-hike-653-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-653-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-653-0-3.jpg"
     ],
     "imageSource": "© SchweizMobil / SchweizMobil",
     "imageCredit": "© SchweizMobil / SchweizMobil",
@@ -16706,16 +16690,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-704",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-704",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_704_hf_IMG_0285_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-704-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_704_hf_IMG_0285_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_704_hf_IMG_0340_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_704_hf_IMG_0316_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_704_hf_IMG_0310_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_704_hf_IMG_0275_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_704_hf_IMG_0299_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_704_hf_IMG_0331_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_704_hf_IMG_0324_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-704-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-704-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-704-0-3.jpg"
     ],
     "imageSource": "© Fabian Béboux / SchweizMobil",
     "imageCredit": "© Fabian Béboux / SchweizMobil",
@@ -16980,16 +16959,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-705",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-705",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WL_705_hf_IMG_4913_F_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-705-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WL_705_hf_IMG_4913_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_705_hf_IMG_4871_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_705_hf_IMG_5021_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_705_hf_IMG_5038_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_705_hf_IMG_4933_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_705_hf_IMG_4911_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_705_hf_IMG_4895_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_705_hf_IMG_4874_g.jpg"
+      "/images/blogs/hike-hike-sm-hike-705-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-705-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-705-0-3.jpg"
     ],
     "imageSource": "© Fabian Béboux / SchweizMobil",
     "imageCredit": "© Fabian Béboux / SchweizMobil",
@@ -18956,16 +18930,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-848",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-848",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WL_848_HFW_23_rigi_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-848-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WL_848_HFW_23_rigi_g.jpg",
-      "https://images.schweizmobil.ch/image/WL_848_00_39_rigi_900x720.JPG",
-      "https://images.schweizmobil.ch/image/WL_848_00_47_rigi_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_848_00_20_rigi_haupt_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_848_00_30_rigi_900x720.JPG",
-      "https://images.schweizmobil.ch/image/WL_848_00_56_rigi_900x720.JPG",
-      "https://images.schweizmobil.ch/image/WL_848_00_38_rigi_900x720.JPG",
-      "https://images.schweizmobil.ch/image/WL_848_rigi_feuerstelle_900x720.JPG"
+      "/images/blogs/hike-hike-sm-hike-848-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-848-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-848-0-3.jpg"
     ],
     "imageSource": "© SchweizMobil / SchweizMobil",
     "imageCredit": "© SchweizMobil / SchweizMobil",
@@ -22441,16 +22410,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-896",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-896",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_896_P1110387_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-896-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_896_P1110387_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_896_P1110413_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_896_P1110437_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_896_P1110442_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_896_P1110375_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_896_P1110386_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_896_P1110397_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_896_P1110410_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-896-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-896-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-896-0-3.jpg"
     ],
     "imageSource": "© SchweizMobil / SchweizMobil",
     "imageCredit": "© SchweizMobil / SchweizMobil",
@@ -30433,16 +30397,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-113",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-113",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WL_113_DSC3499_F_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-113-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WL_113_DSC3499_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_113_DSC3533_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_113_DSC3593_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_113_DSC3624_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_113_DSC3436_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_113_DSC3475_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_113_DSC3508_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_113_DSC3544_g.jpg"
+      "/images/blogs/hike-hike-sm-hike-113-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-113-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-113-0-3.jpg"
     ],
     "imageSource": "© Claudine Sydler / SchweizMobil",
     "imageCredit": "© Claudine Sydler / SchweizMobil",
@@ -31803,16 +31762,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-121",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-121",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_121_IMG_6915_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-121-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_121_IMG_6915_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_121_IMG_6790_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_121_IMG_6702_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_121_IMG_6681_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_121_IMG_6575_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_121_IMG_6954_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_121_IMG_6874_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_121_IMG_6823_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-121-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-121-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-121-0-3.jpg"
     ],
     "imageSource": "© Charlotte Burren / SchweizMobil",
     "imageCredit": "© Charlotte Burren / SchweizMobil",
@@ -37030,16 +36984,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-160",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-160",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WL_160_MG_2278_F_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-160-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WL_160_MG_2278_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_160_MG_2513_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_160_MG_2672_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_160_MG_2787_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_160_MG_2165_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_160_MG_2363_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_160_MG_2425_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_160_MG_2507_g.jpg"
+      "/images/blogs/hike-hike-sm-hike-160-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-160-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-160-0-3.jpg"
     ],
     "imageSource": "© Jerome Darbellay; parrain photos de SuisseMobile / SchweizMobil",
     "imageCredit": "© Jerome Darbellay; parrain photos de SuisseMobile / SchweizMobil",
@@ -38936,16 +38885,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-186",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-186",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_186_DSCF6706_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-186-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_186_DSCF6706_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_186_DSCF6608_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_186_DSCF6533_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_186_DSCF6433_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_186_DSCF6741_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_186_DSCF6621_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_186_DSCF6567_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_186_DSCF6485_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-186-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-186-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-186-0-3.jpg"
     ],
     "imageSource": "© Roman Hofmann / SchweizMobil",
     "imageCredit": "© Roman Hofmann / SchweizMobil",
@@ -40001,16 +39945,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-191",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-191",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_191_023_Buerchner_Alp_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-191-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_191_023_Buerchner_Alp_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_191_061_nach_Breitmatte_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_191_099_Bonigersee_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_191_108_Stand_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_191_004_Chalte_Brunne_Moosalpe_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_191_028_Restaurant_Panorama_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_191_054_Breitmatte_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_191_069_vor_Breitmattusee_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-191-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-191-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-191-0-3.jpg"
     ],
     "imageSource": "© René Michel / SchweizMobil",
     "imageCredit": "© René Michel / SchweizMobil",
@@ -48923,16 +48862,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-286",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-286",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_286_DSC2155_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-286-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_286_DSC2155_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_286_DSC2224_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_286_DSC2322_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_286_DSC2345_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_286_DSC2374_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_286_DSC2164_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_286_DSC2213_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_286_DSC2250_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-286-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-286-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-286-0-3.jpg"
     ],
     "imageSource": "© Claudine Sydler / SchweizMobil",
     "imageCredit": "© Claudine Sydler / SchweizMobil",
@@ -49739,16 +49673,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-289",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-289",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_289_037_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-289-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_289_037_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_289_039_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_289_103_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_289_126_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_289_002_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_289_022_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_289_056_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_289_071_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-289-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-289-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-289-0-3.jpg"
     ],
     "imageSource": "© Vreni Braun / SchweizMobil",
     "imageCredit": "© Vreni Braun / SchweizMobil",
@@ -50275,16 +50204,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-307",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-307",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_307_067_vor_Chrine_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-307-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_307_067_vor_Chrine_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_307_079_Chrine_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_307_141_Louwenensee_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_307_137_Louwenensee_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_307_002_Hoehi_Wispile_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_307_033_Vorderi_Hoehi_Wispile_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_307_069_vor_Chrine_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_307_098_nach_Soderegg_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-307-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-307-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-307-0-3.jpg"
     ],
     "imageSource": "© René Michel / SchweizMobil",
     "imageCredit": "© René Michel / SchweizMobil",
@@ -54300,16 +54224,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-351",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-351",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_351_045_Bletschenalp_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-351-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_351_045_Bletschenalp_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_351_067_Bletschenalp_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_351_090_nach_Oberberg_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_351_115_Allmidhubel_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_351_003_nach_Gruetschalp_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_351_029_nach_Steinerseggen_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_351_047_Bletschenalp_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_351_066_Bletschenalp_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-351-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-351-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-351-0-3.jpg"
     ],
     "imageSource": "© René Michel / SchweizMobil",
     "imageCredit": "© René Michel / SchweizMobil",
@@ -54826,16 +54745,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-353",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-353",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_353_043_nach_Wart_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-353-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_353_043_nach_Wart_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_353_045_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_353_088_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_353_093_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_353_001_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_353_020_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_353_038_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_353_072_Wandflie_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-353-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-353-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-353-0-3.jpg"
     ],
     "imageSource": "© René Michel / SchweizMobil",
     "imageCredit": "© René Michel / SchweizMobil",
@@ -65007,16 +64921,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-573",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-573",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WL_573_215_Brunnihuette_F_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-573-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WL_573_215_Brunnihuette_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_573_095_vor_Walengraeben_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_573_062_vor_Oberfeld_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_573_036_Unter_Maelchbsetzi_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_573_241_Ristis_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_573_216_Brunnihuette_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_573_172_Ober_Stoffelberg_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_573_129_Oberboden_g.jpg"
+      "/images/blogs/hike-hike-sm-hike-573-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-573-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-573-0-3.jpg"
     ],
     "imageSource": "© René Michel / SchweizMobil",
     "imageCredit": "© René Michel / SchweizMobil",
@@ -65303,16 +65212,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-574",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-574",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_574_030_vor_Tannenesee_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-574-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_574_030_vor_Tannenesee_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_574_072_vor_Geissplatz_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_574_150_Hintern_Soeimboden_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_574_213_vor_Truebsee_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_574_001_vor_Melchsee_Frutt_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_574_041_Tannensee_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_574_077_vor_Geissplatz_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_574_101_Engstlensee_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-574-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-574-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-574-0-3.jpg"
     ],
     "imageSource": "© René Michel / SchweizMobil",
     "imageCredit": "© René Michel / SchweizMobil",
@@ -66349,16 +66253,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-588",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-588",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WL_588_015_vor_Im_Gries_F_g.jpg",
+    "imageUrl": "/images/driving/drive_summer_4_klausenpass.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WL_588_015_vor_Im_Gries_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_588_040_Im_Gries_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_588_194_nach_Gemsfirenhuettli_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_588_199_vor_Fisetenpass_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_588_001_Klausenpass_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_588_022_vor_Im_Gries_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_588_058_Gletscherseeli_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_588_083_nach_Im_Gries_g.jpg"
+      "/images/driving/drive_summer_4_klausenpass.jpg",
+      "/images/blogs/hike-hike-sm-hike-588-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-588-0-3.jpg"
     ],
     "imageSource": "© René Michel / SchweizMobil",
     "imageCredit": "© René Michel / SchweizMobil",
@@ -71753,16 +71652,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-657",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-657",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_657_DSCF4061_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-657-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_657_DSCF4061_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_657_DSCF4093_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_657_DSCF4258_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_657_DSCF4423_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_657_DSCF4024_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_657_DSCF4064_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_657_DSCF4163_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_657_DSCF4235_F_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-657-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-657-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-657-0-3.jpg"
     ],
     "imageSource": "© Roman Hofmann / SchweizMobil",
     "imageCredit": "© Roman Hofmann / SchweizMobil",
@@ -75508,16 +75402,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-721",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-721",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_721_DSC7378_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-721-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_721_DSC7378_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_721_DSC7452_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_721_DSC7487_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_721_DSC7512_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_721_DSC7540_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_721_DSC7354_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_721_DSC7383_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_721_DSC7433_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-721-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-721-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-721-0-3.jpg"
     ],
     "imageSource": "© Claudine Sydler / SchweizMobil",
     "imageCredit": "© Claudine Sydler / SchweizMobil",
@@ -79342,16 +79231,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-764",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-764",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_764_040_Grauberg_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-764-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_764_040_Grauberg_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_764_066_Segnas_Sut_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_764_211_Plaun_Segnas_Sut_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_764_266_vor_Startgels_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_764_015_vor_Grauberg_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_764_055_Grauberg_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_764_098_Segnas_Sut_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_764_163_Plaun_Segnas_Sut_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-764-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-764-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-764-0-3.jpg"
     ],
     "imageSource": "© René Michel / SchweizMobil",
     "imageCredit": "© René Michel / SchweizMobil",
@@ -80981,16 +80865,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-788",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-788",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WL_788_048_nach_Winterluecke_F_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-788-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WL_788_048_nach_Winterluecke_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_788_064_nach_Winterluecke_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_788_125_Joeriseen_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_788_166_vor_Joerifluelafurgga_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_788_215_vor_Waegerhuetta_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_788_209_vor_Waegerhuetta_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_788_038_vor_Winterluecke_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_788_103_Joeriseen_g.jpg"
+      "/images/blogs/hike-hike-sm-hike-788-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-788-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-788-0-3.jpg"
     ],
     "imageSource": "© René Michel / SchweizMobil",
     "imageCredit": "© René Michel / SchweizMobil",
@@ -82075,16 +81954,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-796",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-796",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_796_DSC9759_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-796-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_796_DSC9759_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_796_DSC9768_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_796_DSC9832_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_796_DSC9853_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_796_DSC9597_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_796_DSC9636_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_796_DSC9734_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_796_DSC9794_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-796-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-796-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-796-0-3.jpg"
     ],
     "imageSource": "© Claudine Sydler / SchweizMobil",
     "imageCredit": "© Claudine Sydler / SchweizMobil",
@@ -83469,16 +83343,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-810",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-810",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_810_018_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-810-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_810_018_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_810_031_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_810_062_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_810_082_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_810_001_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_810_020_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_810_038_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_810_056_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-810-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-810-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-810-0-3.jpg"
     ],
     "imageSource": "© Vreni Braun / SchweizMobil",
     "imageCredit": "© Vreni Braun / SchweizMobil",
@@ -87547,16 +87416,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-827",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-827",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_827_P1000030_F_900x720.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-827-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_827_P1000030_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_827_07812_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_827_P1000094_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_827_07862_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_827_07787_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_827_P1000056_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_827_07822_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_827_07859_900x720.jpg"
+      "/images/blogs/hike-hike-sm-hike-827-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-827-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-827-0-3.jpg"
     ],
     "imageSource": "© Seraina Etter; Velobuero / SchweizMobil",
     "imageCredit": "© Seraina Etter; Velobuero / SchweizMobil",
@@ -89450,16 +89314,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-836",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-836",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WL_836_DSC06495_F_g.jpg",
+    "imageUrl": "/images/driving/drive_summer_5_sattel_hochstuckli.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WL_836_DSC06495_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_836_DSC06536_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_836_DSC06553_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_836_DSC06584_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_836_DSC06487_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_836_DSC06505_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_836_DSC06522_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_836_DSC06534_g.jpg"
+      "/images/driving/drive_summer_5_sattel_hochstuckli.jpg",
+      "/images/blogs/hike-hike-sm-hike-836-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-836-0-3.jpg"
     ],
     "imageSource": "© Hansruedi Baetschmann / SchweizMobil",
     "imageCredit": "© Hansruedi Baetschmann / SchweizMobil",
@@ -93645,16 +93504,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-929",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-929",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WL929_DSC7600_F_g.jpg",
+    "imageUrl": "/images/driving/drive_autumn_3_amden_walensee.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WL929_DSC7600_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL929_DSC7717_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL929_DSC7781_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL929_DSC7810_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL929_DSC7593_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL929_DSC7632_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL929_DSC7668_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL929_DSC7729_g.jpg"
+      "/images/driving/drive_autumn_3_amden_walensee.jpg",
+      "/images/blogs/hike-hike-sm-hike-929-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-929-0-3.jpg"
     ],
     "imageSource": "© Claudine Sydler / SchweizMobil",
     "imageCredit": "© Claudine Sydler / SchweizMobil",
@@ -94170,16 +94024,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-932",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-932",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_932_IMG_4530_F_900x720.jpg",
+    "imageUrl": "/images/driving/drive_summer_2_flumserberg.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_932_IMG_4530_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_932_IMG_4598_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_932_IMG_4693_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_932_IMG_4770_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_932_IMG_4520_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_932_IMG_4549_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_932_IMG_4591_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_932_IMG_4626_900x720.jpg"
+      "/images/driving/drive_summer_2_flumserberg.jpg",
+      "/images/blogs/hike-hike-sm-hike-932-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-932-0-3.jpg"
     ],
     "imageSource": "© Charlotte Burren / SchweizMobil",
     "imageCredit": "© Charlotte Burren / SchweizMobil",
@@ -94432,16 +94281,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-933",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-933",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_933__DSC1797_F_900x720.jpg",
+    "imageUrl": "/images/driving/drive_autumn_5_murgtal.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_933__DSC1797_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_933__DSC1966_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_933__DSC2048_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_933__DSC2095_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_933__DSC1787_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_933__DSC1822_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_933__DSC1883_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_933__DSC1928_900x720.jpg"
+      "/images/driving/drive_autumn_5_murgtal.jpg",
+      "/images/blogs/hike-hike-sm-hike-933-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-933-0-3.jpg"
     ],
     "imageSource": "© Claudine Sydler / SchweizMobil",
     "imageCredit": "© Claudine Sydler / SchweizMobil",
@@ -94696,16 +94540,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-934",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-934",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WL_934_023_nach_Walenstadt_am_See_F_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-hike-934-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WL_934_023_nach_Walenstadt_am_See_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_934_064_Garadur_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_934_126_vor_Au_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_934_153_vor_Quinten_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_934_001_Walenstadt_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_934_027_nach_Walenstadt_am_See_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_934_048_Engen_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_934_065_Garadur_g.jpg"
+      "/images/blogs/hike-hike-sm-hike-934-0-1.jpg",
+      "/images/blogs/hike-hike-sm-hike-934-0-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-934-0-3.jpg"
     ],
     "imageSource": "© René Michel / SchweizMobil",
     "imageCredit": "© René Michel / SchweizMobil",
@@ -109165,16 +109004,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/winter-hiking/route-134",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/winterwandern/route-134",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.winterwanderwege&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WW_134_P2080896_F_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-winterhike-134-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WW_134_P2080896_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_134_P2080920_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_134_P2080833_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_134_P2080850_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_134_P2080905_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_134_P2080876_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_134_P2080931_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_134_P2080816_g.jpg"
+      "/images/blogs/hike-hike-sm-winterhike-134-0-1.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-134-0-2.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-134-0-3.jpg"
     ],
     "imageSource": "© Robert Vetter / SchweizMobil",
     "imageCredit": "© Robert Vetter / SchweizMobil",
@@ -115103,16 +114937,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/winter-hiking/route-243",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/winterwandern/route-243",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.winterwanderwege&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WW_243_DSC06958_F_g.jpg",
+    "imageUrl": "/images/driving/drive_winter_4_madrisa_klosters.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WW_243_DSC06958_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_243_DSC06960_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_243_DSC07040_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_243_DSC07001_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_243_DSC06946_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_243_DSC07057_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_243_DSC06980_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_243_DSC07043_g.jpg"
+      "/images/driving/drive_winter_4_madrisa_klosters.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-243-0-2.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-243-0-3.jpg"
     ],
     "imageSource": "© Jakob Etter / SchweizMobil",
     "imageCredit": "© Jakob Etter / SchweizMobil",
@@ -121182,16 +121011,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/winter-hiking/route-314",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/winterwandern/route-314",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.winterwanderwege&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WW_314_DSC06361_F_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-winterhike-314-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WW_314_DSC06361_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_314_DSC06518_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_314_DSC06399_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_314_DSC06409_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_314_DSC06527_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_314_DSC06513_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_314_DSC06498_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_314_DSC06389_g.jpg"
+      "/images/blogs/hike-hike-sm-winterhike-314-0-1.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-314-0-2.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-314-0-3.jpg"
     ],
     "imageSource": "© Claudine Sydler / SchweizMobil",
     "imageCredit": "© Claudine Sydler / SchweizMobil",
@@ -132036,16 +131860,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/winter-hiking/route-531",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/winterwandern/route-531",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.winterwanderwege&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WW_531_DSC01821_F_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-winterhike-531-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WW_531_DSC01821_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_531_DSC01835_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_531_DSC01879_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_531_DSC01889_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_531_DSC01939_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_531_DSC01817_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_531_DSC01822_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_531_DSC01919_g.jpg"
+      "/images/blogs/hike-hike-sm-winterhike-531-0-1.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-531-0-2.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-531-0-3.jpg"
     ],
     "imageSource": "© Jürg Altwegg / SchweizMobil",
     "imageCredit": "© Jürg Altwegg / SchweizMobil",
@@ -132314,16 +132133,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/winter-hiking/route-540",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/winterwandern/route-540",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.winterwanderwege&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WW_540_DSC07723_F_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-winterhike-540-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WW_540_DSC07723_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_540_DSC07703_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_540_DSC07686_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_540_DSC07652_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_540_DSC07592_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_540_DSC07729_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_540_DSC07712_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_540_DSC07684_F_g.jpg"
+      "/images/blogs/hike-hike-sm-winterhike-540-0-1.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-540-0-2.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-540-0-3.jpg"
     ],
     "imageSource": "© Jakob Etter / SchweizMobil",
     "imageCredit": "© Jakob Etter / SchweizMobil",
@@ -132856,16 +132670,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/winter-hiking/route-555",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/winterwandern/route-555",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.winterwanderwege&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WW_555_DSC07755_F_g.jpg",
+    "imageUrl": "/images/driving/drive_winter_1_hochybrig_einsiedeln.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WW_555_DSC07755_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_555_DSC07784_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_555_DSC07846_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_555_DSC07892_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_555_DSC07654_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_555_DSC07717_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_555_DSC07765_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_555_DSC07805_g.jpg"
+      "/images/driving/drive_winter_1_hochybrig_einsiedeln.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-555-0-2.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-555-0-3.jpg"
     ],
     "imageSource": "© Charlotte Burren / SchweizMobil",
     "imageCredit": "© Charlotte Burren / SchweizMobil",
@@ -135013,16 +134822,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/winter-hiking/route-571",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/winterwandern/route-571",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.winterwanderwege&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WW_571_00_F_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-winterhike-571-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WW_571_00_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_571_24_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_571_27_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_571_32_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_571_21_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_571_09_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_571_11_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_571_16_g.jpg"
+      "/images/blogs/hike-hike-sm-winterhike-571-0-1.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-571-0-2.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-571-0-3.jpg"
     ],
     "imageSource": "© Benjamin Betschart / SchweizMobil",
     "imageCredit": "© Benjamin Betschart / SchweizMobil",
@@ -135289,16 +135093,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/winter-hiking/route-580",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/winterwandern/route-580",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.winterwanderwege&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WW_580_25_F_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-winterhike-580-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WW_580_25_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_580_53_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_580_100_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_580_101_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_580_107_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_580_19_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_580_34_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_580_76_g.jpg"
+      "/images/blogs/hike-hike-sm-winterhike-580-0-1.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-580-0-2.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-580-0-3.jpg"
     ],
     "imageSource": "© Benjamin Betschart / SchweizMobil",
     "imageCredit": "© Benjamin Betschart / SchweizMobil",
@@ -139871,16 +139670,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/winter-hiking/route-711",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/winterwandern/route-711",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.winterwanderwege&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WW_711_012_vor_Pkt_1558_F_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-winterhike-711-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WW_711_012_vor_Pkt_1558_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_711_014_vor_Pkt_1558_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_711_042_nach_Winteregg_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_711_058_vor_Muerren_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_711_002_Gruetschalp_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_711_009_nach_Gruetschalp_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_711_015_vor_Pkt_1558_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_711_028_nach_Oberprast_g.jpg"
+      "/images/blogs/hike-hike-sm-winterhike-711-0-1.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-711-0-2.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-711-0-3.jpg"
     ],
     "imageSource": "© René Michel / SchweizMobil",
     "imageCredit": "© René Michel / SchweizMobil",
@@ -143126,16 +142920,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/winter-hiking/route-774",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/winterwandern/route-774",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.winterwanderwege&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WW_774_DSC00004_F_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-winterhike-774-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WW_774_DSC00004_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_774_DSC00018_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_774_DSC00064_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_774_DSC00094_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_774_DSC000003.2_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_774_DSC00013_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_774_DSC00037_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_774_DSC00079_g.jpg"
+      "/images/blogs/hike-hike-sm-winterhike-774-0-1.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-774-0-2.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-774-0-3.jpg"
     ],
     "imageSource": "© Charlotte Burren / SchweizMobil",
     "imageCredit": "© Charlotte Burren / SchweizMobil",
@@ -145824,16 +145613,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/winter-hiking/route-831",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/winterwandern/route-831",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.winterwanderwege&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WW_831_DSC08481_F_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-winterhike-831-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WW_831_DSC08481_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_831_DSC08593_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_831_DSC08625_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_831_DSC08633_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_831_DSC08587_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_831_DSC08478_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_831_DSC08600_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_831_DSC08610_g.jpg"
+      "/images/blogs/hike-hike-sm-winterhike-831-0-1.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-831-0-2.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-831-0-3.jpg"
     ],
     "imageSource": "© Nadine Philippi / SchweizMobil",
     "imageCredit": "© Nadine Philippi / SchweizMobil",
@@ -148003,16 +147787,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/winter-hiking/route-843",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/winterwandern/route-843",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.winterwanderwege&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WW_843_DSC08598_F_g.jpg",
+    "imageUrl": "/images/blogs/hike-hike-sm-winterhike-843-0-1.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WW_843_DSC08598_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_843_DSC08637_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_843_DSC08618_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_843_DSC08628_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_843_DSC08579_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_843_DSC08584_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_843_DSC08651_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WW_843_DSC08595_g.jpg"
+      "/images/blogs/hike-hike-sm-winterhike-843-0-1.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-843-0-2.jpg",
+      "/images/blogs/hike-hike-sm-winterhike-843-0-3.jpg"
     ],
     "imageSource": "© Nadine Philippi / SchweizMobil",
     "imageCredit": "© Nadine Philippi / SchweizMobil",
@@ -218792,12 +218571,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/sledging/route-303",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/schlitteln/route-303",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.winterwanderwege&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/SC_303_Burggeist-Gschwaend_Schlittelbahn_1_g.jpg",
+    "imageUrl": "/images/driving/drive_winter_3_rigi_burggeist.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/SC_303_Burggeist-Gschwaend_Schlittelbahn_1_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_303_Burggeist-Gschwaend_Schlittelbahn_2_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_303_Burggeist-Gschwaend_Schlittelbahn_3_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_303_Burggeist-Gschwaend_Schlittelbahn_4_g.jpg"
+      "/images/driving/drive_winter_3_rigi_burggeist.jpg",
+      "/images/blogs/hike-hike-sm-sledge-303-0-2.jpg",
+      "/images/blogs/hike-hike-sm-sledge-303-0-3.jpg"
     ],
     "imageSource": "© SchweizMobil / SchweizMobil",
     "imageCredit": "© SchweizMobil / SchweizMobil",
@@ -225560,16 +225338,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/sledging/route-621",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/schlitteln/route-621",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.winterwanderwege&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/SC_621_DSC09002_F_g.jpg",
+    "imageUrl": "/images/driving/drive_winter_5_braunwald_winter.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/SC_621_DSC09002_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_621_DSC09066_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_621_DSC09078_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_621_DSC09146_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_621_DSC08998_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_621_DSC09013_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_621_DSC09054_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_621_DSC09069_g.jpg"
+      "/images/driving/drive_winter_5_braunwald_winter.jpg",
+      "/images/blogs/hike-hike-sm-sledge-621-0-2.jpg",
+      "/images/blogs/hike-hike-sm-sledge-621-0-3.jpg"
     ],
     "imageSource": "© Nadine Philippi / SchweizMobil",
     "imageCredit": "© Nadine Philippi / SchweizMobil",
@@ -226105,16 +225878,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/sledging/route-630",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/schlitteln/route-630",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.winterwanderwege&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/SC_630_DSC00096_F_g.jpg",
+    "imageUrl": "/images/driving/drive_winter_2_elm_sledging.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/SC_630_DSC00096_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_630_DSC00109_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_630_DSC00259_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_630_DSC00284_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_630_DSC00048_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_630_DSC00086_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_630_DSC00136_g.jpg",
-      "https://images.schweizmobil.ch/image-big/SC_630_DSC00160_g.jpg"
+      "/images/driving/drive_winter_2_elm_sledging.jpg",
+      "/images/blogs/hike-hike-sm-sledge-630-0-2.jpg",
+      "/images/blogs/hike-hike-sm-sledge-630-0-3.jpg"
     ],
     "imageSource": "© Nadine Philippi / SchweizMobil",
     "imageCredit": "© Nadine Philippi / SchweizMobil",
@@ -249319,16 +249087,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-29/stage-3",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-29/etappe-3",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image-big/WL_029_03_P9270457_R_F_g.jpg",
+    "imageUrl": "/images/driving/drive_summer_1_kloentalersee.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image-big/WL_029_03_P9270457_R_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_029_03_P9270433_R_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_029_03_DSC04865_R_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_029_03_DSC04866_R_F_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_029_03_DSC04822_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_029_03_DSC04840_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_029_03_DSC04848_g.jpg",
-      "https://images.schweizmobil.ch/image-big/WL_029_03_DSC04874_g.jpg"
+      "/images/driving/drive_summer_1_kloentalersee.jpg",
+      "/images/blogs/hike-hike-sm-hike-29-3-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-29-3-3.jpg"
     ],
     "imageSource": "© Beatrce Nuenlist; Markus Capirone: Velobuero / SchweizMobil",
     "imageCredit": "© Beatrce Nuenlist; Markus Capirone: Velobuero / SchweizMobil",
@@ -257657,16 +257420,11 @@
     "schweizMobilUrlEn": "https://schweizmobil.ch/en/hiking-in-switzerland/route-34/stage-1",
     "schweizMobilUrlDe": "https://schweizmobil.ch/de/wanderland/route-34/etappe-1",
     "swisstopoMapUrl": "https://map.geo.admin.ch/?layers=ch.astra.wanderland&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=en",
-    "imageUrl": "https://images.schweizmobil.ch/image/WL_034_01_DSC01365_R_F_900x720.jpg",
+    "imageUrl": "/images/driving/drive_autumn_4_hallau_vineyards.jpg",
     "images": [
-      "https://images.schweizmobil.ch/image/WL_034_01_DSC01365_R_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_034_01_DSC01386_R_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_034_01_IMG_0710_R_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_034_01_DSC01516_R_F_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_034_01_DSC01341_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_034_01_IMG_0562_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_034_01_IMG_0580_900x720.jpg",
-      "https://images.schweizmobil.ch/image/WL_034_01_IMG_0602_900x720.jpg"
+      "/images/driving/drive_autumn_4_hallau_vineyards.jpg",
+      "/images/blogs/hike-hike-sm-hike-34-1-2.jpg",
+      "/images/blogs/hike-hike-sm-hike-34-1-3.jpg"
     ],
     "imageSource": "© Hansruedi Baetschmann / SchweizMobil",
     "imageCredit": "© Hansruedi Baetschmann / SchweizMobil",

@@ -23,7 +23,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-1.jpg"
+      "/images/blogs/blog-spot-1.jpg",
+      "/images/blogs/spot-spot-1-2.jpg",
+      "/images/blogs/spot-spot-1-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Jartis Forever",
     "featured": true
@@ -50,7 +52,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/events/event-fifa-museum-family-sundays.jpg"
+      "/images/events/event-fifa-museum-family-sundays.jpg",
+      "/images/blogs/spot-spot-2-2.jpg",
+      "/images/blogs/spot-spot-2-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Flávio Scurato",
     "featured": true
@@ -78,7 +82,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-3.jpg"
+      "/images/blogs/blog-spot-3.jpg",
+      "/images/blogs/spot-spot-3-2.jpg",
+      "/images/blogs/spot-spot-3-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Alpamare",
     "featured": true,
@@ -108,7 +114,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-4.jpg"
+      "/images/blogs/blog-spot-4.jpg",
+      "/images/blogs/spot-spot-4-2.webp",
+      "/images/blogs/spot-spot-4-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Gurten Park im Grünen",
     "featured": true
@@ -256,7 +264,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/events/event-basel-maerchenwald-weihnachtsmarkt.jpg"
+      "/images/events/event-basel-maerchenwald-weihnachtsmarkt.jpg",
+      "/images/blogs/spot-spot-9-2.jpg",
+      "/images/blogs/spot-spot-9-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by aquabasilea",
     "featured": true,
@@ -286,7 +296,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-10.jpg"
+      "/images/blogs/blog-spot-10.jpg",
+      "/images/blogs/spot-spot-10-2.jpg",
+      "/images/blogs/spot-spot-10-3.webp"
     ],
     "imageSource": "Google Maps / Photo by Strandbad Lido Luzern",
     "featured": true,
@@ -315,7 +327,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/events/event-verkehrshaus-planetarium-kids.jpg"
+      "/images/events/event-verkehrshaus-planetarium-kids.jpg",
+      "/images/blogs/spot-spot-11-2.jpg",
+      "/images/blogs/spot-spot-11-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Martin Miler",
     "featured": true
@@ -469,7 +483,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-16.jpg"
+      "/images/blogs/blog-spot-16.jpg",
+      "/images/blogs/spot-spot-16-2.jpg",
+      "/images/blogs/spot-spot-16-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Tom V.",
     "featured": true
@@ -558,7 +574,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-19.jpg"
+      "/images/blogs/blog-spot-19.jpg",
+      "/images/blogs/spot-spot-19-2.jpg",
+      "/images/blogs/spot-spot-19-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Christian Brunner",
     "featured": true
@@ -585,7 +603,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-20.jpg"
+      "/images/blogs/blog-spot-20.jpg",
+      "/images/blogs/spot-spot-20-2.webp",
+      "/images/blogs/spot-spot-20-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Kiddy Dome - Swiss Family Center",
     "featured": true
@@ -612,7 +632,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-21.jpg"
+      "/images/blogs/blog-spot-21.jpg",
+      "/images/blogs/spot-spot-21-2.jpg",
+      "/images/blogs/spot-spot-21-3.webp"
     ],
     "imageSource": "Google Maps / Photo by Ozan Sürgeç",
     "featured": true
@@ -639,7 +661,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-22.jpg"
+      "/images/blogs/blog-spot-22.jpg",
+      "/images/blogs/spot-spot-22-2.webp",
+      "/images/blogs/spot-spot-22-3.webp"
     ],
     "imageSource": "Google Maps / Photo by Praveen Bn",
     "featured": true
@@ -695,7 +719,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-24.jpg"
+      "/images/blogs/blog-spot-24.jpg",
+      "/images/blogs/spot-spot-24-2.jpg",
+      "/images/blogs/spot-spot-24-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Leukerbad Therme",
     "featured": true,
@@ -755,7 +781,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-26.jpg"
+      "/images/blogs/blog-spot-26.jpg",
+      "/images/blogs/spot-spot-26-2.jpg",
+      "/images/blogs/spot-spot-26-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Anthony Smith",
     "featured": true
@@ -783,7 +811,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-27.jpg"
+      "/images/blogs/blog-spot-27.jpg",
+      "/images/blogs/spot-spot-27-2.jpg",
+      "/images/blogs/spot-spot-27-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Gabriela Kołodziejczyk",
     "featured": true
@@ -875,7 +905,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-30.webp"
+      "/images/blogs/blog-spot-30.webp",
+      "/images/blogs/spot-spot-30-2.jpg",
+      "/images/blogs/spot-spot-30-3.webp"
     ],
     "imageSource": "Google Maps / Photo by Play Village",
     "featured": true
@@ -933,7 +965,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-32.jpg"
+      "/images/blogs/blog-spot-32.jpg",
+      "/images/blogs/spot-spot-32-2.jpg",
+      "/images/blogs/spot-spot-32-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Oliver Ritter",
     "featured": true
@@ -1209,7 +1243,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-42.webp"
+      "/images/blogs/blog-spot-42.webp",
+      "/images/blogs/spot-spot-42-2.jpg",
+      "/images/blogs/spot-spot-42-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Chu Ha Trung",
     "featured": true
@@ -1379,7 +1415,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-48.jpg"
+      "/images/blogs/blog-spot-48.jpg",
+      "/images/blogs/spot-spot-48-2.jpg",
+      "/images/blogs/spot-spot-48-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Bernaqua | Erlebnisbad | Fitness | Wellness",
     "featured": true
@@ -1530,7 +1568,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-53.jpg"
+      "/images/blogs/blog-spot-53.jpg",
+      "/images/blogs/spot-spot-53-2.jpg",
+      "/images/blogs/spot-spot-53-3.png"
     ],
     "imageSource": "Google Maps / Photo by Strandbad Lido Luzern",
     "featured": true,
@@ -1588,7 +1628,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-55.webp"
+      "/images/blogs/blog-spot-55.webp",
+      "/images/blogs/spot-spot-55-2.jpg",
+      "/images/blogs/spot-spot-55-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by FLIP LAB Zürich",
     "featured": true
@@ -1613,7 +1655,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-56.jpg"
+      "/images/blogs/blog-spot-56.jpg",
+      "/images/blogs/spot-spot-56-2.jpg",
+      "/images/blogs/spot-spot-56-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Play Village",
     "featured": true
@@ -1634,13 +1678,13 @@
       "Toilets",
       "Stroller Friendly"
     ],
-    "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfupNMoxYBGihkn7Zzfknju9dZHccy5i0NjnzwSVgIEPYHSoFtO6Xk8dgZDiA-THetTmT5gayQrmHaFrR0XBjQFwTBeDEx5MGXFtkC-a6LJPSuQDy2SwiaKVI6dcX_dZ40TvrkE=s4800-w1000",
+    "imageUrl": "/images/blogs/spot-spot-58-1.jpg",
     "ratings": [],
     "comments": [],
     "images": [
-      "https://lh3.googleusercontent.com/grass-cs/AABkmLfupNMoxYBGihkn7Zzfknju9dZHccy5i0NjnzwSVgIEPYHSoFtO6Xk8dgZDiA-THetTmT5gayQrmHaFrR0XBjQFwTBeDEx5MGXFtkC-a6LJPSuQDy2SwiaKVI6dcX_dZ40TvrkE=s4800-w1000",
-      "https://lh3.googleusercontent.com/grass-cs/AABkmLcOQTQEob4CwQ4uzTZKHCFaYHc7t66IA1wa9ahKZcJPnE7_iuZbPGLz3AqqoaBNGSy_LmO4s8K8IC3l7u5RLTWVsBClQUErG3JuPfu_d3niMaCa3Kdm7Y1euMpAQmZGVr-hB-sh=s4800-w1000",
-      "https://lh3.googleusercontent.com/grass-cs/AABkmLe8_TpTHYrH3WFQF2MCZs5NxG50O_GHNm0AAZFF57UQRPej_FpBTVgkTFW9Y-1T9rzH6aAlN-3JTeqKNhxbDfv_feTCSni0KPbCHNduK5rOai8iuA51UzoNL1UIkn4nAIZc8LWAQza5GEU=s4800-w1000"
+      "/images/blogs/spot-spot-58-1.jpg",
+      "/images/blogs/spot-spot-58-2.jpg",
+      "/images/blogs/spot-spot-58-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by The Jump Spot - Trampoline Park",
     "featured": true
@@ -1665,7 +1709,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-59.png"
+      "/images/blogs/blog-spot-59.png",
+      "/images/blogs/spot-spot-59-2.jpg",
+      "/images/blogs/spot-spot-59-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Jump Factory Basel",
     "featured": true
@@ -1690,7 +1736,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-60.jpg"
+      "/images/blogs/blog-spot-60.jpg",
+      "/images/blogs/spot-spot-60-2.webp",
+      "/images/blogs/spot-spot-60-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Kids Arena Kinder Indoor Spielpark",
     "featured": true
@@ -1715,7 +1763,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-61.webp"
+      "/images/blogs/blog-spot-61.webp",
+      "/images/blogs/spot-spot-61-2.webp",
+      "/images/blogs/spot-spot-61-3.jpg"
     ],
     "imageSource": "Google Maps / Photo by Freiruum",
     "featured": true
@@ -1740,7 +1790,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-spot-62.jpg"
+      "/images/blogs/blog-spot-62.jpg",
+      "/images/blogs/spot-spot-62-2.jpg",
+      "/images/blogs/spot-spot-62-3.webp"
     ],
     "imageSource": "Google Maps / Photo by SKILLS PARK",
     "featured": true
@@ -1845,7 +1897,9 @@
     ],
     "imageUrl": "/images/blogs/blog-excel-spot-1784119992486-2.webp",
     "images": [
-      "/images/blogs/blog-excel-spot-1784119992486-2.webp"
+      "/images/blogs/blog-excel-spot-1784119992486-2.webp",
+      "/images/blogs/spot-excel-spot-1784119992486-2-2.webp",
+      "/images/blogs/spot-excel-spot-1784119992486-2-3.jpg"
     ],
     "ratings": [],
     "comments": [],
@@ -2154,7 +2208,9 @@
     ],
     "imageUrl": "/images/driving/drive_autumn_2_zugerberg.jpg",
     "images": [
-      "/images/driving/drive_autumn_2_zugerberg.jpg"
+      "/images/driving/drive_autumn_2_zugerberg.jpg",
+      "/images/blogs/spot-excel-spot-1784120041256-20-2.jpg",
+      "/images/blogs/spot-excel-spot-1784120041256-20-3.jpg"
     ],
     "ratings": [],
     "comments": [],
@@ -2320,7 +2376,9 @@
     ],
     "imageUrl": "/images/blogs/blog-excel-spot-1784120059300-28.jpg",
     "images": [
-      "/images/blogs/blog-excel-spot-1784120059300-28.jpg"
+      "/images/blogs/blog-excel-spot-1784120059300-28.jpg",
+      "/images/blogs/spot-excel-spot-1784120059300-28-2.jpg",
+      "/images/blogs/spot-excel-spot-1784120059300-28-3.jpg"
     ],
     "ratings": [],
     "comments": [],
@@ -2374,7 +2432,9 @@
     ],
     "imageUrl": "/images/blogs/blog-excel-spot-1784120070187-33.jpg",
     "images": [
-      "/images/blogs/blog-excel-spot-1784120070187-33.jpg"
+      "/images/blogs/blog-excel-spot-1784120070187-33.jpg",
+      "/images/blogs/spot-excel-spot-1784120070187-33-2.webp",
+      "/images/blogs/spot-excel-spot-1784120070187-33-3.jpg"
     ],
     "ratings": [],
     "comments": [],
@@ -2712,7 +2772,9 @@
     ],
     "imageUrl": "/images/blogs/blog-excel-spot-1784120137237-61.jpg",
     "images": [
-      "/images/blogs/blog-excel-spot-1784120137237-61.jpg"
+      "/images/blogs/blog-excel-spot-1784120137237-61.jpg",
+      "/images/blogs/spot-excel-spot-1784120137237-61-2.jpg",
+      "/images/blogs/spot-excel-spot-1784120137237-61-3.jpg"
     ],
     "ratings": [],
     "comments": [],
@@ -2858,7 +2920,9 @@
     "comments": [],
     "featured": true,
     "images": [
-      "/images/events/event-verkehrshaus-planetarium-kids.jpg"
+      "/images/events/event-verkehrshaus-planetarium-kids.jpg",
+      "/images/blogs/spot-spot-101-2.webp",
+      "/images/blogs/spot-spot-101-3.jpg"
     ]
   },
   {
@@ -2917,7 +2981,9 @@
     "comments": [],
     "featured": true,
     "images": [
-      "/images/events/event-technorama-science-labs.jpg"
+      "/images/events/event-technorama-science-labs.jpg",
+      "/images/blogs/spot-spot-103-2.jpg",
+      "/images/blogs/spot-spot-103-3.jpg"
     ]
   },
   {
@@ -2946,7 +3012,9 @@
     "comments": [],
     "featured": true,
     "images": [
-      "/images/events/event-ballenberg-open-air-museum.jpg"
+      "/images/events/event-ballenberg-open-air-museum.jpg",
+      "/images/blogs/spot-spot-104-2.jpg",
+      "/images/blogs/spot-spot-104-3.jpg"
     ]
   },
   {
@@ -3063,7 +3131,9 @@
     "comments": [],
     "featured": true,
     "images": [
-      "/images/blogs/blog-spot-108.jpg"
+      "/images/blogs/blog-spot-108.jpg",
+      "/images/blogs/spot-spot-108-2.jpg",
+      "/images/blogs/spot-spot-108-3.jpg"
     ]
   },
   {
@@ -3154,7 +3224,9 @@
     "comments": [],
     "featured": true,
     "images": [
-      "/images/events/event-tierpark-goldau-ranger.jpg"
+      "/images/events/event-tierpark-goldau-ranger.jpg",
+      "/images/blogs/spot-spot-111-2.jpg",
+      "/images/blogs/spot-spot-111-3.jpg"
     ]
   },
   {
@@ -3183,7 +3255,9 @@
     "comments": [],
     "featured": true,
     "images": [
-      "/images/blogs/blog-spot-112.jpg"
+      "/images/blogs/blog-spot-112.jpg",
+      "/images/blogs/spot-spot-112-2.jpg",
+      "/images/blogs/spot-spot-112-3.jpg"
     ]
   },
   {
@@ -3210,7 +3284,9 @@
     "comments": [],
     "featured": true,
     "images": [
-      "/images/blogs/blog-spot-113.webp"
+      "/images/blogs/blog-spot-113.webp",
+      "/images/blogs/spot-spot-113-2.webp",
+      "/images/blogs/spot-spot-113-3.webp"
     ]
   },
   {
@@ -3386,7 +3462,9 @@
     "comments": [],
     "featured": true,
     "images": [
-      "/images/blogs/blog-spot-119.jpg"
+      "/images/blogs/blog-spot-119.jpg",
+      "/images/blogs/spot-spot-119-2.webp",
+      "/images/blogs/spot-spot-119-3.jpg"
     ]
   },
   {
@@ -3411,7 +3489,9 @@
     "comments": [],
     "featured": true,
     "images": [
-      "/images/blogs/blog-spot-120.jpg"
+      "/images/blogs/blog-spot-120.jpg",
+      "/images/blogs/spot-spot-120-2.jpg",
+      "/images/blogs/spot-spot-120-3.png"
     ]
   },
   {
@@ -3558,7 +3638,9 @@
     "comments": [],
     "featured": true,
     "images": [
-      "/images/blogs/blog-spot-125.jpg"
+      "/images/blogs/blog-spot-125.jpg",
+      "/images/blogs/spot-spot-125-2.jpg",
+      "/images/blogs/spot-spot-125-3.jpg"
     ]
   },
   {
@@ -3648,7 +3730,9 @@
     "comments": [],
     "featured": true,
     "images": [
-      "/images/blogs/blog-spot-128.jpg"
+      "/images/blogs/blog-spot-128.jpg",
+      "/images/blogs/spot-spot-128-2.jpg",
+      "/images/blogs/spot-spot-128-3.jpg"
     ]
   },
   {
@@ -3675,7 +3759,9 @@
     "comments": [],
     "featured": true,
     "images": [
-      "/images/blogs/blog-spot-129.jpg"
+      "/images/blogs/blog-spot-129.jpg",
+      "/images/blogs/spot-spot-129-2.jpg",
+      "/images/blogs/spot-spot-129-3.jpg"
     ]
   },
   {
@@ -3732,7 +3818,9 @@
     "comments": [],
     "featured": true,
     "images": [
-      "/images/blogs/blog-spot-131.jpg"
+      "/images/blogs/blog-spot-131.jpg",
+      "/images/blogs/spot-spot-131-2.jpg",
+      "/images/blogs/spot-spot-131-3.jpg"
     ]
   },
   {
@@ -3790,7 +3878,9 @@
     "comments": [],
     "featured": true,
     "images": [
-      "/images/blogs/blog-spot-133.webp"
+      "/images/blogs/blog-spot-133.webp",
+      "/images/blogs/spot-spot-133-2.webp",
+      "/images/blogs/spot-spot-133-3.webp"
     ],
     "website": "http://www.bains-lavey.ch/",
     "phone": "024 486 15 55"
@@ -6867,7 +6957,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-osm-spot-1903.webp"
+      "/images/blogs/blog-osm-spot-1903.webp",
+      "/images/blogs/spot-osm-spot-1903-2.webp",
+      "/images/blogs/spot-osm-spot-1903-3.jpg"
     ],
     "featured": true
   },
@@ -8711,7 +8803,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-osm-spot-383.jpg"
+      "/images/blogs/blog-osm-spot-383.jpg",
+      "/images/blogs/spot-osm-spot-383-2.jpg",
+      "/images/blogs/spot-osm-spot-383-3.jpg"
     ],
     "featured": true,
     "website": "http://www.alporama.ch/gv2/get/get_alpSenntenDetail.asp?idAlpen=407"
@@ -9401,7 +9495,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-osm-spot-1098.webp"
+      "/images/blogs/blog-osm-spot-1098.webp",
+      "/images/blogs/spot-osm-spot-1098-2.jpg",
+      "/images/blogs/spot-osm-spot-1098-3.jpg"
     ],
     "featured": true,
     "website": "https://boedelibad-interlaken.ch/",
@@ -9684,7 +9780,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-osm-spot-1583.jpg"
+      "/images/blogs/blog-osm-spot-1583.jpg",
+      "/images/blogs/spot-osm-spot-1583-2.jpg",
+      "/images/blogs/spot-osm-spot-1583-3.jpg"
     ],
     "featured": true,
     "website": "https://www.panorama-beatenberg.ch/",
@@ -10264,7 +10362,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-osm-spot-2324.jpg"
+      "/images/blogs/blog-osm-spot-2324.jpg",
+      "/images/blogs/spot-osm-spot-2324-2.webp",
+      "/images/blogs/spot-osm-spot-2324-3.jpg"
     ],
     "featured": true
   },
@@ -10444,7 +10544,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-osm-spot-4593.jpg"
+      "/images/blogs/blog-osm-spot-4593.jpg",
+      "/images/blogs/spot-osm-spot-4593-2.jpg",
+      "/images/blogs/spot-osm-spot-4593-3.jpg"
     ],
     "featured": true
   },
@@ -10534,7 +10636,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-osm-spot-5031.webp"
+      "/images/blogs/blog-osm-spot-5031.webp",
+      "/images/blogs/spot-osm-spot-5031-2.jpg",
+      "/images/blogs/spot-osm-spot-5031-3.webp"
     ],
     "featured": true
   },
@@ -10624,7 +10728,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-osm-spot-5174.webp"
+      "/images/blogs/blog-osm-spot-5174.webp",
+      "/images/blogs/spot-osm-spot-5174-2.jpg",
+      "/images/blogs/spot-osm-spot-5174-3.jpg"
     ],
     "featured": true
   },
@@ -10675,7 +10781,7 @@
       "Cafe/Food",
       "Stroller Friendly"
     ],
-    "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7PKTFBekhGTS1UeUeftJhuRjpXjTE7xyDEwFnUz4eYDU1sV7rt_V2P_uSRAiEY-QNARdynTe1IUF-9G1B3U-cAwe3v9RuEAyMYxf4HkL3dioJvBmAZ5Jp7B5jOibkBHcyHXAGjOkVjAbB=s4800-w1000",
+    "imageUrl": "/images/blogs/spot-osm-spot-5205-1.jpg",
     "imageSource": "Google Maps / Photo by L'Hache Prise Wittenheim",
     "osmImageUrl": null,
     "wikimediaCommons": null,
@@ -10684,7 +10790,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "https://lh3.googleusercontent.com/grass-cs/AABkmLd7PKTFBekhGTS1UeUeftJhuRjpXjTE7xyDEwFnUz4eYDU1sV7rt_V2P_uSRAiEY-QNARdynTe1IUF-9G1B3U-cAwe3v9RuEAyMYxf4HkL3dioJvBmAZ5Jp7B5jOibkBHcyHXAGjOkVjAbB=s4800-w1000"
+      "/images/blogs/spot-osm-spot-5205-1.jpg",
+      "/images/blogs/spot-osm-spot-5205-2.webp",
+      "/images/blogs/spot-osm-spot-5205-3.jpg"
     ],
     "featured": true
   },
@@ -10774,7 +10882,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-osm-spot-5303.jpg"
+      "/images/blogs/blog-osm-spot-5303.jpg",
+      "/images/blogs/spot-osm-spot-5303-2.jpg",
+      "/images/blogs/spot-osm-spot-5303-3.jpg"
     ],
     "featured": true
   },
@@ -10840,7 +10950,9 @@
     "ratings": [],
     "comments": [],
     "images": [
-      "/images/blogs/blog-osm-spot-927.jpg"
+      "/images/blogs/blog-osm-spot-927.jpg",
+      "/images/blogs/spot-osm-spot-927-2.jpg",
+      "/images/blogs/spot-osm-spot-927-3.jpg"
     ],
     "website": "https://www.opfikon.ch/freizeitbad",
     "phone": "044 575 38 88",
@@ -10877,7 +10989,8 @@
     "comments": [],
     "images": [
       "/images/spas/huerlimannbad-zuerich.jpg",
-      "/images/spas/huerlimannbad-zuerich-vault.jpg"
+      "/images/spas/huerlimannbad-zuerich-vault.jpg",
+      "/images/blogs/spot-spot-huerlimannbad-spa-zurich-3.jpg"
     ],
     "imageSource": "Official Venue / Aqua Spa Resorts",
     "featured": true,
@@ -10904,7 +11017,8 @@
     "imageUrl": "/images/blogs/blog-spot-focusterra-eth.jpg",
     "images": [
       "/images/blogs/blog-spot-focusterra-eth.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/FocusTerra_Innenansicht.jpg/1280px-FocusTerra_Innenansicht.jpg"
+      "/images/blogs/spot-spot-focusterra-eth-2.jpg",
+      "/images/blogs/spot-spot-focusterra-eth-3.jpg"
     ],
     "imageSource": "Wikimedia Commons / ETH Zürich focusTerra",
     "featured": true,
@@ -10931,7 +11045,8 @@
     "imageUrl": "/images/blogs/blog-spot-kulturama-zurich.jpg",
     "images": [
       "/images/blogs/blog-spot-kulturama-zurich.jpg",
-      "https://www.zuerich.com/sites/default/files/image/2023/web_zuerich_kulturama_1280x960_48242.jpg"
+      "/images/blogs/spot-spot-kulturama-zurich-2.jpg",
+      "/images/blogs/spot-spot-kulturama-zurich-3.jpg"
     ],
     "imageSource": "Zürich Tourismus / Kulturama",
     "featured": true,
@@ -10958,7 +11073,8 @@
     "imageUrl": "/images/blogs/blog-spot-zoologisches-museum-uzh.jpg",
     "images": [
       "/images/blogs/blog-spot-zoologisches-museum-uzh.jpg",
-      "https://www.zuerich.com/sites/default/files/keyvisual/web_zurich_museum_zoologischesmuseum_01.jpg"
+      "/images/blogs/spot-spot-zoologisches-museum-uzh-2.jpg",
+      "/images/blogs/spot-spot-zoologisches-museum-uzh-3.jpg"
     ],
     "imageSource": "Zürich Tourismus / Zoologisches Museum UZH",
     "featured": true,
@@ -10985,7 +11101,8 @@
     "imageUrl": "/images/blogs/blog-spot-naturmuseum-winterthur.jpg",
     "images": [
       "/images/blogs/blog-spot-naturmuseum-winterthur.jpg",
-      "https://www.zuerich.com/sites/default/files/web_zuerich_naturmuseum_winterthur_30633.jpg"
+      "/images/blogs/spot-spot-naturmuseum-winterthur-2.jpg",
+      "/images/blogs/spot-spot-naturmuseum-winterthur-3.webp"
     ],
     "imageSource": "Zürich Tourismus / Naturmuseum Winterthur",
     "featured": true,
@@ -11012,7 +11129,8 @@
     "imageUrl": "/images/blogs/blog-spot-sukkulenten-sammlung-zurich.webp",
     "images": [
       "/images/blogs/blog-spot-sukkulenten-sammlung-zurich.webp",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Sukkulentensammlung_-_Mythenquai_Z%C3%BCrich_2011-04-06_14-46-18_ShiftN.jpg/1280px-Sukkulentensammlung_-_Mythenquai_Z%C3%BCrich_2011-04-06_14-46-18_ShiftN.jpg"
+      "/images/blogs/spot-spot-sukkulenten-sammlung-zurich-2.jpg",
+      "/images/blogs/spot-spot-sukkulenten-sammlung-zurich-3.jpg"
     ],
     "imageSource": "Wikimedia Commons / Stadt Zürich Grün Stadt Zürich",
     "featured": true,
@@ -11039,7 +11157,8 @@
     "imageUrl": "/images/blogs/blog-spot-botanischer-garten-uzh.jpg",
     "images": [
       "/images/blogs/blog-spot-botanischer-garten-uzh.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Tropenh%C3%A4user_Botanischer_Garten_Z%C3%BCrich.jpg/1280px-Tropenh%C3%A4user_Botanischer_Garten_Z%C3%BCrich.jpg"
+      "/images/blogs/spot-spot-botanischer-garten-uzh-2.jpg",
+      "/images/blogs/spot-spot-botanischer-garten-uzh-3.jpg"
     ],
     "imageSource": "Wikimedia Commons / Universität Zürich",
     "featured": true,
@@ -11067,7 +11186,8 @@
     "imageUrl": "/images/blogs/blog-spot-landesmuseum-zurich.jpg",
     "images": [
       "/images/blogs/blog-spot-landesmuseum-zurich.jpg",
-      "https://www.zuerich.com/sites/default/files/image/2022/web_zurich_landesmuseum_ZT_22616_1280x960.jpg"
+      "/images/blogs/spot-spot-landesmuseum-zurich-2.jpg",
+      "/images/blogs/spot-spot-landesmuseum-zurich-3.jpg"
     ],
     "imageSource": "Zürich Tourismus / Schweizerisches Nationalmuseum",
     "featured": true,
@@ -11094,7 +11214,8 @@
     "imageUrl": "/images/blogs/blog-spot-tram-museum-burgwies.jpg",
     "images": [
       "/images/blogs/blog-spot-tram-museum-burgwies.jpg",
-      "https://www.zuerich.com/sites/default/files/keyvisual/web_zurich_kultur_tram-museum_01.jpg"
+      "/images/blogs/spot-spot-tram-museum-burgwies-2.jpg",
+      "/images/blogs/spot-spot-tram-museum-burgwies-3.jpg"
     ],
     "imageSource": "Zürich Tourismus / Tram-Museum Burgwies",
     "featured": true,
@@ -11122,7 +11243,8 @@
     "imageUrl": "/images/blogs/blog-spot-sauriermuseum-aathal.jpg",
     "images": [
       "/images/blogs/blog-spot-sauriermuseum-aathal.jpg",
-      "https://www.zuerich.com/sites/default/files/keyvisual/web_zurich_culture_sauriermuseum-aathal_03.jpg"
+      "/images/blogs/spot-spot-sauriermuseum-aathal-2.jpg",
+      "/images/blogs/spot-spot-sauriermuseum-aathal-3.jpg"
     ],
     "imageSource": "Zürich Tourismus / Sauriermuseum Aathal",
     "featured": true,
@@ -11149,7 +11271,8 @@
     "imageUrl": "/images/blogs/blog-spot-muehlerama-zurich.jpg",
     "images": [
       "/images/blogs/blog-spot-muehlerama-zurich.jpg",
-      "https://www.zuerich.com/sites/default/files/keyvisual/web_zuerich_muehlerama.jpg"
+      "/images/blogs/spot-spot-muehlerama-zurich-2.jpg",
+      "/images/blogs/spot-spot-muehlerama-zurich-3.jpg"
     ],
     "imageSource": "Zürich Tourismus / Mühlerama",
     "featured": true,
@@ -11176,7 +11299,8 @@
     "imageUrl": "/images/blogs/blog-spot-schloss-kyburg.jpg",
     "images": [
       "/images/blogs/blog-spot-schloss-kyburg.jpg",
-      "https://www.zuerich.com/sites/default/files/web_zuerich_kyburg_2222.jpg"
+      "/images/blogs/spot-spot-schloss-kyburg-2.jpg",
+      "/images/blogs/spot-spot-schloss-kyburg-3.jpg"
     ],
     "imageSource": "Zürich Tourismus / Schloss Kyburg",
     "featured": true,
@@ -11203,7 +11327,8 @@
     "imageUrl": "/images/blogs/blog-spot-hallenbad-city-zurich.jpg",
     "images": [
       "/images/blogs/blog-spot-hallenbad-city-zurich.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/City_-_Hallenbad_City_%28renoviert%29_-_Schanzengraben_2012-10-22_14-51-27.JPG/1280px-City_-_Hallenbad_City_%28renoviert%29_-_Schanzengraben_2012-10-22_14-51-27.JPG"
+      "/images/blogs/spot-spot-hallenbad-city-zurich-2.jpg",
+      "/images/blogs/spot-spot-hallenbad-city-zurich-3.jpg"
     ],
     "imageSource": "Wikimedia Commons / Stadt Zürich Sportamt",
     "featured": true,
