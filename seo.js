@@ -212,7 +212,7 @@ nav.bc{font-size:.85rem;color:var(--muted);margin-bottom:8px}nav.bc a{color:var(
 .lang-pill.active{background:var(--acc);color:#fff}
 .rank-badge{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;margin-right:10px;flex-shrink:0}
 .spot-guide-card{display:grid;grid-template-columns:220px 1fr;gap:18px;align-items:start}
-.spot-guide-img{width:100%;height:165px;object-fit:cover;border-radius:10px;background:#0f172a}
+.spot-guide-img{width:100%;height:165px;object-fit:cover;border-radius:10px;background:#eef3f5}
 .tip-box{background:#f0fdf4;border-left:4px solid var(--acc2);padding:10px 14px;border-radius:6px;font-size:.92rem;margin:10px 0}
 .blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:18px 0}
 .blog-card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .15s ease,box-shadow .15s ease}
@@ -422,7 +422,7 @@ function blogHub(lang = 'en') {
     const imgUrl = (firstItem && firstItem.imageUrl) || (refSpot && refSpot.imageUrl) || post.heroImage || '/favicon.png';
     const cardHref = post.lang === 'de' ? `/de/blog/${esc(post.slug)}` : `/blog/${esc(post.slug)}`;
     return `<a class="blog-card" href="${cardHref}">
-      <img src="${esc(imgUrl)}" alt="${esc(post.title)}" loading="lazy" referrerpolicy="no-referrer">
+      <img src="${esc(imgUrl)}" alt="${esc(post.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/favicon.png'">
       <div class="blog-card-body">
         <div><span class="badge">${esc(post.category)}</span> <span class="muted" style="font-size:.8rem">${esc(post.readTime)}</span></div>
         <h2>${esc(post.title)}</h2>
@@ -552,7 +552,7 @@ function blogPostPage(slug, requestedLang) {
         <span class="badge">${esc(item.badge)}</span>
       </div>
       <div class="spot-guide-card">
-        ${imgUrl ? `<a href="${imgLinkHref}"${imgLinkRel}><img class="spot-guide-img" src="${esc(imgUrl)}" alt="${esc(item.name)}" loading="lazy" referrerpolicy="no-referrer"></a>` : ''}
+        ${imgUrl ? `<a href="${imgLinkHref}"${imgLinkRel}><img class="spot-guide-img" src="${esc(imgUrl)}" alt="${esc(item.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/favicon.png';this.style.objectFit='contain';this.style.padding='18px'"></a>` : ''}
         <div>
           <p class="muted" style="margin:0 0 8px"><strong>${locationLabel}</strong> ${esc(item.location)}</p>
           <p style="margin:0 0 10px">${esc(item.summary)}</p>

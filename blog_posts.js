@@ -7,7 +7,7 @@ const BLOG_POSTS = [
     "category": "City Guide · Zürich",
     "readTime": "7 min read",
     "publishedAt": "2026-06-30",
-    "heroImage": "https://lh3.googleusercontent.com/place-photos/AL8-SNF24fbC-l2bBeLQ2u-vhaNR497-wEuxk93cX5_cW0yDoyjG6Rdp_a-kMefI3e37B-p90E9a9_S_pL_P62E=s1600-w1000",
+    "heroImage": "/images/blogs/blog-spot-1.jpg",
     "intro": "Zürich is one of Europe's most family-friendly cities, blending lakeside parks, architectural climbing structures, free wildlife reserves, and modern indoor-outdoor aquatic centers. Whether you live in the Greater Zürich area or are visiting with toddlers, school-age kids, or teens, here are the 10 best verified playparks and family spots in Zürich — complete with public transport (ZVV/SBB) tips and interactive map links.",
     "items": [
       {
@@ -17,7 +17,8 @@ const BLOG_POSTS = [
         "location": "Seefeldquai, 8008 Zürich (Tram 2/4 to Fröhlichstrasse or Lake Ship to Zürichhorn)",
         "badge": "Free · Lakeside Playpark",
         "summary": "Located right on the sunny eastern shore of Lake Zürich, Zürichhorn combines sprawling lawns, shaded climbing frames, water play channels, a miniature railway in summer, and shallow pebble beaches where kids can splash safely while watching passenger boats glide by.",
-        "tip": "Combine your visit with a ZSG lake boat ride from Bürkliplatz — children with a SBB Junior Card ride free!"
+        "tip": "Combine your visit with a ZSG lake boat ride from Bürkliplatz — children with a SBB Junior Card ride free!",
+        "imageUrl": "/images/blogs/blog-spot-1.jpg"
       },
       {
         "rank": 2,
@@ -26,7 +27,8 @@ const BLOG_POSTS = [
         "location": "8050 Zürich-Oerlikon (2 min walk from Zürich Oerlikon SBB Station)",
         "badge": "Free · Urban Architecture & Climbing",
         "summary": "Just steps from Oerlikon station, MFO-Park is a spectacular multi-story vine-covered trellis park with suspended walkways and sun decks, paired with nearby Oerliker Park featuring the iconic 35-meter blue lookout tower, large wooden climbing structures, and sand/water play zones.",
-        "tip": "Ideal for stroller walks and train-loving kids thanks to frequent S-Bahn connections directly to Oerlikon."
+        "tip": "Ideal for stroller walks and train-loving kids thanks to frequent S-Bahn connections directly to Oerlikon.",
+        "imageUrl": "/images/blogs/blog-spot-26.jpg"
       },
       {
         "rank": 3,
@@ -35,7 +37,8 @@ const BLOG_POSTS = [
         "location": "Winterthurerstrasse 190, 8057 Zürich (Tram 7/9/10/14 to Milchbuck or Irchel)",
         "badge": "Free · Nature Playpark",
         "summary": "Canton Zürich’s largest university landscape park features natural streams, stepping stones, wooden balance beams, sand pits, shaded picnic meadows, and a central lake teeming with ducks and turtles.",
-        "tip": "Pack a picnic and extra clothes in summer — the shallow stream pebble beds are a favorite for barefoot water play."
+        "tip": "Pack a picnic and extra clothes in summer — the shallow stream pebble beds are a favorite for barefoot water play.",
+        "imageUrl": "/images/blogs/blog-spot-27.jpg"
       },
       {
         "rank": 4,
@@ -44,7 +47,8 @@ const BLOG_POSTS = [
         "location": "Albisstrasse 4, 8135 Langnau am Albis (S4 from Zürich HB to Wildpark-Höfli)",
         "badge": "Free Entry · Wildlife & Playpark",
         "summary": "Switzerland’s oldest wildlife park offers free year-round admission to see brown bears, wolves, lynx, wisent, and wild boar in expansive forest enclosures, plus a fantastic timber adventure playground and barbecue areas.",
-        "tip": "Take the S4 train from Zürich HB to Wildpark-Höfli and walk across the pedestrian bridge right into the lower park."
+        "tip": "Take the S4 train from Zürich HB to Wildpark-Höfli and walk across the pedestrian bridge right into the lower park.",
+        "imageUrl": "/images/blogs/blog-excel-spot-1784119992486-2.webp"
       },
       {
         "rank": 5,
@@ -53,7 +57,8 @@ const BLOG_POSTS = [
         "location": "Ifangstrasse 13, 8152 Opfikon / Glattbrugg",
         "badge": "Indoor & Outdoor Pool · CHF 4 Kids / Free under 6",
         "summary": "One of Greater Zürich’s best year-round family aquatic centers. Indoors you will find a 25m pool with a 1m diving board, the interactive \"Magic Tube\" light-and-sound water slide, a 100 m² indoor/outdoor warm-water bubble pool, and a toddler play river. In summer, the outdoor Freibad adds a 50m pool, wide family slide, 3m diving tower, and shaded Planschbecken.",
-        "tip": "Perfect for both rainy days (indoor Magic Tube slide & warm bubble pool) and sunny summer weekends."
+        "tip": "Perfect for both rainy days (indoor Magic Tube slide & warm bubble pool) and sunny summer weekends.",
+        "imageUrl": "/images/blogs/blog-osm-spot-927.jpg"
       },
       {
         "rank": 6,
@@ -62,7 +67,8 @@ const BLOG_POSTS = [
         "location": "Egetswilerstrasse, 8302 Kloten",
         "badge": "Free · Adventure Nature Playground",
         "summary": "A hidden gem north of Zürich featuring natural climbing logs, rope bridges, hillside slides, and forest exploration zones where kids can build, climb, and balance in a peaceful green setting.",
-        "tip": "Pair with nearby Seilpark Zürich (Kloten) if you have older siblings looking for high-rope zip lines."
+        "tip": "Pair with nearby Seilpark Zürich (Kloten) if you have older siblings looking for high-rope zip lines.",
+        "imageUrl": "/images/blogs/blog-spot-32.jpg"
       },
       {
         "rank": 7,
@@ -71,7 +77,8 @@ const BLOG_POSTS = [
         "location": "Bächlihof 1, 8645 Rapperswil-Jona",
         "badge": "Free Entry · Farm Playground & Straw Castle",
         "summary": "Famous for its giant straw-bale castle, goat petting enclosure, barefoot nature trail, wooden tractor playground, and seasonal pumpkin exhibitions right above Upper Lake Zürich.",
-        "tip": "Enjoy fresh apple juice and farm-to-table snacks at the courtyard restaurant while kids play in the straw barn."
+        "tip": "Enjoy fresh apple juice and farm-to-table snacks at the courtyard restaurant while kids play in the straw barn.",
+        "imageUrl": "/images/blogs/blog-excel-spot-1784120059300-28.jpg"
       },
       {
         "rank": 8,
@@ -80,7 +87,8 @@ const BLOG_POSTS = [
         "location": "Oberseestrasse 36, 8640 Rapperswil (Opposite Rapperswil Station)",
         "badge": "Family Zoo & Adventure Play",
         "summary": "Designed specifically for children by the Swiss National Circus Knie, this lakeside zoo lets kids feed giraffes and dwarf goats, ride ponies, explore a pirate ship playground, and watch sea lion demonstrations.",
-        "tip": "Walk across the wooden lake bridge (Holzbrücke) from Rapperswil to Hurden afterward for an easy stroller-friendly lakeside stroll."
+        "tip": "Walk across the wooden lake bridge (Holzbrücke) from Rapperswil to Hurden afterward for an easy stroller-friendly lakeside stroll.",
+        "imageUrl": "/images/blogs/blog-spot-112.jpg"
       },
       {
         "rank": 9,
@@ -89,7 +97,8 @@ const BLOG_POSTS = [
         "location": "Zürichbergstrasse 221, 8044 Zürich (Tram 6 to Zoo)",
         "badge": "All-Weather · Tropical Dome & Playparks",
         "summary": "Step into an 11,000 m² Madagascar rainforest ecosystem with free-roaming lemurs, chameleons, and a treetop canopy walkway, surrounded by multiple themed adventure playgrounds and the Zoolino petting farm.",
-        "tip": "A top pick on cold or rainy days — the tropical hall stays warm and humid all year."
+        "tip": "A top pick on cold or rainy days — the tropical hall stays warm and humid all year.",
+        "imageUrl": "/images/blogs/blog-excel-spot-1784120137237-61.jpg"
       },
       {
         "rank": 10,
@@ -98,7 +107,8 @@ const BLOG_POSTS = [
         "location": "Seestrasse 27, 8002 Zürich (Directly at Bahnhof Zürich Enge)",
         "badge": "Indoor Interactive Game Zone",
         "summary": "Football-mad kids love the giant walk-in pinball challenge, interactive dribbling and kicking arenas, and seeing the original World Cup Trophy, located just a 5-minute walk from Rentenwiese and Enge lakeside parks.",
-        "tip": "After the museum, walk 400 meters down to Arboretum & Rentenwiese for lakeside ice cream and open lawn play."
+        "tip": "After the museum, walk 400 meters down to Arboretum & Rentenwiese for lakeside ice cream and open lawn play.",
+        "imageUrl": "/images/events/event-fifa-museum-family-sundays.jpg"
       }
     ],
     "internalLinks": [
@@ -125,7 +135,7 @@ const BLOG_POSTS = [
     "category": "City Guide · Lucerne",
     "readTime": "7 min read",
     "publishedAt": "2026-06-30",
-    "heroImage": "https://lh3.googleusercontent.com/place-photos/AL8-SNEbL7w3-7g3wP6nQ9c_c_8j6K2r4W3R1oY5-v_s6X4t2L1p8m9k_j2h3g4f5d6s7a8=s1600-w1000",
+    "heroImage": "/images/events/event-verkehrshaus-planetarium-kids.jpg",
     "intro": "Framed by Mount Pilatus, Mount Rigi, and the fjords of Lake Lucerne (Vierwaldstättersee), Lucerne is a paradise for families. Within minutes of Lucerne's medieval Chapel Bridge, kids can dig in real construction excavators, swim at a sandy lakeside beach, or ride a historic cogwheel train to mountain adventure playgrounds. Here are the 10 best verified kids spots in and around Lucerne.",
     "items": [
       {
@@ -135,7 +145,8 @@ const BLOG_POSTS = [
         "location": "Lidostrasse 5, 6006 Luzern (Bus 6/8/24, S-Bahn to Luzern Verkehrshaus, or Lake Steamer)",
         "badge": "Must-Visit · Indoor & Outdoor Adventure",
         "summary": "Switzerland’s most visited museum is a giant hands-on playground for kids: climb inside real locomotives and airplanes, operate mini-excavators and cranes in the outdoor Roadwork Zone (Strassenbau-Arena), splash in the central water basin with pedal boats, and visit the Planetarium.",
-        "tip": "Bring a change of clothes in summer for the outdoor water play basin and mini-traffic school."
+        "tip": "Bring a change of clothes in summer for the outdoor water play basin and mini-traffic school.",
+        "imageUrl": "/images/events/event-verkehrshaus-planetarium-kids.jpg"
       },
       {
         "rank": 2,
@@ -144,7 +155,8 @@ const BLOG_POSTS = [
         "location": "Lidostrasse 6A, 6006 Luzern (Right next to Verkehrshaus)",
         "badge": "Lakeside Beach & Playpark",
         "summary": "Stretching 300 meters along Lake Lucerne with views of Pilatus and the Alps, Lido Luzern offers a shallow sandy beach, a heated outdoor children’s pool, shaded adventure playground equipment, and expansive picnic lawns.",
-        "tip": "Playgrounds and beach promenade access are often open outside peak swimming season for scenic family walks."
+        "tip": "Playgrounds and beach promenade access are often open outside peak swimming season for scenic family walks.",
+        "imageUrl": "/images/blogs/blog-spot-10.jpg"
       },
       {
         "rank": 3,
@@ -153,7 +165,8 @@ const BLOG_POSTS = [
         "location": "Inseliquai, 6005 Luzern (3 min walk from Luzern Main Station & KKL)",
         "badge": "Free · Central Lakeside Playpark",
         "summary": "Right next to Lucerne railway station and the boat piers, Inseli Park offers shaded lawns, climbing structures, and a safe place for kids to burn energy before or after a Lake Lucerne boat cruise.",
-        "tip": "Grab pastries at the station and enjoy a lakeside break here while waiting for your paddle steamer."
+        "tip": "Grab pastries at the station and enjoy a lakeside break here while waiting for your paddle steamer.",
+        "imageUrl": "/images/blogs/blog-spot-42.webp"
       },
       {
         "rank": 4,
@@ -162,7 +175,8 @@ const BLOG_POSTS = [
         "location": "6410 Rigi Scheidegg (Cable car from Kräbel or panoramic walk from Rigi Kaltbad)",
         "badge": "Free Playground · Mountain Panorama",
         "summary": "Perched high above Lake Lucerne and Lake Zug, Rigi Scheidegg features a giant wooden Noah’s Ark climbing ship, trampoline, zip line, and barbecue fire pits with 360-degree views of the Swiss Alps.",
-        "tip": "Pair with the flat, stroller-friendly panoramic walk from Rigi Kaltbad to Rigi First and Scheidegg."
+        "tip": "Pair with the flat, stroller-friendly panoramic walk from Rigi Kaltbad to Rigi First and Scheidegg.",
+        "imageUrl": "/images/blogs/blog-spot-129.jpg"
       },
       {
         "rank": 5,
@@ -171,7 +185,8 @@ const BLOG_POSTS = [
         "location": "Seestrasse 12, 6052 Hergiswil (10 min by S4/S5 train from Luzern)",
         "badge": "Free Outdoor Park · Glass & Water Play",
         "summary": "At the historic Hergiswil Glassworks on the shore of Lake Lucerne, kids can race marbles down a 7-meter glass ball track, explore a giant quartz sandpit, play with water Archimedes screws, and watch live glassblowers at work.",
-        "tip": "Reachable directly by boat from Lucerne or a 10-minute train ride to Hergiswil."
+        "tip": "Reachable directly by boat from Lucerne or a 10-minute train ride to Hergiswil.",
+        "imageUrl": "/images/blogs/blog-osm-spot-5883.jpg"
       },
       {
         "rank": 6,
@@ -180,7 +195,8 @@ const BLOG_POSTS = [
         "location": "Parkstrasse 40, 6410 Goldau (5 min walk from Arth-Goldau Station)",
         "badge": "Wildlife Park & Adventure Playgrounds",
         "summary": "Set among giant moss-covered boulders from the historic 1806 Goldau landslide, children can hand-feed free-roaming sika and fallow deer, watch bears and wolves share a habitat, and climb extensive wooden adventure playgrounds.",
-        "tip": "Buy a bag of special animal feed at the entrance — the free-roaming deer eat gentle pellets right out of kids’ hands!"
+        "tip": "Buy a bag of special animal feed at the entrance — the free-roaming deer eat gentle pellets right out of kids’ hands!",
+        "imageUrl": "/images/events/event-tierpark-goldau-ranger.jpg"
       },
       {
         "rank": 7,
@@ -189,7 +205,8 @@ const BLOG_POSTS = [
         "location": "Luzernerstrasse, 6010 Kriens (Near Pilatus Valley Station)",
         "badge": "Free · Historic Villa Park & Playground",
         "summary": "Located in Kriens at the foot of Mount Pilatus, Bellpark offers mature shade trees, modern climbing towers, swings, water play features, and open meadows.",
-        "tip": "Stop here before or after riding the Pilatus gondola up to Fräkmüntegg’s dragon treetop path."
+        "tip": "Stop here before or after riding the Pilatus gondola up to Fräkmüntegg’s dragon treetop path.",
+        "imageUrl": "/images/blogs/blog-osm-spot-1886.jpg"
       },
       {
         "rank": 8,
@@ -198,7 +215,8 @@ const BLOG_POSTS = [
         "location": "Udligenswilerstrasse / Horw, Lucerne Region",
         "badge": "Indoor Rainy-Day Escape",
         "summary": "When rain clouds roll over Mount Pilatus, this indoor play center keeps toddlers and older kids active with multi-level climbing mazes, tube slides, ball pits, and soft-play arenas.",
-        "tip": "Don’t forget non-slip grip socks for the climbing structures and trampolines."
+        "tip": "Don’t forget non-slip grip socks for the climbing structures and trampolines.",
+        "imageUrl": "/images/blogs/blog-spot-60.jpg"
       },
       {
         "rank": 9,
@@ -207,7 +225,8 @@ const BLOG_POSTS = [
         "location": "Seestrasse, 6060 Sarnen (20 min south of Lucerne via S5 train)",
         "badge": "Free · Pirate Ship Lakeside Playground",
         "summary": "One of Central Switzerland’s finest lakeside playgrounds, featuring a massive wooden pirate ship, water play channels, climbing nets, and direct lakeside promenade access in Sarnen.",
-        "tip": "Stroller-friendly lakeside paths start right next to the playground."
+        "tip": "Stroller-friendly lakeside paths start right next to the playground.",
+        "imageUrl": "/images/blogs/blog-excel-spot-1784120070187-33.jpg"
       },
       {
         "rank": 10,
@@ -216,7 +235,8 @@ const BLOG_POSTS = [
         "location": "6317 Zugerberg (Funicular from Schönegg near Zug/Lucerne)",
         "badge": "Free · Mountain Theme Playground",
         "summary": "At the top of the Zugerberg funicular, the large Zugiblubbi adventure playground features climbing castles, rope courses, wooden huts, and Swiss barbecue pits (Schweizer Familie Feuerstellen) overlooking Lake Zug.",
-        "tip": "Follow the short, stroller-accessible Zugiblubbi moorland treasure trail starting right from the playground."
+        "tip": "Follow the short, stroller-accessible Zugiblubbi moorland treasure trail starting right from the playground.",
+        "imageUrl": "/images/driving/drive_autumn_2_zugerberg.jpg"
       }
     ],
     "internalLinks": [
@@ -243,7 +263,7 @@ const BLOG_POSTS = [
     "category": "Region Guide · Interlaken & Jungfrau",
     "readTime": "8 min read",
     "publishedAt": "2026-06-30",
-    "heroImage": "https://lh3.googleusercontent.com/place-photos/AL8-SNH4k9j2L1m8n7b6v5c4x3z2a1s9d8f7g6h5j4k3l2p1o0i9u8y7t6r5e4w3q2=s1600-w1000",
+    "heroImage": "/images/blogs/blog-spot-16.jpg",
     "intro": "Few places on Earth can match the Bernese Oberland for family adventures. Around Interlaken, Lauterbrunnen, Mürren, Grindelwald, and Hasliberg, children play on giant alpine flowers facing the Eiger, Mönch, and Jungfrau, roll wooden marbles down kilometer-long forest tracks, and explore historic Swiss farmhouses. Here are the 10 best verified playparks and family attractions in the Interlaken & Jungfrau Region.",
     "items": [
       {
@@ -253,7 +273,8 @@ const BLOG_POSTS = [
         "location": "Allmendhubel, 3825 Mürren (Funicular from car-free Mürren)",
         "badge": "Iconic Alpine Playpark · 1,907m Altitude",
         "summary": "Arguably Switzerland’s most scenic playground! Perched at 1,907m above car-free Mürren with direct views of the Eiger, Mönch, and Jungfrau, children climb oversized alpine Gentian and Edelweiss flowers, crawl through marmot tunnels, ride a zip line, and splash in a mountain water play stream right outside the Panorama Restaurant.",
-        "tip": "Ride the historic Allmendhubel funicular up, let the kids play for two hours, and walk down the easy Flower Trail back to Mürren."
+        "tip": "Ride the historic Allmendhubel funicular up, let the kids play for two hours, and walk down the easy Flower Trail back to Mürren.",
+        "imageUrl": "/images/blogs/blog-spot-16.jpg"
       },
       {
         "rank": 2,
@@ -262,7 +283,8 @@ const BLOG_POSTS = [
         "location": "Bort Middle Station, 3818 Grindelwald (First Gondola to Bort)",
         "badge": "Free with Gondola · 700 m² Mountain Playpark",
         "summary": "Located at the middle station (1,570m) of the Grindelwald-First gondola, this 700 m² alpine playground features climbing towers, balancing logs, a mountain brook water play area, sandpit, and trampolines right beneath the dramatic Wetterhorn glacier walls.",
-        "tip": "Parents can relax on the sun terrace of Bergrestaurant Bort directly beside the fenced play zone."
+        "tip": "Parents can relax on the sun terrace of Bergrestaurant Bort directly beside the fenced play zone.",
+        "imageUrl": "/images/blogs/blog-spot-19.jpg"
       },
       {
         "rank": 3,
@@ -271,7 +293,8 @@ const BLOG_POSTS = [
         "location": "First Mountain Station, 3818 Grindelwald",
         "badge": "Alpine Thrill · Family Viewpoint",
         "summary": "At the top of the First gondola (2,168m), walk across a thrilling metal cliffside catwalk and a 45-meter glass-floored lookout platform jutting out toward the Eiger, before taking the easy family walk to the mirror-like Bachalpsee lake.",
-        "tip": "The First Cliff Walk itself is free once you take the gondola to First."
+        "tip": "The First Cliff Walk itself is free once you take the gondola to First.",
+        "imageUrl": "/images/blogs/blog-spot-128.jpg"
       },
       {
         "rank": 4,
@@ -280,7 +303,8 @@ const BLOG_POSTS = [
         "location": "Museumsstrasse 100, 3858 Hofstetten bei Brienz (20 min from Interlaken)",
         "badge": "Must-Visit · 100+ Historic Buildings & Farm Animals",
         "summary": "Spread across 66 hectares above Lake Brienz, Ballenberg brings Swiss rural history to life with over 100 original centuries-old farmhouses, live blacksmithing, bread-baking, cheese-making, 250+ native farm animals to pet, a historic carousel, and hands-on children’s play barns.",
-        "tip": "Rent a wooden handcart (Leiterwagen) at the entrance for tired little legs and picnic bags."
+        "tip": "Rent a wooden handcart (Leiterwagen) at the entrance for tired little legs and picnic bags.",
+        "imageUrl": "/images/events/event-ballenberg-open-air-museum.jpg"
       },
       {
         "rank": 5,
@@ -289,7 +313,8 @@ const BLOG_POSTS = [
         "location": "Wagnerenstrasse, 3800 Interlaken (15 min walk from Interlaken West)",
         "badge": "Forest Treetop Courses · All Skill Levels",
         "summary": "Tucked into a shaded forest in Interlaken, this treetop adventure park offers 9 courses with over 120 obstacles — from low-to-the-ground butterfly courses for young beginners where parents can walk alongside, up to 20-meter-high zip lines for teens.",
-        "tip": "Great on warm summer days because the entire course is shaded under tall forest trees."
+        "tip": "Great on warm summer days because the entire course is shaded under tall forest trees.",
+        "imageUrl": "/images/blogs/blog-spot-131.jpg"
       },
       {
         "rank": 6,
@@ -298,7 +323,8 @@ const BLOG_POSTS = [
         "location": "Strandbadstrasse 44, 3800 Unterseen / Interlaken",
         "badge": "All-Weather Aquatic Center & Water Slide",
         "summary": "Located between Interlaken and Lake Thun with direct views of the Jungfrau massif, Bödelibad offers an indoor 25m pool, toddler paddling area, outdoor 50m summer pool, diving towers, a giant wide water slide, and a spacious lawn playground.",
-        "tip": "Your #1 rainy-day backup in Interlaken when mountain tops are in the clouds."
+        "tip": "Your #1 rainy-day backup in Interlaken when mountain tops are in the clouds.",
+        "imageUrl": "/images/blogs/blog-osm-spot-1098.webp"
       },
       {
         "rank": 7,
@@ -307,7 +333,8 @@ const BLOG_POSTS = [
         "location": "6084 Hasliberg Reuti / Bidmi (Brünig – Hasliberg)",
         "badge": "Interactive Forest Play Trail",
         "summary": "One of the Bernese Oberland’s most creative family experiences: buy a wooden marble at the cable car station and follow the forest trail past 11 giant handcrafted wooden marble runs built into streams, waterwheels, and log towers.",
-        "tip": "Combine with the Muggestutz Dwarf Trail (Zwergenweg) on Hasliberg for a full day of storytelling play."
+        "tip": "Combine with the Muggestutz Dwarf Trail (Zwergenweg) on Hasliberg for a full day of storytelling play.",
+        "imageUrl": "/images/blogs/blog-osm-spot-2891.webp"
       },
       {
         "rank": 8,
@@ -316,7 +343,8 @@ const BLOG_POSTS = [
         "location": "Im Schilt, 3826 Lauterbrunnen",
         "badge": "Heated Outdoor Pool · Valley of 72 Waterfalls",
         "summary": "Swim in heated crystal-clear mountain water while looking directly up at the 300-meter Staubbachfall waterfall and vertical limestone cliffs of Lauterbrunnen Valley, complete with a kids paddling pool and playground.",
-        "tip": "A refreshing stop after walking the flat Lauterbrunnen waterfall valley trail."
+        "tip": "A refreshing stop after walking the flat Lauterbrunnen waterfall valley trail.",
+        "imageUrl": "/images/blogs/blog-osm-spot-383.jpg"
       },
       {
         "rank": 9,
@@ -325,7 +353,8 @@ const BLOG_POSTS = [
         "location": "Spirenwaldstrasse, 3803 Beatenberg (Bus 101 from Interlaken West)",
         "badge": "Indoor Pool · Jungfrau Panorama",
         "summary": "Perched on the sunny terrace of Beatenberg high above Lake Thun, this indoor pool features floor-to-ceiling windows facing the Eiger, Mönch, and Jungfrau.",
-        "tip": "Combine with a ride up to Niederhorn to spot wild alpine ibex and marmots."
+        "tip": "Combine with a ride up to Niederhorn to spot wild alpine ibex and marmots.",
+        "imageUrl": "/images/blogs/blog-osm-spot-1583.jpg"
       },
       {
         "rank": 10,
@@ -334,7 +363,8 @@ const BLOG_POSTS = [
         "location": "3700 Spiez on Lake Thun (15 min by train from Interlaken)",
         "badge": "Indoor Play & Lakeside Castle Bay",
         "summary": "Located in picturesque Spiez on Lake Thun, kids can enjoy indoor play structures or head down to the Spiez Castle bay (Spiezer Bucht) with its lakeside adventure playground, minigolf, and paddle boats.",
-        "tip": "Take the Lake Thun steamer from Interlaken West to Spiez for an unforgettable family cruise."
+        "tip": "Take the Lake Thun steamer from Interlaken West to Spiez for an unforgettable family cruise.",
+        "imageUrl": "/images/blogs/blog-spot-22.jpg"
       }
     ],
     "internalLinks": [
@@ -380,7 +410,8 @@ const BLOG_POSTS = [
         "location": "Grindelwald / Wengen – Männlichen to Kleine Scheidegg (Canton Bern)",
         "badge": "Easy · 4.7 km · 1h 40m · ↑ 65 m · Iconic Panorama",
         "summary": "Starting right below the giant wooden Royal Walk crown and alpine cow playground at Männlichen (2,229m), this wide, gently descending balcony trail walks straight toward the towering Eiger, Mönch, and Jungfrau massifs to Kleine Scheidegg.",
-        "tip": "Before starting the walk, let the kids explore the giant Sennenspielplatz (giant wooden cow playground) at Männlichen station."
+        "tip": "Before starting the walk, let the kids explore the giant Sennenspielplatz (giant wooden cow playground) at Männlichen station.",
+        "imageUrl": "/images/blogs/blog-hike-iconic-maennlichen-kleine-scheidegg-panoramaw.jpg"
       },
       {
         "rank": 3,
@@ -389,7 +420,8 @@ const BLOG_POSTS = [
         "location": "Rotenboden – Riffelsee – Riffelberg, Zermatt (Canton Valais)",
         "badge": "Easy · 2.7 km · 1h 05m · ↑ 40 m / ↓ 250 m",
         "summary": "Ride the historic Gornergrat cogwheel railway to Rotenboden (2,815m) and walk down past the world-famous Riffelsee lake, where the Matterhorn reflects like a mirror in calm morning water, continuing gently down to Riffelberg.",
-        "tip": "Go on the first morning train for the clearest, wind-free reflection of the Matterhorn in Riffelsee."
+        "tip": "Go on the first morning train for the clearest, wind-free reflection of the Matterhorn in Riffelsee.",
+        "imageUrl": "/images/blogs/blog-hike-iconic-rotenboden-riffelsee-riffelberg-zermat.jpg"
       },
       {
         "rank": 4,
@@ -407,7 +439,8 @@ const BLOG_POSTS = [
         "location": "Aareschlucht West (Meiringen) to East (Innertkirchen, Canton Bern)",
         "badge": "Easy · 5.8 km · 1h 45m · ↑ 93 m · Weatherproof Gorge",
         "summary": "Walk along safe wooden boardwalks and rock tunnels bolted into the sheer 200-meter limestone walls of the Aare Gorge, where turquoise glacier water thunders just meters below your feet, plus a great playground at the West entrance.",
-        "tip": "The Zentralbahn MIB train stops right inside the rock at Aareschlucht Ost to take you effortlessly back to the West entrance."
+        "tip": "The Zentralbahn MIB train stops right inside the rock at Aareschlucht Ost to take you effortlessly back to the West entrance.",
+        "imageUrl": "/images/blogs/blog-hike-iconic-aareschlucht-gorge-meiringen.jpg"
       },
       {
         "rank": 6,
@@ -425,7 +458,8 @@ const BLOG_POSTS = [
         "location": "First Mountain Station – Bachalpsee (Canton Bern)",
         "badge": "Easy · 6.0 km round-trip · 1h 50m · ↑ 233 m",
         "summary": "A wide gravel alpine path leading from the First gondola station (and First Cliff Walk) to the twin alpine lakes of Bachalpsee, where snow-capped Schreckhorn peaks reflect in crystal water and marmots whistle on the grassy slopes.",
-        "tip": "From Bachalpsee, return to First and ride the gondola one stop down to Bort Alpine Playground!"
+        "tip": "From Bachalpsee, return to First and ride the gondola one stop down to Bort Alpine Playground!",
+        "imageUrl": "/images/blogs/blog-hike-iconic-first-bachalpsee-grindelwald.jpg"
       },
       {
         "rank": 8,
@@ -489,7 +523,8 @@ const BLOG_POSTS = [
         "location": "Wasserauen – Ebenalp – Seealpsee – Wasserauen (Canton Appenzell Innerrhoden)",
         "badge": "Moderate · 7.7 km · 3h 20m · ↑ 134 m / ↓ 860 m",
         "summary": "Take the cable car from Wasserauen to Ebenalp, walk right through the illuminated prehistoric Wildkirchli caves (where cave bear bones were found!), pass the iconic cliffside Berggasthaus Äscher, and descend to emerald-green Seealpsee before returning to Wasserauen.",
-        "tip": "For younger kids, you can walk Ebenalp → Caves → Äscher and return up to the Ebenalp cable car (45 mins) to skip the steep descent to Seealpsee."
+        "tip": "For younger kids, you can walk Ebenalp → Caves → Äscher and return up to the Ebenalp cable car (45 mins) to skip the steep descent to Seealpsee.",
+        "imageUrl": "/images/blogs/blog-hike-iconic-ebenalp-seealpsee-wasserauen.jpg"
       },
       {
         "rank": 2,
@@ -507,7 +542,8 @@ const BLOG_POSTS = [
         "location": "Handegg – Gelmersee Loop (Canton Bern / Haslital)",
         "badge": "Moderate · 4.7 km · 1h 55m · ↑ 201 m · Sure-Footed Kids (8+)",
         "summary": "Begin by riding the open-air Gelmerbahn — rollercoaster-steep at 106% gradient — up to the dazzling turquoise reservoir of Gelmersee (1,850m), then hike the rocky, waterfall-fed loop all the way around the high-alpine lake.",
-        "tip": "Requires sure-footedness and sturdy hiking boots; book your Gelmerbahn ascent and descent tickets ahead of time."
+        "tip": "Requires sure-footedness and sturdy hiking boots; book your Gelmerbahn ascent and descent tickets ahead of time.",
+        "imageUrl": "/images/blogs/blog-hike-iconic-gelmersee-rundwanderung-grimsel.jpg"
       },
       {
         "rank": 4,
@@ -570,7 +606,8 @@ const BLOG_POSTS = [
         "location": "Lombachalp – Augstmatthorn – Harder Kulm / Lombachalp (Canton Bern)",
         "badge": "Moderate · 10.6 km · 5h 50m · ↑ 759 m",
         "summary": "Starting from the high moorland of Lombachalp (reachable by PostBus from Habkern/Interlaken), climb the emerald ridge of the Augstmatthorn — famous for its large colony of wild alpine ibex and dizzying views down to turquoise Lake Brienz.",
-        "tip": "Recommended for sure-footed older children and teens with good stamina."
+        "tip": "Recommended for sure-footed older children and teens with good stamina.",
+        "imageUrl": "/images/blogs/blog-hike-iconic-augstmatthorn-ibex-ridge-lombachalp.jpg"
       }
     ],
     "internalLinks": [
@@ -715,7 +752,7 @@ const BLOG_POSTS = [
     "category": "Thermal Spas & Pools",
     "readTime": "8 min read",
     "publishedAt": "2026-11-11",
-    "heroImage": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsWaq5cSUyJdl57V8-ynHivWr603ZVgMI4kiER6yYFqmfl4rClXH_k8-ZKAjFc6Tzn976plRaRRcDgjC0cHjYZ4tTlWTUDRNs9BiZxohekLGCKD6qhiCOvt2VbqjplZjLTgvlX=s4800-w1200",
+    "heroImage": "/images/blogs/blog-spot-24.jpg",
     "intro": "If you live in Switzerland long enough, you learn two things quickly: first, Swiss mineral baths are extraordinary when it's cold, foggy, or pouring rain outside; second, every thermal bath has completely different rules about kids. Some places put out rubber ducks and warm paddling pools for six-month-olds, while others politely turn away toddlers under 4 — or ask families with kids to wrap up by 5:00 PM so adults can soak in silence. Here are the 10 mineral and thermal baths around Switzerland that genuinely work for families, along with the honest age rules we checked before you pack the swim bag.",
     "table": {
       "title": "Quick Reference: Family Age Limits & Best Ages",
@@ -807,14 +844,15 @@ const BLOG_POSTS = [
         "location": "Rathausstrasse 32, 3954 Leukerbad (SBB train to Leuk, then LLB Bus 471 uphill)",
         "badge": "All Ages · Waterslides & Thermal Pools",
         "summary": "If your kids want actual action alongside soothing 36°C–43°C mineral water, Leukerbad Therme wins effortlessly. Outside, steam rises off warm pools surrounded by sheer Valais limestone cliffs; inside, children get two huge water slides (the X-tube Badnerblitz and wide family Bürgerblitz) plus a shallow paddling zone with spray toys.",
-        "tip": "Children under 6 usually enter free, and because it is built for families, nobody gives you sideways glances when kids splash — just keep the quiet 16+ sauna area for adult-only shifts."
+        "tip": "Children under 6 usually enter free, and because it is built for families, nobody gives you sideways glances when kids splash — just keep the quiet 16+ sauna area for adult-only shifts.",
+        "imageUrl": "/images/blogs/blog-spot-24.jpg"
       },
       {
         "rank": 2,
         "name": "Therme Zurzach (Bad Zurzach)",
         "location": "Dr. Martin Erb-Strasse 11, 5330 Bad Zurzach (5 min walk from Bad Zurzach station)",
         "badge": "All Ages · Papa Moll Toddler Pool",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsWaq5cSUyJdl57V8-ynHivWr603ZVgMI4kiER6yYFqmfl4rClXH_k8-ZKAjFc6Tzn976plRaRRcDgjC0cHjYZ4tTlWTUDRNs9BiZxohekLGCKD6qhiCOvt2VbqjplZjLTgvlX=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-therme-zurzach-bad-zurzach.jpg",
         "actionHref": "/schwimmbaeder/aargau",
         "actionLabel": "Browse Pools in Canton Aargau",
         "summary": "Zurzach is one of the easiest no-stress thermal trips from Zürich, Aargau, or Basel. Babies and toddlers have their very own Papa Moll water playground with gentle fountains and warm shallow water, while older kids love drifting around the outdoor flow channel and bubbling hot whirlpools.",
@@ -825,7 +863,7 @@ const BLOG_POSTS = [
         "name": "Mineralbad & Spa Rigi Kaltbad",
         "location": "Zentrum 6, 6356 Rigi Kaltbad (Car-free! Cogwheel train from Vitznau or cable car from Weggis)",
         "badge": "All Ages (Under 4 Free) · Car-Free Mountain View",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd9gnkntJthafKJKuFQULDsMQ5I1F4sXpxkffB5_778gatZ947cEH1yWP0Xy-AaYSekYCH89Xa4b7ayCE757KkHxqsCWgloa5YsqIr2G5utmDFZdL3iP2WaWqnjxG2VaPVhthxmEQoTRlMe=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-mineralbad-spa-rigi-kaltbad.jpg",
         "actionHref": "/schwimmbaeder/luzern",
         "actionLabel": "Browse Pools around Lake Lucerne",
         "summary": "Designed by Swiss architect Mario Botta, this stone-and-glass mountain bath sits right on the sunny car-free terrace of Rigi Kaltbad. Families soak outdoors in 35°C mineral water while clouds drift over Lake Lucerne below. There are no loud water slides here, making it perfect after a morning winter walk or stroller hike.",
@@ -838,14 +876,15 @@ const BLOG_POSTS = [
         "location": "Avenue des Bains 22, 1400 Yverdon-les-Bains (Short walk/bus from Yverdon SBB)",
         "badge": "From Birth · Three Mineral Pools",
         "summary": "One of the rare Swiss thermal baths that explicitly welcomes babies from birth alongside big spacious outdoor pools heated around 34°C. It feels relaxed and neighborhood-friendly rather than overly precious, with plenty of room for kids to paddle gently while parents lean against hydro-massage jets.",
-        "tip": "For infants, the bath recommends keeping dips brief (roughly one minute per month of baby’s age) and warming up immediately in hooded towels between swims."
+        "tip": "For infants, the bath recommends keeping dips brief (roughly one minute per month of baby’s age) and warming up immediately in hooded towels between swims.",
+        "imageUrl": "/images/blogs/blog-osm-spot-6310.jpg"
       },
       {
         "rank": 5,
         "name": "Les Bains de la Gruyère (Charmey)",
         "location": "Gros-Plan 30, 1637 Charmey (TPF Bus from Bulle directly to Charmey)",
         "badge": "All Ages (Under 5 Free) · Pre-Alps Panorama",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdEFqTuTd690KgW6QH1kmsLfslZpkRl6OD3-4nXgITSj-Pe8M79Dx3n7-H38y1JkThI7m_yuJNEQkvIGedVmakXzcxD0kfyhoovsMHIzEJ02bIMnKi9WP88JJUJCTkIdyRrPGEb_cMyg50=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-les-bains-de-la-gruyere-charmey.jpg",
         "actionHref": "/schwimmbaeder/freiburg",
         "actionLabel": "Browse Pools in Canton Fribourg",
         "summary": "Warm mineral water meets wooden Pre-Alps chalets and green hillsides right behind Charmey. Families get full access to both large indoor and outdoor mineral pools (33°C–34°C) with swan-neck showers and current channels, making it a huge hit after visiting Gruyères Castle or the Cailler chocolate factory nearby.",
@@ -856,7 +895,7 @@ const BLOG_POSTS = [
         "name": "Bogn Engiadina Scuol (Lower Engadin)",
         "location": "Via dals Bogns 323, 7550 Scuol (Train or Engadin Bus to Scuol-Tarasp)",
         "badge": "All Ages After 10:30 AM · Mountain Mineral Springs",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfMqL7x5Rqj0WvygyBBAhGB2uUTqoUrFL6tayttKBwheZcm5Qx5yOSdWapZLPqa04uVqSC8ak4OtwUDsUR1LlbHPGY8Pne0WmA5sf_npayCVzLS7edsWc9_MH659ise5qKpZ212=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-bogn-engiadina-scuol-lower-engadin.jpg",
         "actionHref": "/schwimmbaeder/graubuenden",
         "actionLabel": "Browse Pools in Graubünden",
         "summary": "Fed by Scuol’s famous natural carbonated mineral springs, Bogn Engiadina feels bright, mountain-fresh, and welcoming once morning quiet hours wrap up. Kids love the outdoor pool looking out over Lower Engadin snowy peaks and the indoor bubble grottos.",
@@ -879,7 +918,7 @@ const BLOG_POSTS = [
         "name": "Tamina Therme (Bad Ragaz)",
         "location": "Hans Albrecht-Strasse, 7310 Bad Ragaz (PostBus from Bad Ragaz SBB)",
         "badge": "Minimum Age 3+ · Architectural Warm Springs",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcGTPn73iiv4vbx1mOzHLCq_MJsdRmUizjLKpqnbe8RXvcQnVbBD2eN7phIIyZ7yxywpw9-y2to2p1uNz3l059t4OqoNKGtWUqBqgHdIqcefkk8r35yMspHy3EmAqg93HTnX61Uz6XcxEI=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-tamina-therme-bad-ragaz.webp",
         "actionHref": "/schwimmbaeder/st-gallen",
         "actionLabel": "Browse Pools in Canton St. Gallen",
         "summary": "With soaring white oval pillars and natural 36.5°C spring water piped straight from the Tamina Gorge, Tamina Therme feels like bathing inside a sunlit sculpture. It is quieter than an adventure park, making it wonderful for calm kids who enjoy floating warmly under the open winter sky.",
@@ -892,14 +931,15 @@ const BLOG_POSTS = [
         "location": "Route des Bains 48, 1892 Lavey-les-Bains (SBB to St-Maurice, then short bus/shuttle)",
         "badge": "Minimum Age 4+ · Warmest Thermal Water in CH",
         "summary": "Sitting right where the Rhône valley narrows near St-Maurice, Lavey draws Switzerland’s warmest natural underground thermal water (up to 36°C outdoors even during snowstorms). The huge outdoor pool stays mesmerizing with colored night lights, mushroom waterfalls, and river currents.",
-        "tip": "Do not bring toddlers under 4 — staff strictly enforce the 4+ minimum age rule (carry ID if your child looks young for 4!)."
+        "tip": "Do not bring toddlers under 4 — staff strictly enforce the 4+ minimum age rule (carry ID if your child looks young for 4!).",
+        "imageUrl": "/images/blogs/blog-spot-133.webp"
       },
       {
         "rank": 10,
         "name": "sole uno Wellness-Welt (Rheinfelden)",
         "location": "Roberstenstrasse 31, 4310 Rheinfelden (10 min walk from Rheinfelden SBB)",
         "badge": "Minimum Age 4+ · Dead-Sea Salt Floating",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdmIaYyYHLA7TIp-AVtFVzdqGfvkVR0EH0WCVdmkStOwHI1ODbWJ1k5B4NmyM_hPlaV6Nc4ckqOJjWqW_GUbBk0yuqFXrfLgOx7R1vf7RELrKeAE7lEEBtk29fYH_8l0G_U1Mkz=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-sole-uno-wellness-welt-rheinfelden.jpg",
         "actionHref": "/schwimmbaeder/aargau",
         "actionLabel": "Browse Pools in Canton Aargau",
         "summary": "Children aged 4+ are endlessly fascinated by the 12% concentrated saltwater \"Intensive Brine\" pool at sole uno — where they float weightlessly on their backs like corks without even trying. Combined with the outdoor brine river, tropical rain showers, and fire/ice pools, it feels like a mini science experiment and spa rolled into one.",
@@ -949,7 +989,8 @@ const BLOG_POSTS = [
         "location": "Meiringen – Innertkirchen, Bernese Oberland (MIB train stops directly at both West & East gates)",
         "badge": "Cool Canyon · 5.8 km · Stroller-Friendly (West Gate)",
         "summary": "When Bern or Interlaken bakes above 30°C, Aareschlucht acts like natural air-conditioning. Wooden boardwalks bolted straight into 200-meter limestone walls hover over the rushing turquoise Aare river through rocky tunnels and narrow mossy chasms where sunlight barely hits.",
-        "tip": "Bring a light fleece even in July — inside the tightest rock chambers it easily drops 10°C cooler than outside. Enter via the West Entrance if bringing a stroller."
+        "tip": "Bring a light fleece even in July — inside the tightest rock chambers it easily drops 10°C cooler than outside. Enter via the West Entrance if bringing a stroller.",
+        "imageUrl": "/images/blogs/blog-hike-iconic-aareschlucht-gorge-meiringen.jpg"
       },
       {
         "rank": 3,
@@ -985,7 +1026,8 @@ const BLOG_POSTS = [
         "location": "Grindelwald Terminal or Wengen Cable Car up to Männlichen (2,225m)",
         "badge": "2,200m Fresh Air · 4.7 km Gentle Ridge · Stroller-Friendly",
         "summary": "At over 2,200 meters, crisp mountain air blows right off the Eiger, Mönch, and Jungfrau glaciers, making noon walks comfortable all summer long. Start right at the famous Giant Cow wooden playground at Männlichen summit and coast mostly gently downhill all the way to Kleine Scheidegg.",
-        "tip": "Arrive early so the kids get 45 minutes on the Männlichen Alpine Herdsman playground before starting the walk — trying to drag them past it on an afternoon deadline is impossible!"
+        "tip": "Arrive early so the kids get 45 minutes on the Männlichen Alpine Herdsman playground before starting the walk — trying to drag them past it on an afternoon deadline is impossible!",
+        "imageUrl": "/images/blogs/blog-hike-iconic-maennlichen-kleine-scheidegg-panoramaw.jpg"
       },
       {
         "rank": 7,
@@ -994,7 +1036,8 @@ const BLOG_POSTS = [
         "location": "Grindelwald Firstbahn Gondola to First (2,167m)",
         "badge": "Glacier Lake & Trottibikes · 6 km Return (Short) / 11.5 km",
         "summary": "High meadows dotted with alpine gentians lead along a smooth mountain track to Bachalpsee, where crisp snowmelt pools invite tired feet to cool down while snow-capped Schreckhorn reflects in the water. On the return leg down from Bort, older kids love riding Trottibike scooters straight into Grindelwald.",
-        "tip": "Skip mid-day sun glare by taking the morning gondola up around 08:30 AM — the lake reflection is glassiest before afternoon mountain breezes pick up."
+        "tip": "Skip mid-day sun glare by taking the morning gondola up around 08:30 AM — the lake reflection is glassiest before afternoon mountain breezes pick up.",
+        "imageUrl": "/images/blogs/blog-hike-iconic-first-bachalpsee-grindelwald.jpg"
       },
       {
         "rank": 8,
@@ -1038,7 +1081,8 @@ const BLOG_POSTS = [
         "href": "/schwimmbaeder"
       }
     ],
-    "lang": "en"
+    "lang": "en",
+    "heroImage": "/images/blogs/blog-hike-iconic-aareschlucht-gorge-meiringen.jpg"
   },
   {
     "slug": "best-autumn-family-hikes-switzerland",
@@ -1282,7 +1326,7 @@ const BLOG_POSTS = [
     "category": "Winter Adventure · Sledging",
     "readTime": "8 min read",
     "publishedAt": "2026-11-11",
-    "heroImage": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQ3IPiWuDf0GYGapXGWOffKBpKVmrqjWhH_gJ22_doZKAlPuFweL7dJxF5r78r9yd-N9VSKxc4Xgszg-AG_YE4JxKYyVfAyt4PYxqiQvtnf6Z33geAwl-We4aIkUP8PTfTsgb7zg=s4800-w1200",
+    "heroImage": "/images/blogs/blog-faulhorn-bussalp-big-pintenfritz-grindelwald-berne.jpg",
     "intro": "Every Swiss winter weekend starts with the same kitchen-table debate: do we invest in a full mountain day pass and ride one of Switzerland’s longest alpine descents, or keep it short, affordable, and stress-free near town? Below, we sorted Switzerland’s 11 best family sledging runs strictly from longest to shortest (15 km down to 1 km) alongside real approximate lift and rental costs in CHF — always double-check each resort’s live Pistenbericht winter report before packing the sled.",
     "table": {
       "title": "Distance & Price Cheat Sheet (Sorted Longest to Shortest)",
@@ -1379,7 +1423,7 @@ const BLOG_POSTS = [
         "name": "Faulhorn – Bussalp \"Big Pintenfritz\" (Grindelwald, Bernese Oberland)",
         "location": "Grindelwald-First Gondola up, 2.5h winter hike to Faulhorn (2,680m), sledge to Grindelwald",
         "badge": "15.0 km (5.4 km Bussalp section) · CHF 55 Adult / CHF 29 Child & Half-Fare",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQ3IPiWuDf0GYGapXGWOffKBpKVmrqjWhH_gJ22_doZKAlPuFweL7dJxF5r78r9yd-N9VSKxc4Xgszg-AG_YE4JxKYyVfAyt4PYxqiQvtnf6Z33geAwl-We4aIkUP8PTfTsgb7zg=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-faulhorn-bussalp-big-pintenfritz-grindelwald-berne.jpg",
         "actionHref": "/?hike=hike-iconic-first-bachalpsee-grindelwald",
         "actionLabel": "View Grindelwald-First Trail on Map",
         "summary": "Famously one of Europe’s longest continuous toboggan runs at a jaw-dropping 15 km descending over 1,000 vertical meters beneath the North Face of the Eiger. To earn the full 15 km descent, families take the First gondola up and hike 2.5 hours pulling their sleds to Faulhorn summit — or skip the hike and ride the Grindelwald Bus directly to Bussalp for the gentler 5.4 km lower run!",
@@ -1390,7 +1434,7 @@ const BLOG_POSTS = [
         "name": "Melchsee-Frutt to Stöckalp (Central Switzerland’s Longest)",
         "location": "Stöckalp Gondola up to Melchsee-Frutt (Canton Obwalden)",
         "badge": "8.0 km · ~CHF 40–50 Winter Day Pass · CHF 15–20 Rental",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdCTzgd7vSJMbaqqW50fZu4TD0rrki-p32QRy3WgAS4q8hT5_TQyJ3pFeXfBsZ-DQn3lmm8gDzEI0LD_ITniykIU-GaA2JYnfP2nhb1BiQSDZIzRERDk5S7tlt2_8fdWtIq_Qfz=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-melchsee-frutt-to-stoeckalp-central-switzerland-s.jpg",
         "actionHref": "/?hike=hike-sm-winterhike-540-0",
         "actionLabel": "View Melchsee-Frutt Winter Trail",
         "summary": "Melchsee-Frutt holds Central Switzerland’s crown with 8 uninterrupted kilometers descending nearly 1,000 vertical meters along old snowy mule tracks and quiet pine forests down to Stöckalp. Because there is no marathon uphill hike required beforehand, it is far more practical for school-age families than Faulhorn.",
@@ -1401,7 +1445,7 @@ const BLOG_POSTS = [
         "name": "Kronberg – Jakobsbad (Eastern Switzerland’s Longest)",
         "location": "Jakobsbad Valley Station (Appenzeller Bahnen directly to Jakobsbad)",
         "badge": "7.0 km · ~CHF 35–45 Cable Car Pass · ~CHF 15–20 Rental",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeVLg8BOhYCSiJ8v4iSt9vRZBRhEtBSoJEoeg97DFMoUPdR25nPDdgHZqLboK02fDXPs_4bfz0nzbK13rFc5u2drpE1IT_dXRsVZ1rMZbwN5HMw4OtZY0M5OrhZ96dRjDWOKKFMfg=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-kronberg-jakobsbad-eastern-switzerland-s-longest.jpg",
         "actionHref": "/wandern/winter",
         "actionLabel": "Browse Kronberg Winter Trails",
         "summary": "Starting right beside the summit cross at 1,663 meters, Kronberg delivers 7 full kilometers and 772 vertical meters of classic tobogganing across sunlit Appenzell ridges, cozy mid-mountain taverns (Scheidegg & Chlepfhütte), and long meadow sweepers straight back to the train platform.",
@@ -1412,7 +1456,7 @@ const BLOG_POSTS = [
         "name": "Preda – Bergün Albula Railway Adventure (Graubünden)",
         "location": "Bergün SBB Station (Rhaetian Railway shuttle train straight to Preda)",
         "badge": "6.0 km (+4.5 km Darlux) · CHF 44 RhB Day Pass Adult / CHF 22 Child",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf5sOEWROEVb40nkjm2V3VoM52ZH3hPC6a8fIbejGK2mvoQaHKT_-hrZ7b12ZnIQJYHEc7alu1WQE4YIlgVzsKl2PA4x3Q6sDIPnJArvuIOuUp6mK7Xp32UoY57-F6YWebNYITU=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-preda-berguen-albula-railway-adventure-graubuenden.jpg",
         "actionHref": "/wandern/kanton/graubuenden",
         "actionLabel": "Explore Graubünden Winter Trails",
         "summary": "If you only pick ONE Swiss sledging classic, make it Preda–Bergün. In winter, the UNESCO Albula mountain pass road closes completely to cars and becomes a 6-kilometer sledging highway spiraling directly beneath stone railway viaducts while red Rhaetian trains toot overhead!",
@@ -1425,14 +1469,15 @@ const BLOG_POSTS = [
         "location": "Dallenwil – Wirzweli Cable Car (Zentralbahn from Lucerne to Dallenwil)",
         "badge": "5.3 km · ~CHF 28.40 Dallenwil Return (+CHF 11.80 Upper Lift)",
         "summary": "Tucked quietly above Engelberg Valley, Wirzweli is our favorite lower-key family alternative to hectic mega-resorts. At around CHF 28.40 return (Half-Fare & Junior Cards accepted; rentals ~CHF 10–15), families get sunny ridge paths, cozy alpine huts, and long forest glides past snow-covered meadows.",
-        "tip": "Bring sturdy waterproof winter boots and check before riding up whether snow depth reaches all the way down or stays best on the upper Gummenalp run."
+        "tip": "Bring sturdy waterproof winter boots and check before riding up whether snow depth reaches all the way down or stays best on the upper Gummenalp run.",
+        "imageUrl": "/images/blogs/blog-spot-125.jpg"
       },
       {
         "rank": 6,
         "name": "Oeschinensee to Kandersteg Gondola Run (Bernese Oberland)",
         "location": "Kandersteg Talstation (SBB Lötschberger direct from Bern / Spiez)",
         "badge": "4.0 km · ~CHF 44 Gondola Return Adult / ~CHF 31 Child",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-gj3fV6Cj7Fxg4gN5XCgB5hYqVkcZRjIlU536A75xcXJ3hsfKWXd7PHxI5segv_2FsIcpiK42jIGDQuBk9PRVtA9UfOwsc5qmx9pJaFWtwsgOpOSAPBo07gTwylCwN3gBAJXG=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-oeschinensee-to-kandersteg-gondola-run-bernese-obe.jpg",
         "actionHref": "/?hike=hike-sm-oeschinensee-panorama-loop",
         "actionLabel": "View Oeschinensee on Map",
         "summary": "Set inside the UNESCO Swiss Alps amphitheater, this winding 4 km mountain descent drops smoothly back into Kandersteg along groomed forest curves. Because corners pick up serious momentum, it shines brightest for kids aged 7+ who already know how to brake cleanly with both heels.",
@@ -1443,7 +1488,7 @@ const BLOG_POSTS = [
         "name": "Elm: Ämpächli Down to Valley Station (Glarus)",
         "location": "Sportbahnen Elm (SBB to Schwanden GL, then PostBus directly to Elm)",
         "badge": "4.0 km · ~CHF 38 Day Pass Adult / ~CHF 22 Child",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0SRGDaE1bI-uKmPoPPaTVCWMeNRbvXuZeeb1t1v5jVO-BCRZ-c6W8MdB1UbfMPpOVHYYjC3_QZpLLd-WDRGyjjCLIwVKNQTrE4ge4hqBMw0LiismJAV0-EvBlGY8-W4wJgoif=s4800-w1200",
+        "imageUrl": "/images/driving/drive_winter_2_elm_sledging.jpg",
         "actionHref": "/wandern/kanton/glarus",
         "actionLabel": "Explore Canton Glarus Hikes",
         "summary": "Only 70 minutes from Zürich, Elm’s dedicated 4 km sledging run winds cleanly down from the Ämpächli gondola top station with sweeping turns, steady speed, and zero confusion about where to go. Rental sledges (~CHF 19 full day or CHF 8 single ride) sit right at the gondola.",
@@ -1454,7 +1499,7 @@ const BLOG_POSTS = [
         "name": "Rigi Kulm – Klösterli / Staffelhöhe (Lake Lucerne)",
         "location": "Arth-Goldau or Vitznau Cogwheel Train to Rigi Kulm",
         "badge": "2.0–3.5 km · CHF 0 w/ GA & Swiss Travel Pass (~CHF 60–74 Standalone)",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLffR3HRlfmRbzO1SKBeAirOmITwmskvzJzXqJnLL6B8EUWjZ93MHC4evPiB2nDJwZbfTsSeJ6W2yNVmolGLWWYs4-cvQrciudY7LP2nI6qKZ3Vz2dnZJn9FDN4MtLh1JGLKne44kw=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-rigi-kulm-kloesterli-staffelhoehe-lake-lucerne.jpg",
         "actionHref": "/wandern/winter",
         "actionLabel": "Browse Winter Routes Around Rigi",
         "summary": "If your family already holds an SBB GA Travelcard, SBB Day Pass, or Swiss Travel Pass, sledging on Mount Rigi costs zero extra franc for mountain transport — making it the smartest-value panoramic mountain sledging day in Switzerland! Choose between gentler 2–3.5 km tracks from Kulm down toward Klösterli or Kaltbad.",
@@ -1465,7 +1510,7 @@ const BLOG_POSTS = [
         "name": "Uetliberg to Triemli (Zürich City Mountain)",
         "location": "Zürich HB S10 Train directly to Uetliberg Summit (19 min!)",
         "badge": "3.1 km · Free Track · Standard ZVV Transit Ticket (~CHF 17.60)",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdJky0ZUGKmymoX3paXZPlE_8dNQCaBSjmhUTi0Mm1daCKUFWHwkXCu8-tzPtyzPGyYby4s0ZK0KITu33Hkpasu-N0c18g06PSjKC7zE-43K1vl4YKAgR0Ho2yuw3ASanvS7F6U=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-uetliberg-to-triemli-zuerich-city-mountain.jpg",
         "actionHref": "/spielplaetze/zuerich/zuerich",
         "actionLabel": "Explore Zürich Outdoor Spots",
         "summary": "Right inside Zürich city transit zones, Uetliberg gives you 3.1 km of forest coasting down toward Triemli whenever fresh city snow holds. Access to the sledging track itself is 100% free — you just tap a standard ZVV city pass to ride the S10 train back to the top.",
@@ -1476,7 +1521,7 @@ const BLOG_POSTS = [
         "name": "Flumserberg: Prodalp to Tannenheim (Canton St. Gallen)",
         "location": "Tannenheim Prodalp-Express Gondola (SBB to Flums, PostBus 441)",
         "badge": "3.0 km · CHF 24 (1h) / CHF 57–64 Day Pass (Kids 50%)",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdNj-Zc-E_-s86tbEQrt_lUrJKMqBV6mcjNVUMFRH1vDai8st-GdWCIbNa4Nu6Dud7HlwSLzDQvlM3deatAfH63pxZ1pykrl_qPXPYkX9Ee0aNckqLE2n9RVYqzUGOCsjK3jTWCnQ=s4800-w1200",
+        "imageUrl": "/images/driving/drive_summer_2_flumserberg.jpg",
         "actionHref": "/wandern/kanton/st-gallen",
         "actionLabel": "Explore St. Gallen Winter Trails",
         "summary": "Super well-organized and separated cleanly from wild skiers, the 3 km Prodalp sledging track glides down wide forest bends with huge views across Lake Walen and the serrated Churfirsten peaks. We especially love their flexible 1-hour ticket (around CHF 24 adult / CHF 12 child) if you want quick afternoon runs without paying full-day prices (~CHF 17 sledge rental).",
@@ -1489,7 +1534,8 @@ const BLOG_POSTS = [
         "location": "Gurtenbahn Talstation, Wabern (Tram 9 from Bern HB to Gurtenbahn)",
         "badge": "1.0 km · CHF 0 Walk / ~CHF 15 Funicular Day Pass",
         "summary": "If you have toddlers, zero desire to spend CHF 150 on lifts, and only want two joyful snowy hours after lunch, Gurten is unbeatable. Walking uphill costs CHF 0, and even taking the fast red Gurtenbahn funicular only runs around CHF 15 for a day pass — plus kids enjoy Bern’s big summit playground right beside the sledding meadow.",
-        "tip": "Rent classic wooden Davos sledges right at the top for around CHF 5–10 per day, and remember snow at Gurten altitude (858m) only lasts during real cold snaps — check the live webcam first."
+        "tip": "Rent classic wooden Davos sledges right at the top for around CHF 5–10 per day, and remember snow at Gurten altitude (858m) only lasts during real cold snaps — check the live webcam first.",
+        "imageUrl": "/images/blogs/blog-spot-4.jpg"
       }
     ],
     "internalLinks": [
@@ -1526,7 +1572,8 @@ const BLOG_POSTS = [
         "location": "Technoramastrasse 1, 8404 Winterthur (S-Bahn S12/S29 to Winterthur Grüze or Bus 5)",
         "badge": "Indoor · 500+ Hands-on Experiments",
         "summary": "Widely considered Europe’s best hands-on science playground, Technorama is the ultimate freezing-day savior. Over three sprawling floors, touching, turning, and testing everything is strictly mandatory: make giant soap bubbles, touch magnetic liquid sculptures, trigger room-sized tornadoes, and watch high-voltage indoor lightning shows.",
-        "tip": "Plan for at least 4 to 5 hours. Kids under 6 enter free, and there is a massive indoor picnic area with lockers if you bring your own snacks."
+        "tip": "Plan for at least 4 to 5 hours. Kids under 6 enter free, and there is a massive indoor picnic area with lockers if you bring your own snacks.",
+        "imageUrl": "/images/events/event-technorama-science-labs.jpg"
       },
       {
         "rank": 2,
@@ -1535,7 +1582,8 @@ const BLOG_POSTS = [
         "location": "Lidostrasse 5, 6006 Luzern (8 min by S-Bahn or scenic lake boat from Luzern Bahnhof)",
         "badge": "Indoor & Outdoor · Switzerland’s #1 Family Museum",
         "summary": "Switzerland’s most visited museum is pure heaven for children. Kids can climb inside real historic steam locomotives, sit in Swiss airline cockpits, operate miniature battery-powered road diggers, experience the 360-degree Planetarium dome, and take the Lindt Swiss Chocolate Adventure ride with live free chocolate tastings.",
-        "tip": "Combine with the Lucerne Winter Lake Promenade: right outside the museum, watch snow-capped Mount Rigi and Mount Pilatus reflected across the peaceful winter waters of Lake Lucerne."
+        "tip": "Combine with the Lucerne Winter Lake Promenade: right outside the museum, watch snow-capped Mount Rigi and Mount Pilatus reflected across the peaceful winter waters of Lake Lucerne.",
+        "imageUrl": "/images/events/event-verkehrshaus-planetarium-kids.jpg"
       },
       {
         "rank": 3,
@@ -1544,7 +1592,8 @@ const BLOG_POSTS = [
         "location": "Zürichbergstrasse 221, 8044 Zürich (Tram 6 from Zürich HB direct to Zoo)",
         "badge": "All-Weather · 28°C Tropical Dome & Daily Penguin Walk",
         "summary": "When it is freezing outside, stepping into Zoo Zürich’s Masoala Hall feels like magic: an 11,000 m² authentic Madagascar rainforest kept at a constant 28°C and 80% humidity, where giant fruit bats, colorful chameleons, and lemurs roam free. Outside, on winter days below 10°C, witness the famous daily Penguin Parade at 13:30 as King Penguins waddle down the snowy zoo pathway right past cheering kids.",
-        "tip": "Dress in easy layers! Leave heavy winter jackets in the zoo lockers before entering Masoala Hall so children stay comfortable."
+        "tip": "Dress in easy layers! Leave heavy winter jackets in the zoo lockers before entering Masoala Hall so children stay comfortable.",
+        "imageUrl": "/images/blogs/blog-excel-spot-1784120137237-61.jpg"
       },
       {
         "rank": 4,
@@ -1553,7 +1602,8 @@ const BLOG_POSTS = [
         "location": "Riedbachstrasse 98, 3027 Bern (Direct S-Bahn S5/S51/S52 to Bern Brünnen Westside)",
         "badge": "Heated Indoor Splash & Giant Water Slides",
         "summary": "Located inside Daniel Libeskind’s striking Westside complex, Bernaqua offers over 2,000 m² of heated water world. Highlights include the longest indoor water slides in Switzerland, a fast-flowing whitewater wild river canyon, gentle toddler splash zones with mini fountains, and soothing 36°C salt-water mineral relaxation pools for parents.",
-        "tip": "Pair a morning swim with a visit to Bern’s Museum of Communication (Museum für Kommunikation) in the afternoon — just a quick 12-minute tram ride away."
+        "tip": "Pair a morning swim with a visit to Bern’s Museum of Communication (Museum für Kommunikation) in the afternoon — just a quick 12-minute tram ride away.",
+        "imageUrl": "/images/blogs/blog-spot-48.jpg"
       },
       {
         "rank": 5,
@@ -1562,7 +1612,8 @@ const BLOG_POSTS = [
         "location": "Schokoladenplatz 1, 8802 Kilchberg (Bus 165 from Bürkliplatz or Lake Boat to Kilchberg)",
         "badge": "Interactive Sweet Experience · 9-Meter Chocolate Fountain",
         "summary": "A winter wonderland for chocolate lovers of all ages. Greeted in the marble atrium by a towering 9-meter-high real chocolate fountain flowing with 1,500 kg of liquid Lindt chocolate, the interactive audio tour takes children through cocoa history, interactive automated factory lines, and unlimited live tasting stations offering warm liquid dark, milk, and white chocolate.",
-        "tip": "Book tickets at least 1–2 weeks ahead during November and December weekends, as time slots sell out fast."
+        "tip": "Book tickets at least 1–2 weeks ahead during November and December weekends, as time slots sell out fast.",
+        "imageUrl": "/images/blogs/blog-spot-113.webp"
       },
       {
         "rank": 6,
@@ -1571,7 +1622,8 @@ const BLOG_POSTS = [
         "location": "Münsterplatz, 4051 Basel / Hardstrasse 57, 4133 Pratteln",
         "badge": "Festive Old Town Workshops & Tropical Water Slides",
         "summary": "During December, Basel’s historic Münsterplatz turns into the magical Basler Märchenwald (Fairy Tale Forest), where kids can bake gingerbread stars, dip beeswax candles, and forge molten metal. For an energetic indoor splash, head 10 minutes out to Aquabasilea in Pratteln for 13,000 m² of mountain torrents, wave pools, and thermal waters.",
-        "tip": "In central Basel, don’t miss the Spielzeug Welten Museum (Toy Worlds Museum) with four floors housing over 6,000 antique teddy bears and dollhouses."
+        "tip": "In central Basel, don’t miss the Spielzeug Welten Museum (Toy Worlds Museum) with four floors housing over 6,000 antique teddy bears and dollhouses.",
+        "imageUrl": "/images/events/event-basel-maerchenwald-weihnachtsmarkt.jpg"
       },
       {
         "rank": 7,
@@ -1580,7 +1632,8 @@ const BLOG_POSTS = [
         "location": "Seestrasse 27, 8002 Zürich / Museumstrasse 2, 8001 Zürich",
         "badge": "Interactive Game Arenas & 3D Castle Light Shows",
         "summary": "Inside the FIFA Museum at Bahnhof Enge, kids burn off winter energy in the giant pinball arena, skill dribbling cages, and interactive commentary booths. As dusk falls, walk 10 minutes over to the Swiss National Museum (Landesmuseum) courtyard for the Illuminarium: an immersive winter fairytale of 3D light projections, mythical creatures, and hot spiced cider stands.",
-        "tip": "Between late November and Christmas Eve, kids aged 4–10 can also ride the iconic Zürcher Märlitram at Bellevue with Santa and angels."
+        "tip": "Between late November and Christmas Eve, kids aged 4–10 can also ride the iconic Zürcher Märlitram at Bellevue with Santa and angels.",
+        "imageUrl": "/images/events/event-fifa-museum-family-sundays.jpg"
       },
       {
         "rank": 8,
@@ -1589,7 +1642,8 @@ const BLOG_POSTS = [
         "location": "Europaplatz KKL, 6003 Luzern & Vitznau / Goldau Cogwheel Railway",
         "badge": "Lakefront Ice Skating & Groomed Sledge Runs",
         "summary": "Right on the shoreline of Lake Lucerne in front of the illuminated KKL, families skate under fairy lights with classical music and mountain views. Next morning, hop on the scenic lake boat to Vitznau and take the historic red cogwheel train up to Mount Rigi (Queen of the Mountains) for groomed sunny winter walking paths and toddler-friendly sledging runs.",
-        "tip": "Kids with an SBB Junior Card (CHF 30/year) ride the Rigi mountain railways completely free all year round!"
+        "tip": "Kids with an SBB Junior Card (CHF 30/year) ride the Rigi mountain railways completely free all year round!",
+        "imageUrl": "/images/events/event-verkehrshaus-planetarium-kids.jpg"
       },
       {
         "rank": 9,
@@ -1598,7 +1652,8 @@ const BLOG_POSTS = [
         "location": "Gwattstrasse 12, 8808 Pfäffikon SZ (35 min S-Bahn from Zürich HB)",
         "badge": "Europe’s Biggest Indoor Water Park · 12 Thrill Slides",
         "summary": "Boasting 12 exhilarating indoor water slides totaling 2.1 kilometers, giant indoor wave pools with tropical palm trees, and outdoor 36°C Alpa-Therme heated saline pools surrounded by winter snow, Alpamare is a beloved family institution for beating winter cabin fever.",
-        "tip": "Check family multi-hour afternoon tickets for substantial savings compared to full day passes."
+        "tip": "Check family multi-hour afternoon tickets for substantial savings compared to full day passes.",
+        "imageUrl": "/images/blogs/blog-spot-3.jpg"
       },
       {
         "rank": 10,
@@ -1607,7 +1662,8 @@ const BLOG_POSTS = [
         "location": "Route de Berne 144, 1010 Lausanne (Direct Metro M2 to Vennes)",
         "badge": "Largest Freshwater Aquarium in Europe & Flying Santa",
         "summary": "Just off Lausanne’s Metro M2, Aquatis is a jaw-dropping indoor voyage through the world’s freshwater ecosystems, housing 10,000 fish, Komodo dragons, piranhas, and a tropical greenhouse. In December, continue 20 minutes down the lake to the Montreux Noël Christmas market to witness Santa fly through the sky above Lake Geneva against the snowy Dents du Midi.",
-        "tip": "Combine Aquatis with the Lausanne Metro pass, which is provided free to all guests staying in Lausanne family hotels and hostels."
+        "tip": "Combine Aquatis with the Lausanne Metro pass, which is provided free to all guests staying in Lausanne family hotels and hostels.",
+        "imageUrl": "/images/blogs/blog-spot-48.jpg"
       }
     ],
     "internalLinks": [
@@ -1638,7 +1694,7 @@ const BLOG_POSTS = [
     "category": "Indoor Play · Zürich",
     "readTime": "8 min read",
     "publishedAt": "2026-11-18",
-    "heroImage": "https://lh3.googleusercontent.com/grass-cs/AABkmLfGwI_1AN_bCy6_F5HsacklEwAA4RUL5NhMnDaurQFpDYSaD67bHxrp-HWBSxlf7ZmbCxy_yXRVaWFNmK16nUJ1xBdgWadxF6rj2MeOFle2Rzr7nJUY1-GHB3MFjA3FHlVLkEohFw=s4800-w1000",
+    "heroImage": "/images/blogs/blog-spot-21.jpg",
     "intro": "When cold winter rain or grey autumn fog blankets Canton Zürich, parents know the secret to peaceful family life: heading to one of the region's incredible indoor playzones. Greater Zürich boasts some of Europe’s finest all-weather family entertainment hubs, ranging from massive 4,000 m² soft play castles and Olympic-grade trampoline halls to cozy toddler play cafés and miniature role-play cities.\n\nWhether you need a high-energy arena where active school kids can practice backflips or a calm, padded playground where your 18-month-old can crawl safely without getting stepped on, this curated guide covers the 8 top-rated indoor playzones in Zürich. Every spot includes practical parent tips on grip socks, parking, public transit, and quiet hours.",
     "table": {
       "title": "Zürich Indoor Playzones at a Glance",
@@ -1715,7 +1771,7 @@ const BLOG_POSTS = [
         "name": "Trampolino Indoor Funpark (Dietikon)",
         "location": "Lerzenstrasse 27, 8953 Dietikon (S-Bahn S11/S12 to Dietikon, then Bus 309 to Silbern)",
         "badge": "Largest in Switzerland · 4,000 m²",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfGwI_1AN_bCy6_F5HsacklEwAA4RUL5NhMnDaurQFpDYSaD67bHxrp-HWBSxlf7ZmbCxy_yXRVaWFNmK16nUJ1xBdgWadxF6rj2MeOFle2Rzr7nJUY1-GHB3MFjA3FHlVLkEohFw=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-21.jpg",
         "summary": "Covering an astounding 4,000 square meters, Trampolino is the undisputed king of Swiss indoor playgrounds. The centerpiece is a towering indoor climbing volcano with a giant slide, surrounded by a full-scale children’s roller coaster, dodgem bumper cars, a multi-tier obstacle maze, bouncy castles, and trampolines. A spacious separate toddler area gives little ones under 3 their own safe soft-play world.",
         "tip": "Bring your own socks (or buy grip socks at reception). On rainy Sunday afternoons it gets very busy — arriving right at opening time (10:00 on weekends) guarantees easy parking and first dibs on the go-karts."
       },
@@ -1725,7 +1781,7 @@ const BLOG_POSTS = [
         "name": "Flip Lab Zurich (Rümlang)",
         "location": "Oberglatterstrasse 35, 8153 Rümlang (S-Bahn S15 to Rümlang or Bus 510 from Zurich Airport)",
         "badge": "Trampoline & Freestyle Arena",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf7aIJV4jBwqmBlhOjg4xWu0PCghv_MYLtTip30j6R4JiqMOT54izFBGyXHN5xRCnE5LfOBXMK8atFuEqcq49JgWktXcTlHuVoIV5nfdA1F0yJsa7bxZHWImW_kgiBnkU3t9FU=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-55.webp",
         "summary": "Located just minutes from Zurich Airport, Flip Lab is a state-of-the-art freestyle trampoline and movement park. Kids, teens, and active parents can leap across 12 distinct zones, including Olympic-grade competition trampolines, high-performance wall runners, a giant airbag landing pit, dodgeball courts, and a ninja warrior obstacle course. Professional trainers are stationed across the floor to ensure safety and teach flips.",
         "tip": "Online time-slot booking is mandatory on weekends. Special \"Kids Flip\" sessions run on weekend mornings with reduced music volume for toddlers and children under 6."
       },
@@ -1735,7 +1791,7 @@ const BLOG_POSTS = [
         "name": "Starbie Spielwelt (Dietikon)",
         "location": "Riedstrasse 3, 8953 Dietikon (S-Bahn S11/S12 to Dietikon, then Bus 309 to Moosmatt)",
         "badge": "Toddler & Preschool Favorite",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfT_FRUa5UfS5OpI50vBJ8ezjVyibXGbG75PZRp2NAlr4AuJv0EBKMSIw6ZUGiW2yKWP5Hh0YL0JAZETL28c_uk2rsMiD8Od9PwdegHyihKcFDK5QmXnHv5ZMcRI4YBKORVaGP_nQ=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-30.webp",
         "summary": "Unlike high-decibel action parks, Starbie focuses on imaginative, sensory, and motor-skill play tailored specifically for toddlers, preschoolers, and young children up to age 8. The hall features giant foam building blocks, wooden Brio train tables, soft climbing pyramids, pedal go-karts, ball pools, and gentle bouncy castles. Parents can relax in the central cafeteria with great sightlines across all play areas.",
         "tip": "Starbie allows families to bring their own picnic food and snacks into the seating area (hot drinks and sweets must be purchased on-site). Extremely clean and stroller-friendly."
       },
@@ -1745,7 +1801,7 @@ const BLOG_POSTS = [
         "name": "Formel Fun (Bülach)",
         "location": "Schützenmattstrasse 30, 8180 Bülach (S-Bahn S9/S15 to Bülach, 5 min walk)",
         "badge": "Electric Karts & Glow Minigolf",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfcYWhDBUh963GRWd5ycLRBAD-VjoNseqcEgutF0yEqIXU9p9m76-D7Bl9F6jTL43BjLnEtsxd9f6EkztnS2-La3yy0yyZ6wzBYi6He6K28VJfjTbXb9iqZnMjZxhCwe6hd-8LZV6-MJ3YN=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-osm-spot-5031.webp",
         "summary": "Formel Fun combines classic indoor playground action with a stylish, comfortable lounge ambiance. The standout highlight is an electric indoor kart track where kids can race each other safely. Other attractions include a black-light glow-in-the-dark mini-golf course, a laser tag maze, giant slides, a climbing labyrinth, and an interactive toddler zone with sensory games.",
         "tip": "The parents’ lounge serves specialty barista coffee and high-speed Wi-Fi, making it a favorite for parents needing to get some remote work done while kids play safely."
       },
@@ -1755,7 +1811,7 @@ const BLOG_POSTS = [
         "name": "Skillspark Winterthur",
         "location": "Lagerplatz 17, 8400 Winterthur (10 min walk from Winterthur SBB Station)",
         "badge": "6,000 m² Action & Movement Hall",
-        "imageUrl": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/events/event-technorama-science-labs.jpg",
         "summary": "Housed in a massive industrial hall at the Sulzer-Areal, Skillspark is Europe’s premier indoor playground for active kids, tweens, and teens. It features an indoor pump track for balance bikes, scooters, and BMXs, a giant trampoline floor with wall trampolines, a BigAir jump into a massive air mattress, a parkour playground, and a slackline obstacle arena.",
         "tip": "Rent scooters and helmets directly on-site if you do not want to carry your own on the train. Best suited for kids aged 4 and older."
       },
@@ -1765,7 +1821,7 @@ const BLOG_POSTS = [
         "name": "Minicity at Sihlcity (Zürich)",
         "location": "Kalandergasse 1, 8045 Zürich (Tram 13/17 or S-Bahn S4 to Sihlcity)",
         "badge": "Imaginative Role-Play City · Ages 2–7",
-        "imageUrl": "https://images.unsplash.com/photo-1585504198199-20277593b94f?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/blogs/blog-spot-56.jpg",
         "summary": "Located on the top floor of the Sihlcity shopping and entertainment center, Minicity is a dream role-play world scaled to child size. Kids can don uniforms and run a grocery supermarket with cash registers and miniature shopping carts, extinguish \"fires\" at the fire station, check in patients at the hospital clinic, or build towers in the construction workshop. Trained childcare professionals supervise the space.",
         "tip": "Parents can either play alongside their children or leave them under supervised drop-off care for up to 3 hours while shopping or dining downstairs."
       },
@@ -1775,7 +1831,7 @@ const BLOG_POSTS = [
         "name": "FIFA Museum Football Lab & Kids Game Zone",
         "location": "Seestrasse 27, 8002 Zürich (Opposite Bahnhof Enge, Tram 5/6/7)",
         "badge": "Interactive Digital Soccer Arena",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfGMjdszvQxFBvg69CFkRHqCBspGw307JbpZCe3DBeZJltZWJmsuQyXwGkGWA3q42uPws2QJekSrRuTrEXQ_sWH5-6ybHmphtrmAieRvTn5d1xEgH0juf0HA3Nhh6KI9U_JAvWP=s4800-w1000",
+        "imageUrl": "/images/events/event-fifa-museum-family-sundays.jpg",
         "summary": "While primarily a football museum, the entire top floor is dedicated to the \"Football Lab\" — one of Zürich’s best interactive indoor play areas. Kids test their skills on giant life-sized pinball machines operated by kicking real balls, dribble through laser gates, compete in precision shooting challenges, and practice commentating live World Cup matches.",
         "tip": "Free lockers, stroller parking, and an on-site sports café. Kids under 7 enter free, and the museum is completely weatherproof and steps from Bahnhof Enge."
       },
@@ -1785,7 +1841,7 @@ const BLOG_POSTS = [
         "name": "Kiddy Dome Adventure World (Rickenbach / Sursee Border)",
         "location": "Industriestrasse 21, 6221 Rickenbach (45 min drive from Zürich or S-Bahn via Olten/Sursee)",
         "badge": "6,000 m² Mega Adventure Dome",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdFh7dMhAz1P3OfaSyCA-wDJZCHE4vFqdm4M9f1LvxGipBe_e_YugdiDN7r4fE8w5zeHuxl4qsv__RtakYgKKyq7GuXGebZtgi-dgQnoE6BkIVBGCXDYWYVTQf0YJnawx6NvQx2=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-20.jpg",
         "summary": "Situated right on the border of Canton Zürich, Aargau, and Lucerne, Kiddy Dome is Switzerland’s largest purpose-built family adventure dome. Spanning multiple stories, it boasts Europe’s longest indoor donut glider track, a 7-meter freefall slide, an indoor high-ropes course, interactive trampoline zones, and a giant pirate climbing fortress.",
         "tip": "A great full-day excursion when the weather is miserable. Wear comfortable athletic clothes and bring grip socks for the whole family."
       }
@@ -1815,7 +1871,7 @@ const BLOG_POSTS = [
     "category": "Indoor Play · Lucerne",
     "readTime": "7 min read",
     "publishedAt": "2026-11-18",
-    "heroImage": "https://lh3.googleusercontent.com/grass-cs/AABkmLepahhudVNIuiDjegNJWHZvInORwCwNCxt86k6C8GI25a8B9PrJroAmcssOv98bwX2KBflRAHnxkJrVtJuWU7o6C_DmW_m_6k58TXHYkFhZ71NBUp4wY0dcUijLeHuAkohskM9L=s4800-w1000",
+    "heroImage": "/images/blogs/blog-spot-60.jpg",
     "intro": "Surrounded by majestic alpine peaks like Mount Pilatus and Mount Rigi, Lake Lucerne is an outdoor wonderland — until the alpine rain settles in. Fortunately, Canton Lucerne and the surrounding Central Switzerland region feature outstanding indoor playzones that turn gloomy rainy afternoons into high-energy adventures.\n\nFrom Switzerland’s most famous interactive museum play arena at the Verkehrshaus to Central Switzerland’s biggest soft-play castle at Kids Arena Emmen, this comprehensive 2026 guide reveals the best indoor playparks in and around Lucerne.",
     "table": {
       "title": "Lucerne Indoor Playzones Comparison",
@@ -1878,7 +1934,7 @@ const BLOG_POSTS = [
         "name": "Kids Arena Emmenbrücke (Lucerne)",
         "location": "Rüeggisingerstrasse 152, 6032 Emmenbrücke (S-Bahn S1/S9 to Emmenbrücke Gersag, 5 min walk)",
         "badge": "Central Switzerland’s #1 Indoor Playpark",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLepahhudVNIuiDjegNJWHZvInORwCwNCxt86k6C8GI25a8B9PrJroAmcssOv98bwX2KBflRAHnxkJrVtJuWU7o6C_DmW_m_6k58TXHYkFhZ71NBUp4wY0dcUijLeHuAkohskM9L=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-60.jpg",
         "summary": "Kids Arena in Emmenbrücke is the gold standard for indoor play in Canton Lucerne. Spanning three expansive levels, kids navigate a massive climbing labyrinth filled with suspension bridges, spiral tube slides, a steep wave slide, spider climb towers, and electric mini-race cars. A designated, padded toddler zone with sensory soft shapes and ball pools ensures safe play for children under 3.",
         "tip": "Birthday party packages here are legendary among local Lucerne families. The cafeteria offers panoramic views of the entire play hall so you can watch your kids while enjoying an espresso."
       },
@@ -1888,7 +1944,7 @@ const BLOG_POSTS = [
         "name": "Swiss Transport Museum Junior Roadwork & Arena (Verkehrshaus)",
         "location": "Lidostrasse 5, 6006 Lucerne (Bus 6/8/24 to Verkehrshaus or S-Bahn to Verkehrshaus station)",
         "badge": "Interactive Hands-On Construction Realm",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLekt3FV8Hn71-UoYy8mEIq076R2DJi2KscxTzmmAaL9NkENF-mQZqUf1bs5pGYVb64-vSRM03c5hech9Ky_Y9XLxLBIFNNIry2DtqqjCJilp2C4A9KIL5E3PThBl9Eu0l97-g8djQ=s4800-w1000",
+        "imageUrl": "/images/events/event-verkehrshaus-planetarium-kids.jpg",
         "summary": "Inside Switzerland’s most visited museum, children don hard hats and fluorescent vests to operate miniature electric road-building diggers, transport foam paving stones on wheelbarrows, and build realistic bridges. Inside the road transport hall, kids also pedal go-karts along a realistic street network with working traffic lights, zebra crossings, and train gates.",
         "tip": "Combine the roadwork arena with the museum’s indoor Planetarium show or chocolate tour at the Swiss Chocolate Adventure downstairs."
       },
@@ -1898,7 +1954,7 @@ const BLOG_POSTS = [
         "name": "Kiddy Dome Swiss Adventure Park (Rickenbach)",
         "location": "Industriestrasse 21, 6221 Rickenbach LU (25 min drive from Lucerne city center)",
         "badge": "6,000 m² Mega Adventure Kingdom",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdFh7dMhAz1P3OfaSyCA-wDJZCHE4vFqdm4M9f1LvxGipBe_e_YugdiDN7r4fE8w5zeHuxl4qsv__RtakYgKKyq7GuXGebZtgi-dgQnoE6BkIVBGCXDYWYVTQf0YJnawx6NvQx2=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-20.jpg",
         "summary": "Easily accessible from anywhere in Canton Lucerne, Kiddy Dome is an absolute paradise for high-energy play. Highlights include a 60-meter indoor donut sledging track, a four-lane speed slide, trampoline dodgeball, an indoor zip line course, interactive climbing walls, and a multi-level foam-ball cannon arena.",
         "tip": "Children must wear grip socks, and comfortable athletic wear is recommended for parents wishing to climb alongside younger kids."
       },
@@ -1908,7 +1964,7 @@ const BLOG_POSTS = [
         "name": "Pilatus Indoor Bouldering & Seilpark (Kriens)",
         "location": "Schauensee, 6010 Kriens (Trolleybus 1 from Lucerne station to Kriens Zentrum)",
         "badge": "Rainproof Family Climbing",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkUUpHfaDEQQUrV6cTWN93YZmGkDWU49iPnVr8VEA8NJwZOtT4gGLZtbI_Dv7MiSRsUldyNe9wgyTSFRjhmmnFJzmQ1Z3yFAf1LsoZeHxQH4wLymDPf8sKfvApPXhS99pRmQerJNId5APo=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-53.jpg",
         "summary": "When wet weather cancels your outdoor hike on Mount Pilatus, head to the indoor climbing and bouldering facilities at the foot of the mountain in Kriens. The center features dedicated family bouldering zones with thick safety mats, child-friendly colorful grip routes, and traverse walls where kids can safely learn the fundamentals of climbing.",
         "tip": "Climbing shoes are available for rent in all children’s sizes. Perfect for kids from age 4 and up."
       },
@@ -1918,7 +1974,7 @@ const BLOG_POSTS = [
         "name": "Freiruum Spielruum (Nearby Zug)",
         "location": "Zählerweg 5, 6300 Zug (18 min direct S-Bahn S1 from Lucerne station)",
         "badge": "Trampoline Park, Parkour & Streetfood",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjwER1f7E5WX7nRFjSLzfL7ROTF_2C6pxA_oL_oaaW_pqgSpwkP_qd1IAlReSxZ2tCcZDx3I8eQusZPZryYg93XV7JSoBnBzCd3gNdUJc4A_KSabzx4lWTzi6KkxroRzJo0z-3PQrB8VrT=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-61.webp",
         "summary": "Just an 18-minute train ride from Lucerne, Freiruum is Central Switzerland’s trendiest urban family destination. The massive indoor hall includes a dedicated trampoline park, a ninja warrior track, a boulder area, and a wooden children’s playground, all surrounded by over 20 street-food market stalls serving wood-fired pizza, momos, and fresh crêpes.",
         "tip": "The ultimate parent win: kids burn energy in the monitored trampoline hall while parents relax with fresh espresso or artisanal food nearby."
       },
@@ -1928,7 +1984,7 @@ const BLOG_POSTS = [
         "name": "Hallenbad Mooshüsli & Lido Warm Water Splash (Emmen)",
         "location": "Mooshüslistrasse 43, 6032 Emmen (Bus 41 to Mooshüsli)",
         "badge": "Indoor Aquatic & Water Slide Fun",
-        "imageUrl": "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/blogs/blog-spot-42.webp",
         "summary": "Mooshüsli is Canton Lucerne’s favorite indoor family pool complex. It features a heated leisure pool with gentle current channels, massage jets, a dedicated non-swimmer pool with mini slides, a wide family slide, and a warm baby paddling basin with water toys. Excellent locker and family changing room amenities.",
         "tip": "Pack swimming goggles and floating armbands for non-swimmers. Family tickets are very reasonably priced compared to private waterparks."
       }
@@ -1958,7 +2014,7 @@ const BLOG_POSTS = [
     "category": "Indoor Play · Bern",
     "readTime": "8 min read",
     "publishedAt": "2026-11-18",
-    "heroImage": "https://lh3.googleusercontent.com/grass-cs/AABkmLfrNJfU_MjmZc_lkAh4PARqDN6VzQaiKVsvcZdnbXv43x6bRNfkAqQ58ulv9oHlsjPPA1a_TJyNULy_dm5rzoeM3kVDPRDed4ybDMBjgWwC4n2p2KZlMDOSvVWF9DZ--zKqxc91hQ=s4800-w1000",
+    "heroImage": "/images/blogs/blog-spot-108.jpg",
     "intro": "Switzerland’s capital city has a distinct character when it comes to indoor family entertainment: authentic, creative, and community-driven. Instead of generic plastic franchise parks, Canton Bern boasts former industrial warehouses converted into wooden pirate playrooms and indoor bouldering halls, mind-expanding sensory adventure centers, and world-class aquatic water worlds.\n\nWhether you live in Bern or are visiting on a rainy holiday, here are the 6 best indoor playzones and rainy-day havens across Canton Bern.",
     "table": {
       "title": "Bern Indoor Playzones Comparison",
@@ -2021,7 +2077,7 @@ const BLOG_POSTS = [
         "name": "Bimano Zent (Bern)",
         "location": "Zentweg 1A, 3006 Bern (Bus 10 or 28 to Zentweg, 2 min walk)",
         "badge": "Wooden Pirate Ship & Kids Boulder Hall",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfrNJfU_MjmZc_lkAh4PARqDN6VzQaiKVsvcZdnbXv43x6bRNfkAqQ58ulv9oHlsjPPA1a_TJyNULy_dm5rzoeM3kVDPRDed4ybDMBjgWwC4n2p2KZlMDOSvVWF9DZ--zKqxc91hQ=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-108.jpg",
         "summary": "Bimano is universally adored by Bernese parents. Set inside a former industrial warehouse at the Zent-Areal, it offers an imaginative wooden play kingdom built around a life-sized pirate ship with rope bridges, secret crawl spaces, and slides. Right next to it is a dedicated kids bouldering hall with soft safety mats, plus a mini skatepark. The on-site organic restaurant \"Zent\" serves fresh seasonal meals and great coffee.",
         "tip": "Children play in non-slip socks or bare feet. On rainy weekends, book your entry slot online to guarantee admission, as capacity is capped to maintain a relaxed atmosphere."
       },
@@ -2031,7 +2087,7 @@ const BLOG_POSTS = [
         "name": "Bernaqua Water & Playworld (Westside Shopping Center, Bern)",
         "location": "Riedbachstrasse 98, 3027 Bern (Direct S-Bahn S5/S52 to Bern Brünnen Westside)",
         "badge": "Europe’s Modern Indoor Water Paradise",
-        "imageUrl": "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/blogs/blog-spot-3.jpg",
         "summary": "Designed by world-famous architect Daniel Libeskind, Bernaqua is one of Switzerland’s grandest aquatic play paradises. It offers 18 indoor and outdoor pools, three giant 80-meter waterslides with light and sound effects, a fast-flowing wild whitewater river, and a tropical toddler jungle with gentle bubbling geysers and animal water cannons.",
         "tip": "Combine Bernaqua with the Pathé multiplex cinema and shopping mall inside Westside. The train from Bern HB takes just 8 minutes."
       },
@@ -2041,7 +2097,7 @@ const BLOG_POSTS = [
         "name": "Sensorium im Rüttihubelbad (Walkwil / Emmental)",
         "location": "Rüttihubel 29, 3512 Walkwil (S-Bahn S2 to Worb Dorf, then PostBus 791 to Rüttihubelbad)",
         "badge": "Interactive Playground of the Senses",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfrNJfU_MjmZc_lkAh4PARqDN6VzQaiKVsvcZdnbXv43x6bRNfkAqQ58ulv9oHlsjPPA1a_TJyNULy_dm5rzoeM3kVDPRDed4ybDMBjgWwC4n2p2KZlMDOSvVWF9DZ--zKqxc91hQ=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-108.jpg",
         "summary": "Based on the philosophical ideas of Hugo Kükelhaus, the Sensorium is an extraordinary indoor sensory laboratory. Across three wooden floors, kids can strike giant bronze gongs to feel sound waves vibrate through water, walk barefoot over pine cones and river stones, look through kaleidoscopic color wheels, and explore optical illusions in complete darkness.",
         "tip": "Includes a cozy organic bakery café and outdoor sensory barefoot trail. Children under 6 enter free, and the entire facility is stroller accessible."
       },
@@ -2051,7 +2107,7 @@ const BLOG_POSTS = [
         "name": "Funland Thun (Allmendingen)",
         "location": "Schorenstrasse 39, 3645 Thun (Bus 1/5 from Thun Bahnhof to Schoren)",
         "badge": "Classic Soft-Play Adventure Park",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdLZajvorVB5avLYxQIv6loSfQ5wd4wNiLMpAfTq41lSBrB555TLWib0sc8AyEuRk_g8QAD6cFe42OwKuGyEcvKhkz6hGJFbzj3dV1HBT5t6F-tRzQfkyyzUkbDBIFwr3QKM9i9=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-22.jpg",
         "summary": "Just 20 minutes south of Bern on Lake Thun, Funland is a massive indoor playground offering everything children love: bouncy castles, multi-lane racing slides, ball pit cannons, soft foam obstacle courses, and pedal go-karts. A tranquil, separated toddler playground provides safe fun for toddlers with soft building blocks and mini slides.",
         "tip": "Free on-site parking and friendly café with fair prices. Ideal for burning off steam before or after taking a boat cruise on Lake Thun."
       },
@@ -2061,7 +2117,7 @@ const BLOG_POSTS = [
         "name": "Spiez Indoor Funpark (Lake Thun)",
         "location": "Schachenstrasse 31, 3700 Spiez (SBB to Spiez, then local bus)",
         "badge": "Lake Thun Family Fun Arena",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdLZajvorVB5avLYxQIv6loSfQ5wd4wNiLMpAfTq41lSBrB555TLWib0sc8AyEuRk_g8QAD6cFe42OwKuGyEcvKhkz6hGJFbzj3dV1HBT5t6F-tRzQfkyyzUkbDBIFwr3QKM9i9=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-22.jpg",
         "summary": "A wonderful indoor play retreat nestled on Lake Thun. It features large trampoline boxes, climbing towers, soft foam obstacle runs, and indoor pedal-karting. The friendly staff and manageable size make it a favorite for parents wanting to keep visual contact with multiple children at once.",
         "tip": "Combine with a winter walk along the Spiez castle bay or a visit to the historic medieval Spiez Castle."
       },
@@ -2071,7 +2127,7 @@ const BLOG_POSTS = [
         "name": "Jump Factory & Trampoline Arena Bern Region",
         "location": "Gewerbestrasse 12, 3123 Belp (S-Bahn S3/S31 to Belp, 7 min walk)",
         "badge": "High-Flying Trampoline Sports",
-        "imageUrl": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/blogs/blog-spot-21.jpg",
         "summary": "For active school kids and teenagers, Bern’s regional trampoline park offers wall-to-wall interconnected jump beds, a foam pit for mastering aerial flips, a gladiator battle beam, and slam-dunk basketball hoops. Great high-energy music and enthusiastic staff keep the energy electric.",
         "tip": "Grip jump socks required. Great for birthday parties and older siblings who have outgrown traditional soft play."
       }
@@ -2101,7 +2157,7 @@ const BLOG_POSTS = [
     "category": "Indoor Play · Basel",
     "readTime": "7 min read",
     "publishedAt": "2026-11-18",
-    "heroImage": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnKYvU4FyPl6ULuUMCAI1fjYXiDpl7BzQQHKRQ3bj6ECsZjhmIdLljVw6rNVuG6AR92v_XGGT6SgKI0OMOnv1zMaP83hx4MAwPkUVe-Rp-pU1wHRVI8qX23T5u4jRX_mcQEb4ZEN7wRhE=s4800-w1000",
+    "heroImage": "/images/blogs/blog-spot-59.png",
     "intro": "When cold Rhine river winds or dreary rainfall roll into northwestern Switzerland, Basel-Stadt and Basel-Landschaft offer some of the most dynamic indoor sports and play facilities in the country. Muttenz and Pratteln, located just minutes outside Basel city center by direct tram and S-Bahn, have transformed into Switzerland’s top action play cluster.\n\nFrom 2,500 m² trampoline arenas and mega soft-play castles to Switzerland’s most diverse indoor water slide world at Aquabasilea, here are the top 6 indoor playzones in the Basel tri-national area.",
     "table": {
       "title": "Basel Indoor Playzones Comparison",
@@ -2164,7 +2220,7 @@ const BLOG_POSTS = [
         "name": "Jump Factory Basel (Muttenz)",
         "location": "Gärtnerstrasse 46, 4132 Muttenz (Tram 14 to Muttenz Dorf or S-Bahn S1/S3 to Muttenz)",
         "badge": "2,500 m² Freestyle Trampoline Hall",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnKYvU4FyPl6ULuUMCAI1fjYXiDpl7BzQQHKRQ3bj6ECsZjhmIdLljVw6rNVuG6AR92v_XGGT6SgKI0OMOnv1zMaP83hx4MAwPkUVe-Rp-pU1wHRVI8qX23T5u4jRX_mcQEb4ZEN7wRhE=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-59.png",
         "summary": "Covering 2,500 square meters, Jump Factory Basel is the undisputed trampoline Mecca of northwestern Switzerland. It packs high-performance Olympic trampolines, tumble tracks, a giant stunt airbag, slam-dunk basketball lanes, a ninja warrior obstacle trail, and a battle beam above soft foam cubes.",
         "tip": "Special \"Family Jump\" rates run on weekend mornings with softer music and dedicated lanes for children under 6. Grip socks are mandatory."
       },
@@ -2174,7 +2230,7 @@ const BLOG_POSTS = [
         "name": "Bambini-Playland (Pratteln)",
         "location": "Gewerbestrasse 18, 4133 Pratteln (S-Bahn S1/S3 to Pratteln, then Bus 80 to Rankacker)",
         "badge": "Basel-Landschaft’s Favorite Soft Play Castle",
-        "imageUrl": "https://images.unsplash.com/photo-1596464716127-f2a82984de30?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/blogs/blog-spot-59.png",
         "summary": "Bambini-Playland is a warm, colorful wonderland for toddlers and elementary school kids. The centerpiece is a multi-story play fortress with rope bridges, giant ball pit ball cannons, spiral tube slides, a racing wave slide, and a pedal car track. A soft, fully padded toddler pen allows babies and toddlers to explore safely away from older children.",
         "tip": "Features a large family café with homemade snacks, coffee, and birthday party rooms. Outside picnic snacks for infants are welcome."
       },
@@ -2194,7 +2250,7 @@ const BLOG_POSTS = [
         "name": "Aquabasilea Indoor Water World (Pratteln)",
         "location": "Hardstrasse 57, 4133 Pratteln (S-Bahn S1/S3 to Pratteln, 5 min walk)",
         "badge": "Switzerland’s Most Diverse Water Adventure",
-        "imageUrl": "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/blogs/blog-spot-3.jpg",
         "summary": "Aquabasilea is an unforgettable day trip for families. It boasts 7 adrenaline-pumping waterslides including steep tube drops, a giant wave pool simulating ocean tides, a lazy mountain river, and a tropical pirate ship splash park with water cannons and shallow bubbling pools for toddlers.",
         "tip": "Family combi-tickets save significant money compared to individual tickets. Directly connected to the Courtyard by Marriott hotel for weekend getaways."
       },
@@ -2204,7 +2260,7 @@ const BLOG_POSTS = [
         "name": "Royal Kids Basel (Saint-Louis Border)",
         "location": "Rue de Séville, 68300 Saint-Louis (Tram 3 from Basel Barfüsserplatz to Gare de Saint-Louis)",
         "badge": "Giant Castle & Sledging Ramp",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLe21Ug64lCGOnMq8G39OJcks6iNwI_J7S7i01Ni8Svfq7QxbpY0uUgwU0315bR84LaDUjMY-U01fxmvcZXbyvTFwlwv6QtYrp1xjgTliHw8kbj-HG0i2npmss7nnTZWTnPnrDaeAVzmCiE=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-osm-spot-5303.jpg",
         "summary": "Just across the Basel border and directly accessible via Basel Tram line 3, Royal Kids is an expansive indoor play hall. Children conquer giant multi-tiered obstacle mazes, zip lines, an indoor sledging ramp, a mini soccer turf court, and interactive bouncy castles.",
         "tip": "Very popular with Basel families due to affordable euro admission prices and convenient direct tram access from Basel city center."
       },
@@ -2307,7 +2363,7 @@ const BLOG_POSTS = [
         "name": "Säntispark Leisure & Water World (Abtwil / St. Gallen)",
         "location": "Wiesenbachstrasse 9, 9030 Abtwil SG (Bus 7 from St. Gallen Bahnhof directly to Säntispark)",
         "badge": "Switzerland’s Legendary Water & Leisure World",
-        "imageUrl": "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/blogs/blog-spot-3.jpg",
         "summary": "Säntispark is the indisputable crown jewel of family leisure in Eastern Switzerland. The indoor water world features 8 sensational slides including the \"Säntis Pipe\" and the high-speed \"Super G\", a wild canyon torrent, a massive indoor wave pool, and a warm outdoor brine bath. Outside the pool, you will find an indoor rope climbing park, bowling lanes, squash courts, and an indoor games lounge.",
         "tip": "Plan a full day. The on-site Migros restaurant offers healthy, family-friendly meals, and children under 6 swim free."
       },
@@ -2317,7 +2373,7 @@ const BLOG_POSTS = [
         "name": "Bambolino Indoor Spielparadies (St. Gallen Region)",
         "location": "Industriestrasse, 9400 Rorschach / St. Gallen (Direct S-Bahn from St. Gallen)",
         "badge": "Climbing Labyrinth & Ball Cannons",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6oKK1u6t_1q7uiENXPitfsG5JbdhitQx9i5LjM8AT7euJ5gJLKYxewrTqRkoD_a0dI2z0ADdT9TP4S-6EQQVaoGTSg-IZiDRVVqG2jnSYe-GjaDnt2LLoH5vjJyZ4AyvBpmdm8Q=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-osm-spot-4593.jpg",
         "summary": "Bambolino is a vibrant, action-packed indoor playground equipped with multi-level climbing towers, air-powered ball cannons, wavy speed slides, giant bouncy castles, and an electric go-kart circuit. An enclosed soft play enclosure for toddlers guarantees peace of mind for parents with babies and toddlers.",
         "tip": "Free lockers and convenient on-site parking. Bring non-slip socks for the kids and cash or TWINT for tokens for the mini go-karts."
       },
@@ -2327,7 +2383,7 @@ const BLOG_POSTS = [
         "name": "Jump Box St. Gallen",
         "location": "Zürcherstrasse 499, 9015 St. Gallen (Bus 1/2 from St. Gallen HB to Winkeln)",
         "badge": "Urban Trampoline Arena",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnKYvU4FyPl6ULuUMCAI1fjYXiDpl7BzQQHKRQ3bj6ECsZjhmIdLljVw6rNVuG6AR92v_XGGT6SgKI0OMOnv1zMaP83hx4MAwPkUVe-Rp-pU1wHRVI8qX23T5u4jRX_mcQEb4ZEN7wRhE=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-59.png",
         "summary": "St. Gallen’s dedicated trampoline park offers wall-to-wall jumping beds, high-performance Olympic trampolines for practicing trick jumps, a battle beam over foam cubes, a slam-dunk basketball court, and dodgeball arenas. Energetic staff and modern lighting make it a hit with active kids and teens.",
         "tip": "Book jump slots online in advance on rainy Saturdays and Sundays. Jump socks with grip soles required."
       },
@@ -2337,7 +2393,7 @@ const BLOG_POSTS = [
         "name": "Sportzentrum Gründenmoos Indoor Movement Realm",
         "location": "Gründenmoosstrasse 4, 9015 St. Gallen (Bus 1 to Gründenmoos)",
         "badge": "Indoor Sports & Agility Hall",
-        "imageUrl": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/events/event-technorama-science-labs.jpg",
         "summary": "For families who prefer active sports and gymnastics to plastic ball pits, Gründenmoos offers indoor sports courts, soft gymnastics mats, balance tracks, indoor tennis, and open children’s movement sessions on weekends where little ones can run freely and climb over obstacle courses.",
         "tip": "Check their seasonal schedule for \"Open Kids Gym\" sessions on rainy winter Sunday mornings."
       },
@@ -2347,7 +2403,7 @@ const BLOG_POSTS = [
         "name": "Walter Zoo Indoor Tropical House & Jungle Discovery (Gossau)",
         "location": "Neuchlen 200, 9200 Gossau SG (Bus 159 from Gossau station to Walter Zoo)",
         "badge": "Year-Round Indoor Jungle & Wildlife Play",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcSiguk3acdlEreMg61H5L_hW7FIqa-AgDSU89N9U3fF8qaU5RFg2CqxSk1YXcd31W0Jb62JnGhvq2ygAkXmsOsM5ry5xZtGbWTaTDmgy6SwA7Xy_1qTntqTCuTkfN5gcFJPtxiLwOAd-Db=s4800-w1000",
+        "imageUrl": "/images/events/event-tierpark-goldau-ranger.jpg",
         "summary": "Walter Zoo features an expansive indoor tropical hall that stays pleasantly warm year-round. Kids can walk across indoor wooden suspension bridges, watch tropical birds and reptiles, explore the chimpanzee indoor arena, and play in the indoor discovery treehouses when outdoor weather is cold or wet.",
         "tip": "Features an indoor camel-riding arena, warm winter picnic areas, and great family restaurant. Easily reached from St. Gallen in 15 minutes."
       },
@@ -2357,7 +2413,7 @@ const BLOG_POSTS = [
         "name": "Montelino KidsClub (Jona / Obersee)",
         "location": "St. Gallerstrasse 118, 8645 Jona SG (S-Bahn S5/S15 to Jona, 7 min walk)",
         "badge": "Creative Soft Play & Crafting",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6oKK1u6t_1q7uiENXPitfsG5JbdhitQx9i5LjM8AT7euJ5gJLKYxewrTqRkoD_a0dI2z0ADdT9TP4S-6EQQVaoGTSg-IZiDRVVqG2jnSYe-GjaDnt2LLoH5vjJyZ4AyvBpmdm8Q=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-osm-spot-4593.jpg",
         "summary": "Located at the southern end of Canton St. Gallen on upper Lake Zurich, Montelino is an intimate, high-quality indoor play club featuring soft climbing tunnels, ball pools, wooden building blocks, and an art & crafting corner where children can paint and build.",
         "tip": "Ideal for combining with a visit to the nearby Rapperswil Castle or Knies Kinderzoo."
       }
@@ -2386,7 +2442,7 @@ const BLOG_POSTS = [
     "category": "Indoor Play · Appenzell",
     "readTime": "7 min read",
     "publishedAt": "2026-11-18",
-    "heroImage": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbGaHAz1_U7DDE2x2laqzjM8Fu32T4lz8eWF0K2dAKZI1BWVZRka0sLrmt5KABIUpZwv7zeLLgyRmUHtN4GsSmI5Pd1o1Y3dSQjTn6fwp9BZaX18TU6sPi86r1kbWCqAQpxrzx4A=s4800-w1000",
+    "heroImage": "/images/blogs/blog-osm-spot-5174.webp",
     "intro": "Appenzellerland is world-famous for its rolling green hills, traditional wooden chalets, and the dramatic limestone peaks of the Alpstein. But when mountain fog rolls across the ridges or snow turns to cold sleet, Appenzell (both Innerrhoden and Ausserrhoden) offers charming, rustic, and surprisingly expansive indoor family attractions.\n\nFrom Eastern Switzerland’s biggest dedicated indoor funpark at Appenzellerpark in Herisau to the timber adventure halls of Kronberg and the interactive cheese cellars in Stein, here are the 6 best indoor playzones and rainy day havens in Appenzell.",
     "table": {
       "title": "Appenzell Indoor Playzones Comparison",
@@ -2449,7 +2505,7 @@ const BLOG_POSTS = [
         "name": "Indorspielplatz Appenzellerpark (Herisau)",
         "location": "Degersheimerstrasse 14, 9100 Herisau AR (Appenzeller Bahnen to Herisau, 7 min walk)",
         "badge": "Appenzell’s #1 Indoor Playpark",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbGaHAz1_U7DDE2x2laqzjM8Fu32T4lz8eWF0K2dAKZI1BWVZRka0sLrmt5KABIUpZwv7zeLLgyRmUHtN4GsSmI5Pd1o1Y3dSQjTn6fwp9BZaX18TU6sPi86r1kbWCqAQpxrzx4A=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-osm-spot-5174.webp",
         "summary": "Appenzellerpark in Herisau is the premier all-weather indoor entertainment destination in Canton Appenzell Ausserrhoden. Spanning a massive hall, it features a giant inflatable bouncy castle city, multi-story climbing labyrinths with spiral slides, spider climbing towers, electric mini go-karts, and a separate, safe toddler area with soft shapes and ball pits.",
         "tip": "Free on-site parking and friendly cafeteria with fair prices. Excellent for burning off energy during long winter weekends."
       },
@@ -2459,7 +2515,7 @@ const BLOG_POSTS = [
         "name": "Kronberg Indoor Adventure World & Talstation (Jakobsbad)",
         "location": "Talstation Kronberg, 9108 Jakobsbad AI (Directly opposite Jakobsbad AB train station)",
         "badge": "Alpine Timber Indoor Playground",
-        "imageUrl": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/events/event-ballenberg-open-air-museum.jpg",
         "summary": "At the foot of Mount Kronberg in Appenzell Innerrhoden, the modern timber valley station hosts a wonderful indoor family adventure world. Built entirely from local Swiss wood, it features intricate wooden marble runs, rope balance bridges, climbing towers, and traditional tactile puzzle games alongside a warm alpine family restaurant.",
         "tip": "Located right next to the Jakobsbad train station on the Appenzeller Bahnen. In winter, combine with the Kronberg family toboggan run when conditions allow!"
       },
@@ -2469,7 +2525,7 @@ const BLOG_POSTS = [
         "name": "Appenzeller Schaukäserei Interactive Experience (Stein AR)",
         "location": "Dorf 793, 9063 Stein AR (PostBus 180 from St. Gallen or Herisau to Stein Schaukäserei)",
         "badge": "Hands-on Alpine Cheese & Puzzle Trail",
-        "imageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/blogs/blog-spot-108.jpg",
         "summary": "The famous Appenzeller demonstration dairy is a brilliant rainy-day stop. Inside, kids follow an interactive puzzle trail with the mascot \"Emma the Cow\", look down into the massive cheese cellar where robotic arms care for 12,500 cheese wheels, blend their own herbal tea mixture to take home, and play in the indoor/outdoor rustic play area.",
         "tip": "Taste samples of different cheese ages (mild to surchoix) included in the ticket. Stroller-friendly and great on-site cheese restaurant."
       },
@@ -2479,7 +2535,7 @@ const BLOG_POSTS = [
         "name": "Reka Feriendorf Urnäsch Indoor Timber Barn (Urnäsch)",
         "location": "Buchenstrasse 15, 9107 Urnäsch AR (Appenzeller Bahnen to Urnäsch)",
         "badge": "Rustic Farm Indoor Play & Mini Pool",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbGaHAz1_U7DDE2x2laqzjM8Fu32T4lz8eWF0K2dAKZI1BWVZRka0sLrmt5KABIUpZwv7zeLLgyRmUHtN4GsSmI5Pd1o1Y3dSQjTn6fwp9BZaX18TU6sPi86r1kbWCqAQpxrzx4A=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-osm-spot-5174.webp",
         "summary": "Nestled in the green hills of Urnäsch, the Reka Holiday Village boasts a charming wooden indoor play barn and small heated indoor swimming pool. Kids can build with timber blocks, play tabletop wooden games, visit the resident goats and rabbits in the adjoining barn, and splash safely indoors.",
         "tip": "Day visitors can access the restaurant, petting farm, and indoor play amenities. Perfect combined with the Urnäsch Appenzell Folk Museum in the village center."
       },
@@ -2489,7 +2545,7 @@ const BLOG_POSTS = [
         "name": "Kletterhalle Appenzell Boulder & Kids Wall",
         "location": "Sandgrube 8, 9050 Appenzell AI (10 min walk from Appenzell train station)",
         "badge": "Family Indoor Bouldering",
-        "imageUrl": "https://images.unsplash.com/photo-1508739773434-c26b3d09e071?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/blogs/blog-spot-53.jpg",
         "summary": "When wet weather rolls across the Alpstein, head to the Appenzell climbing hall. It offers a dedicated bouldering room with thick drop mats and colorful routes specifically graded for kids and beginners, allowing children to test their balance, grip strength, and problem-solving without the need for ropes.",
         "tip": "Children can climb in clean gym sneakers or rented climbing shoes. A peaceful, uncrowded alternative on rainy afternoons."
       },
@@ -2499,7 +2555,7 @@ const BLOG_POSTS = [
         "name": "Hallenbad & Sportzentrum Herisau",
         "location": "Kasinostrasse 37, 9100 Herisau AR (Appenzeller Bahnen to Herisau)",
         "badge": "Indoor Aquatic & Sports Complex",
-        "imageUrl": "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/blogs/blog-osm-spot-927.jpg",
         "summary": "The Herisau Sports and Aquatic Center offers a warm, family-friendly indoor pool complex. Highlights include a 25-meter swimming pool, a warm water relaxation pool with massage jets, a water mushroom shower, and a shallow baby paddling pool equipped with water fountains and floating toys.",
         "tip": "The center also houses an indoor ice rink in winter, making it possible to combine an afternoon of ice skating with a warm swim all under one roof!"
       }
@@ -2746,7 +2802,8 @@ const BLOG_POSTS = [
         "badge": "Must-Visit · 500+ Experiment Stations",
         "location": "Technoramastrasse 1, 8404 Winterthur (SBB to Winterthur HB, then Bus 5 directly to Technorama)",
         "summary": "One of the largest and most exhilarating hands-on science centers in the world. Spread across four sprawling floors, Technorama offers over 500 interactive experiment stations where touching, pressing, turning, and testing is not just allowed—it is mandatory! Children can generate real indoor lightning bolts, build giant floating soap films, manipulate light and shadows, explore tactile sensory tunnels, and watch mind-bending live physics and chemistry spectacles.",
-        "tip": "Head straight to the Tinkering Lab on the second floor when you arrive to register for hands-on workshop slots. Plan at least 4 to 5 hours, as kids will find it impossible to leave!"
+        "tip": "Head straight to the Tinkering Lab on the second floor when you arrive to register for hands-on workshop slots. Plan at least 4 to 5 hours, as kids will find it impossible to leave!",
+        "imageUrl": "/images/events/event-technorama-science-labs.jpg"
       },
       {
         "rank": 2,
@@ -2755,7 +2812,8 @@ const BLOG_POSTS = [
         "badge": "Sweet Paradise · Giant Chocolate Fountain",
         "location": "Schokoladenplatz 1, 8802 Kilchberg (S8/S24 to Kilchberg or Bus 165 from Bürkliplatz to Muschelweg)",
         "summary": "A true real-life Willy Wonka experience on the western shore of Lake Zürich. Standing in the entrance hall is a breathtaking 9-meter-tall golden whisk circulating 1,500 kg of genuine liquid chocolate. The interactive audio-guided tour takes families on a captivating voyage from Ghanaian cocoa plantations to the Swiss pioneers who invented milk chocolate and conching. The grand finale features unlimited tasting stations with warm liquid chocolate taps and infinite Lindor truffles.",
-        "tip": "Tickets sell out days in advance, especially on rainy weekends! Book your timed entrance tickets online well beforehand. The Lindt boutique is the largest chocolate shop in the world."
+        "tip": "Tickets sell out days in advance, especially on rainy weekends! Book your timed entrance tickets online well beforehand. The Lindt boutique is the largest chocolate shop in the world.",
+        "imageUrl": "/images/blogs/blog-spot-113.webp"
       },
       {
         "rank": 3,
@@ -2764,7 +2822,8 @@ const BLOG_POSTS = [
         "badge": "Tropical Escape · 28°C Indoor Jungle",
         "location": "Zürichbergstrasse 221, 8044 Zürich (Tram 6 from Zürich HB directly to Zoo Zürich)",
         "summary": "When Zurich is grey, cold, and drenched in rain, stepping inside Zoo Zürich’s colossal 11,000 m² Masoala Rainforest hall is like stepping off a plane into Madagascar. At a constant 28°C with gentle mist and authentic jungle humidity, families wander among lush canopy trees while red ruffed lemurs, flying foxes, and colorful chameleons roam completely freely around them. Afterwards, explore the sheltered indoor viewing platforms of the Lewa Savanna (featuring giraffes and rhinos) and the indoor Australian Koala and Kangaroo house.",
-        "tip": "Use the coin lockers at the entrance of the Masoala hall to drop your heavy winter jackets and umbrellas so you can wander through the tropical warmth unencumbered."
+        "tip": "Use the coin lockers at the entrance of the Masoala hall to drop your heavy winter jackets and umbrellas so you can wander through the tropical warmth unencumbered.",
+        "imageUrl": "/images/blogs/blog-osm-spot-zoo-zurich.jpg"
       },
       {
         "rank": 4,
@@ -2773,7 +2832,8 @@ const BLOG_POSTS = [
         "badge": "Water Kingdom · 12 Thrill Slides",
         "location": "Gwattstrasse 12, 8808 Pfäffikon SZ (S5/S8/S25 to Pfäffikon SZ, then Bus 195 to Seedamm-Center / Alpamare)",
         "summary": "Europe’s legendary indoor water adventure park located just 30 minutes from downtown Zurich on the southern shore of Lake Zurich. Packed with 12 world-class water slides totaling over 2.1 kilometers of racing tubes, an indoor ocean wave pool, and the Alpa-Bob white-water rubber ring run. When parents need a breather, the heated outdoor iodine-brine thermal pools (36°C) and whirlpools offer blissful warmth while cool rain trickles from the sky.",
-        "tip": "Look for SBB RailAway combination tickets for discounted train and entry packages. Dedicated toddler splash areas with miniature slides make it equally fantastic for little siblings."
+        "tip": "Look for SBB RailAway combination tickets for discounted train and entry packages. Dedicated toddler splash areas with miniature slides make it equally fantastic for little siblings.",
+        "imageUrl": "/images/blogs/blog-spot-3.jpg"
       },
       {
         "rank": 5,
@@ -2782,7 +2842,8 @@ const BLOG_POSTS = [
         "badge": "Fairytale Castle · Footsteps from Zürich HB",
         "location": "Museumstrasse 2, 8001 Zürich (Directly behind Zurich HB / Tram 4, 11, 13, 14, 17 to Museumstrasse)",
         "summary": "Resembling a majestic fairytale fortress surrounded by the Limmat and Sihl rivers, the Swiss National Museum is the ultimate rainproof haven. Children are enchanted by the permanent interactive exhibition A Carpet of Stories, where they step onto an oriental sailing ship, wander into a nomad carpet tent, and ride through a snowy winter landscape. Kids can explore medieval knights armor, royal weapons, secret castle towers, and historic carriage collections.",
-        "tip": "Completely free admission for all children under 16, and free for adults with a Swiss Museum Pass or Raiffeisen MemberPlus card. The family lockers and cloakrooms near the courtyard are spacious and pristine."
+        "tip": "Completely free admission for all children under 16, and free for adults with a Swiss Museum Pass or Raiffeisen MemberPlus card. The family lockers and cloakrooms near the courtyard are spacious and pristine.",
+        "imageUrl": "/images/blogs/blog-spot-landesmuseum-zurich.jpg"
       },
       {
         "rank": 6,
@@ -2791,7 +2852,8 @@ const BLOG_POSTS = [
         "badge": "Free Entry · Interactive Earthquake Simulator",
         "location": "Sonneggstrasse 5, 8092 Zürich (ETH Hauptgebäude / Tram 6, 9, 10 to ETH/Universitätsspital or Polybahn from Central)",
         "summary": "Housed within the sunlit central atrium of the Department of Earth Sciences at ETH Zurich, focusTerra is a hidden gem for curious children. The museum unravels the dynamic forces shaping planet Earth through hands-on multimedia stations. The undisputed superstar is the hydraulic earthquake simulator platform, where families step inside a furnished room and experience real historical tremors in safe conditions. Kids also explore meteorites, glowing fluorescent minerals in the dark room, and giant Alpine rock crystals.",
-        "tip": "Admission is free of charge! Public earthquake simulator demonstrations and family discovery tours take place on select Sundays—check their online schedule to secure simulator slots."
+        "tip": "Admission is free of charge! Public earthquake simulator demonstrations and family discovery tours take place on select Sundays—check their online schedule to secure simulator slots.",
+        "imageUrl": "/images/blogs/blog-spot-focusterra-eth.jpg"
       },
       {
         "rank": 7,
@@ -2800,7 +2862,8 @@ const BLOG_POSTS = [
         "badge": "Interactive Football Arena · Zürich Enge",
         "location": "Seestrasse 27, 8002 Zürich (Directly opposite Bahnhof Enge / Tram 5, 6, 7 to Bahnhof Enge)",
         "summary": "A football enthusiast’s wonderland spanning three floors directly across from Zürich Enge station. The highlight for kids is the top-floor Football Lab, a gigantic interactive pinball arena where children kick real soccer balls against digital wall targets to test accuracy, agility, and shooting power. Children can also step into professional audio commentary booths to broadcast famous World Cup goals, view the real World Cup trophies, and discover jerseys from every FIFA member nation.",
-        "tip": "Every Sunday is official Family Sunday at the museum, featuring dedicated children’s discovery rallies, creative craft workshops, and face-painting."
+        "tip": "Every Sunday is official Family Sunday at the museum, featuring dedicated children’s discovery rallies, creative craft workshops, and face-painting.",
+        "imageUrl": "/images/events/event-fifa-museum-family-sundays.jpg"
       },
       {
         "rank": 8,
@@ -2809,7 +2872,8 @@ const BLOG_POSTS = [
         "badge": "Mind-Blowing · Optical Illusions & Mirrors",
         "location": "Werdmühlestrasse 10, 8001 Zürich (3 minutes walk from Zürich HB and Bahnhofstrasse)",
         "summary": "A vivid, whimsical wonderland spanning three colorful levels in central Zurich where nothing is quite what it seems. Packed with interactive optical illusions, infinite mirror mazes, kaleidoscopic tunnels, and upside-down rooms where children appear to be walking effortlessly across the ceiling or floating in mid-air. It combines sensory science with pure visual comedy that kids of all ages adore.",
-        "tip": "Make sure your smartphone battery is fully charged! The museum provides floor markers indicating the exact photo spots and angles to produce mind-boggling photos for family albums."
+        "tip": "Make sure your smartphone battery is fully charged! The museum provides floor markers indicating the exact photo spots and angles to produce mind-boggling photos for family albums.",
+        "imageUrl": "/images/blogs/blog-spot-120.jpg"
       },
       {
         "rank": 9,
@@ -2818,7 +2882,8 @@ const BLOG_POSTS = [
         "badge": "Mega Playpark · Over 4,000 m² of Action",
         "location": "Lerzenstrasse 27, 8953 Dietikon (S3/S11/S12 to Dietikon, then Bus 309 to Silbern)",
         "summary": "Switzerland’s largest indoor children’s play hall, offering a massive 4,000 square meters of high-energy play. Kids can scramble up a towering climbing volcano, race around on electric bumper cars and indoor go-karts, ride a real indoor roller coaster, bounce across giant trampoline courts, and tackle endless labyrinthian climbing mazes. A dedicated soft play zone keeps toddlers safe and entertained.",
-        "tip": "Non-slip grip socks are strictly required for children on all equipment. Unlike many commercial playparks, parents are welcome to bring their own picnic lunch and snacks to the seating area!"
+        "tip": "Non-slip grip socks are strictly required for children on all equipment. Unlike many commercial playparks, parents are welcome to bring their own picnic lunch and snacks to the seating area!",
+        "imageUrl": "/images/blogs/blog-spot-21.jpg"
       },
       {
         "rank": 10,
@@ -2827,7 +2892,8 @@ const BLOG_POSTS = [
         "badge": "Freestyle Trampolines & Giant Airbags",
         "location": "Oberglatterstrasse 35, 8153 Rümlang (S9/S15 to Rümlang, then 10-minute walk or Bus 510)",
         "summary": "Over 3,000 m² of pure aerial excitement located in Rümlang near Zurich Airport. Flip Lab features professional Olympic trampolines, wall-running arenas, giant soft-landing airbag pits, dodgeball trampoline courts, basketball dunking lanes, and parkour obstacle towers. Every session kicks off with a mandatory dynamic warm-up coached by certified instructors to ensure safe jumping.",
-        "tip": "Book your jump slots online before arriving to secure your preferred start time. First-time visitors must buy official Flip Lab non-slip socks at check-in (keep them for future visits)."
+        "tip": "Book your jump slots online before arriving to secure your preferred start time. First-time visitors must buy official Flip Lab non-slip socks at check-in (keep them for future visits).",
+        "imageUrl": "/images/blogs/blog-spot-55.webp"
       },
       {
         "rank": 11,
@@ -2836,7 +2902,8 @@ const BLOG_POSTS = [
         "badge": "World-Famous Fossils · Real Skeletons",
         "location": "Zürichstrasse 69, 8607 Aathal (S14 to Aathal station, then an easy 5-minute walk along the footpath)",
         "summary": "One of the foremost dinosaur museums in Europe, home to genuine fossil skeletons uncovered during the museum’s own research expeditions in the American West—including the internationally renowned Allosaurus Big Al Two. Kids stand face-to-face with life-size roaring animatronic dinosaurs, touch real petrified dinosaur bones, explore a prehistoric amber and mineral cave, and watch paleontologists delicately prepare authentic fossils behind glass.",
-        "tip": "Grab the free children’s scavenger rally at the entrance ticket counter; kids who answer the dinosaur clues receive a small gemstone prize in the museum gift shop!"
+        "tip": "Grab the free children’s scavenger rally at the entrance ticket counter; kids who answer the dinosaur clues receive a small gemstone prize in the museum gift shop!",
+        "imageUrl": "/images/blogs/blog-spot-sauriermuseum-aathal.jpg"
       },
       {
         "rank": 12,
@@ -2845,7 +2912,8 @@ const BLOG_POSTS = [
         "badge": "600 Million Years of Life · Hands-On Science",
         "location": "Englischviertelstrasse 9, 8032 Zürich (Tram 3/8 to Hottingerplatz or Tram 3/9 to Kunsthaus)",
         "summary": "An extraordinarily engaging museum devoted to the story of evolution and human biology. The interactive Discovery Trail (Erlebnispfad) invites children to touch real dinosaur fossils, examine ancient amber containing trapped prehistoric insects, inspect human and animal skeletons, and test sensory perception through interactive audio and optical stations. The upper floor provides an illuminating, kid-friendly look at human development from embryo to old age.",
-        "tip": "Admission is free for children under 6. The hands-on discovery drawers in the biology hall allow kids to pull out and touch authentic specimens without museum glass in the way."
+        "tip": "Admission is free for children under 6. The hands-on discovery drawers in the biology hall allow kids to pull out and touch authentic specimens without museum glass in the way.",
+        "imageUrl": "/images/blogs/blog-spot-kulturama-zurich.jpg"
       },
       {
         "rank": 13,
@@ -2854,7 +2922,8 @@ const BLOG_POSTS = [
         "badge": "Free Entry · 1,500 Taxidermy Animals",
         "location": "Karl-Schmid-Strasse 4, 8006 Zürich (Tram 5, 6, 9 to ETH/Universitätsspital or Polybahn from Central)",
         "summary": "A beloved Zurich institution perched on the university hillside with completely free entry for all visitors. The museum displays over 1,500 taxidermy animal specimens representing Swiss wildlife and global biodiversity. Kids can sit at interactive audio stations listening to native birds, wolves, and amphibians, examine insect wings and bird feathers under laboratory microscopes, and marvel at the colossal skeleton of a prehistoric mammoth.",
-        "tip": "Pair your visit with focusTerra just 300 meters away across the ETH university terrace for an unbeatable, 100% free double-science outing on a rainy afternoon."
+        "tip": "Pair your visit with focusTerra just 300 meters away across the ETH university terrace for an unbeatable, 100% free double-science outing on a rainy afternoon.",
+        "imageUrl": "/images/blogs/blog-spot-zoologisches-museum-uzh.jpg"
       },
       {
         "rank": 14,
@@ -2872,7 +2941,8 @@ const BLOG_POSTS = [
         "badge": "Nostalgic Streetcars · Driver Seat Fun",
         "location": "Forchstrasse 260, 8008 Zürich (Tram 11 or Forchbahn S18 directly to Burgwies)",
         "summary": "Set inside the historic 1912 Burgwies tram depot, this transport museum houses restored streetcars spanning from 1897 horse-drawn trams to 1960s articulated cars. Children can step onto the conductor platforms, sit in the authentic wooden driver cabs, pull the emergency cords, ring genuine brass foot-bells, and play on the large wooden railway table in the children’s lounge.",
-        "tip": "On the last weekend of every month (excluding December), the museum operates historic vintage tram line 21, taking visitors on a retro ride directly from Zürich HB and Bellevue to the museum!"
+        "tip": "On the last weekend of every month (excluding December), the museum operates historic vintage tram line 21, taking visitors on a retro ride directly from Zürich HB and Bellevue to the museum!",
+        "imageUrl": "/images/blogs/blog-spot-tram-museum-burgwies.jpg"
       },
       {
         "rank": 16,
@@ -2881,7 +2951,8 @@ const BLOG_POSTS = [
         "badge": "Working Mill · 2-Floor Wooden Slide",
         "location": "Seefeldstrasse 231, 8008 Zürich (S6/S16 to Tiefenbrunnen or Tram 2/4 to Bahnhof Tiefenbrunnen)",
         "summary": "A fully operational industrial flour mill set within a landmark 1913 brick complex by Lake Zurich. Children slip into felt slippers to explore the rhythmic shaking sifter machines and roaring roller mills, grind wheat berries by hand on ancient granite millstones, and slide down the world-famous wooden flour-sack slide spanning two entire floors.",
-        "tip": "Every Sunday afternoon, Mühlerama hosts its celebrated family bread-baking workshop, where children knead, shape, and bake their own fresh braided Zopf or rolls in a stone hearth oven to take home."
+        "tip": "Every Sunday afternoon, Mühlerama hosts its celebrated family bread-baking workshop, where children knead, shape, and bake their own fresh braided Zopf or rolls in a stone hearth oven to take home.",
+        "imageUrl": "/images/blogs/blog-spot-muehlerama-zurich.jpg"
       },
       {
         "rank": 17,
@@ -2890,7 +2961,8 @@ const BLOG_POSTS = [
         "badge": "Free Warmth · 4,500 Desert Cacti Species",
         "location": "Mythenquai 88, 8002 Zürich (Bus 161/165 from Bürkliplatz to Sukkulentensammlung)",
         "summary": "One of the world’s most extensive succulent and cactus collections, housing over 4,500 species across seven heated glasshouses right along Lake Zurich. When cold, grey rain pours outside, stepping into these toasty desert greenhouses surrounded by towering saguaro cacti, exotic flowering succulents, and prickly pear plants feels like teleporting to the Mexican desert. An unexpected tropical refuge right in the city.",
-        "tip": "Admission is free of charge 365 days a year! Kids can pick up an illustrated discovery rally booklet at the entrance desk to search for hidden desert creatures."
+        "tip": "Admission is free of charge 365 days a year! Kids can pick up an illustrated discovery rally booklet at the entrance desk to search for hidden desert creatures.",
+        "imageUrl": "/images/blogs/blog-spot-sukkulenten-sammlung-zurich.webp"
       },
       {
         "rank": 18,
@@ -2899,7 +2971,8 @@ const BLOG_POSTS = [
         "badge": "Free Entry · Futuristic Tropical Domes",
         "location": "Zollikerstrasse 107, 8008 Zürich (Tram 11 to Hegibachplatz or Bus 77 directly to Botanischer Garten)",
         "summary": "Three striking futuristic domed greenhouses on the Weinegg hillside sheltering authentic tropical lowland rainforest, dry forest, and cloud forest ecosystems. When cold raindrops patter against the domed glass, the warm 26°C interior with tropical humidity, giant Amazonian water lilies, hanging orchids, carnivorous pitcher plants, and babbling indoor streams makes for a wonderfully tranquil sensory refuge.",
-        "tip": "Admission is completely free! A perfect, gentle indoor walk for parents pushing sleeping strollers or toddlers who need a peaceful, warm environment."
+        "tip": "Admission is completely free! A perfect, gentle indoor walk for parents pushing sleeping strollers or toddlers who need a peaceful, warm environment.",
+        "imageUrl": "/images/blogs/blog-spot-botanischer-garten-uzh.jpg"
       },
       {
         "rank": 19,
@@ -2908,7 +2981,8 @@ const BLOG_POSTS = [
         "badge": "Cozy Play Paradise · Ages 1 to 8",
         "location": "Riedstrasse 3, 8953 Dietikon (S3/S12 to Dietikon, then Bus 309 to Moosmatt)",
         "summary": "A cheerful, bright indoor play center in Dietikon designed specifically for babies, toddlers, and younger school kids. Packed with electric mini-karts on a smooth race track, giant soft foam LEGO bricks, wide wave slides, climbing bridges, bouncing castles, and a dedicated soft sensory baby zone with ball pits.",
-        "tip": "Parents love the open cafe layout where you can sip coffee while keeping an unobstructed view over all play zones. Socks are mandatory."
+        "tip": "Parents love the open cafe layout where you can sip coffee while keeping an unobstructed view over all play zones. Socks are mandatory.",
+        "imageUrl": "/images/blogs/blog-osm-spot-1903.webp"
       },
       {
         "rank": 20,
@@ -2917,7 +2991,8 @@ const BLOG_POSTS = [
         "badge": "Action Sports · 6,000 m² Freestyle Hall",
         "location": "Lagerplatz 17, 8400 Winterthur (10-minute walk from Winterthur HB or Bus 1 to Lokwerk)",
         "summary": "Europe’s largest indoor action and freestyle sports park, spanning 6,000 square meters in the trendy industrial Sulzer Areal. Older kids, teens, and active parents can tear across asphalt pump tracks on BMX bikes and scooters, drop into wooden skate bowls, scramble through ninja warrior obstacle courses, bounce on Olympic trampolines, and practice flips into massive foam and airbag pits.",
-        "tip": "Rental BMX bikes, stunt scooters, skateboards, and helmets are available on site. Ideal for high-energy kids aged 6 and up who want to push their physical skills."
+        "tip": "Rental BMX bikes, stunt scooters, skateboards, and helmets are available on site. Ideal for high-energy kids aged 6 and up who want to push their physical skills.",
+        "imageUrl": "/images/blogs/blog-spot-62.jpg"
       },
       {
         "rank": 21,
@@ -2926,7 +3001,8 @@ const BLOG_POSTS = [
         "badge": "Indoor Electric Go-Karts & Eco Tech",
         "location": "Türliackerstrasse 4, 8957 Spreitenbach (Limmattalbahn Tram 20 directly to Umwelt Arena)",
         "summary": "An extraordinary architectural landmark dedicated to modern sustainability and renewable technology. The undisputed favorite for kids is the 300-meter indoor test track in the basement, where children can test drive electric go-karts, mini Segways, electric scooters, and novelty fun-bikes. Across the upper floors, 45 interactive discovery stations feature touchscreens, energy quiz games, and hands-on environmental challenges.",
-        "tip": "Directly accessible via the modern Limmattalbahn (Tram 20) from Zürich-Altstetten or Killwangen-Spreitenbach station, dropping you right at the front doors completely dry."
+        "tip": "Directly accessible via the modern Limmattalbahn (Tram 20) from Zürich-Altstetten or Killwangen-Spreitenbach station, dropping you right at the front doors completely dry.",
+        "imageUrl": "/images/blogs/blog-spot-119.jpg"
       },
       {
         "rank": 22,
@@ -2935,7 +3011,8 @@ const BLOG_POSTS = [
         "badge": "Jungle Soft Play · Giant Multi-Level Mazes",
         "location": "Ifangstrasse 8, 8153 Rümlang (S9/S15 to Rümlang, then Bus 510 to Riedmatt)",
         "summary": "A colorful, modern indoor amusement hall featuring a multi-level jungle gym filled with rope bridges, steep speed slides, ball cannon battle arenas, climbing volcanoes, and a dedicated soft-padded toddler zone for children under 4.",
-        "tip": "Offers fast, free Wi-Fi and ample cafeteria tables for parents who need to get some remote work done while kids burn off boundless energy on rainy afternoons."
+        "tip": "Offers fast, free Wi-Fi and ample cafeteria tables for parents who need to get some remote work done while kids burn off boundless energy on rainy afternoons.",
+        "imageUrl": "/images/blogs/blog-osm-spot-5343.jpg"
       },
       {
         "rank": 23,
@@ -2944,7 +3021,8 @@ const BLOG_POSTS = [
         "badge": "Electric Karts & Glow Minigolf",
         "location": "Schützenmattstrasse 30, 8180 Bülach (S9/S15 to Bülach, then Bus 530/531 to Schützenmatt)",
         "summary": "A premium indoor play and family leisure lounge in Bülach. Children can race electric mini-karts on a slick circuit, navigate an exhilarating laser obstacle maze, play 9 holes of glow-in-the-dark miniature golf, and climb through a modern soft play labyrinth.",
-        "tip": "Features an upscale parent lounge serving barista coffee, fresh paninis, and salads, making it a much more relaxing environment for parents than traditional play halls."
+        "tip": "Features an upscale parent lounge serving barista coffee, fresh paninis, and salads, making it a much more relaxing environment for parents than traditional play halls.",
+        "imageUrl": "/images/blogs/blog-osm-spot-2324.jpg"
       },
       {
         "rank": 24,
@@ -2953,7 +3031,8 @@ const BLOG_POSTS = [
         "badge": "Miniature Role-Play City · Ages 2 to 7",
         "location": "Baslerstrasse 50, 8048 Zürich (Letzipark / Tram 2) and Kalandergasse 1, 8045 Zürich (Sihlcity / Tram 13)",
         "summary": "A charming child-sized role-playing village where toddlers and young children step into real-world roles: running the checkout at a miniature Migros grocery store, driving child-sized wooden fire trucks, treating teddy bears at the hospital clinic, and laying bricks on a construction site.",
-        "tip": "Offers supervised childcare drops for ages 3 to 7, allowing parents to enjoy an uninterrupted coffee or take care of errands within the shopping mall while kids have a blast."
+        "tip": "Offers supervised childcare drops for ages 3 to 7, allowing parents to enjoy an uninterrupted coffee or take care of errands within the shopping mall while kids have a blast.",
+        "imageUrl": "/images/blogs/blog-spot-56.jpg"
       },
       {
         "rank": 25,
@@ -2962,7 +3041,8 @@ const BLOG_POSTS = [
         "badge": "Free for Kids under 16 · Kerngruppe Lab",
         "location": "Museumstrasse 52, 8400 Winterthur (5 minutes walk from Winterthur HB)",
         "summary": "A beautifully designed natural history museum in the heart of Winterthur. Its flagship attraction for families is the hands-on Discovery Room (Kerngruppe), where kids are encouraged to touch real animal pelts, crawl inside a walk-through beaver lodge, examine insect collections under magnifying lenses, and solve tactile biodiversity puzzles.",
-        "tip": "Completely free admission for all children up to 16 years old! Located just a short 5-minute stroll from Winterthur train station."
+        "tip": "Completely free admission for all children up to 16 years old! Located just a short 5-minute stroll from Winterthur train station.",
+        "imageUrl": "/images/blogs/blog-spot-naturmuseum-winterthur.jpg"
       },
       {
         "rank": 26,
@@ -2971,7 +3051,8 @@ const BLOG_POSTS = [
         "badge": "1,000-Year Fortress · Knights & Ghost Hunts",
         "location": "Schloss 1, 8314 Kyburg (SBB to Winterthur or Effretikon, then PostBus 653 directly to Kyburg Schloss)",
         "summary": "Perched 150 meters dramatically above the winding Töss river, this 1,000-year-old fortress is the oldest castle museum in Switzerland. Children can wander through ancient stone cellars, explore the knight’s hall and armory, inspect real iron swords and chainmail, and track down castle legends with an interactive smartphone quest.",
-        "tip": "Check their schedule for special family events, dragon treasure hunts, and medieval bread-baking days. Wear sturdy shoes as stone stairs can be uneven."
+        "tip": "Check their schedule for special family events, dragon treasure hunts, and medieval bread-baking days. Wear sturdy shoes as stone stairs can be uneven.",
+        "imageUrl": "/images/blogs/blog-spot-schloss-kyburg.jpg"
       },
       {
         "rank": 27,
@@ -2980,7 +3061,8 @@ const BLOG_POSTS = [
         "badge": "Family Pool · 65m Speed Slide",
         "location": "Ifangstrasse 13, 8152 Opfikon (Glattbrugg / S7 to Balsberg or S5 to Glattbrugg)",
         "summary": "A bright, family-oriented municipal indoor aquatic complex featuring a 65-meter tube water slide, a 25-meter competition swimming pool, a warm 30°C non-swimmer teaching pool with water massage jets, and a lively toddler paddling pool with water toys and fountains.",
-        "tip": "Affordable municipal entry prices make it an unbeatable budget-friendly alternative to commercial waterparks for an active, splashing afternoon."
+        "tip": "Affordable municipal entry prices make it an unbeatable budget-friendly alternative to commercial waterparks for an active, splashing afternoon.",
+        "imageUrl": "/images/blogs/blog-osm-spot-927.jpg"
       },
       {
         "rank": 28,
@@ -2989,7 +3071,8 @@ const BLOG_POSTS = [
         "badge": "Central Downtown Pool · Warm Learner Pool",
         "location": "Sihlstrasse 71, 8001 Zürich (Tram 2, 9 to Stauffacher or S-Bahn to Selnau)",
         "summary": "Zurich’s historic 1930s Bauhaus public indoor pool, located right along the scenic Schanzengraben canal in central Zurich. Beautifully restored with modern amenities, it features a 50m Olympic pool, a dedicated 30°C non-swimmer family pool with warm bubble jets, and spacious family changing facilities.",
-        "tip": "Its prime downtown location near Stadelhofen and Paradeplatz makes it an easy spontaneous indoor dip during a rainy shopping day in Zurich."
+        "tip": "Its prime downtown location near Stadelhofen and Paradeplatz makes it an easy spontaneous indoor dip during a rainy shopping day in Zurich.",
+        "imageUrl": "/images/blogs/blog-spot-hallenbad-city-zurich.jpg"
       }
     ],
     "internalLinks": [
@@ -3241,7 +3324,8 @@ const BLOG_POSTS = [
         "badge": "Top-Tipp · 500+ Experimentierstationen",
         "location": "Technoramastrasse 1, 8404 Winterthur (SBB bis Winterthur HB, dann Buslinie 5 direkt zum Technorama)",
         "summary": "Eines der grössten und faszinierendsten Mitmach-Science-Center der Welt. Auf vier riesigen Etagen bietet das Technorama über 500 Experimentierstationen, an denen Anfassen, Drücken und Kurbeln ausdrücklich erwünscht sind. Kinder erzeugen gigantische Seifenblasen, zähmen echte elektrische Blitze, erforschen optische Täuschungen im Spiegellabyrinth und bestaunen verblüffende Physik- und Chemie-Shows.",
-        "tip": "Geht direkt nach der Ankunft in den Tinkering-Bereich im zweiten Stock, um euch Plätze für die beliebten Mitmach-Workshops zu sichern. Plant mindestens 4 bis 5 Stunden ein!"
+        "tip": "Geht direkt nach der Ankunft in den Tinkering-Bereich im zweiten Stock, um euch Plätze für die beliebten Mitmach-Workshops zu sichern. Plant mindestens 4 bis 5 Stunden ein!",
+        "imageUrl": "/images/events/event-technorama-science-labs.jpg"
       },
       {
         "rank": 2,
@@ -3250,7 +3334,8 @@ const BLOG_POSTS = [
         "badge": "Schoggi-Paradies · 9m Schokobrunnen",
         "location": "Schokoladenplatz 1, 8802 Kilchberg (S8/S24 bis Kilchberg oder Bus 165 ab Bürkliplatz bis Muschelweg)",
         "summary": "Ein wahrgewordener Schoggi-Traum am linken Zürichseeufer: Gleich in der Eingangshalle ragt ein über 9 Meter hoher, goldener Schokoladenbrunnen empor, durch den 1'500 Kilogramm flüssige Lindt-Schoggi strömen. Die interaktive Audiotour führt von den Kakaobäumen in Ghana über die Schweizer Schokoladenpioniere bis zur modernen Produktion. Das Highlight: Naschstationen mit unbegrenztem Schoggi-Probieren ab warmen Zapfhähnen.",
-        "tip": "Tickets sind an verregneten Wochenenden oft Tage im Voraus ausgebucht! Reserviert euer Zeitfenster unbedingt vorab online."
+        "tip": "Tickets sind an verregneten Wochenenden oft Tage im Voraus ausgebucht! Reserviert euer Zeitfenster unbedingt vorab online.",
+        "imageUrl": "/images/blogs/blog-spot-113.webp"
       },
       {
         "rank": 3,
@@ -3259,7 +3344,8 @@ const BLOG_POSTS = [
         "badge": "Tropen-Oase · 28°C Indoor-Dschungel",
         "location": "Zürichbergstrasse 221, 8044 Zürich (Tram 6 ab Zürich HB direkt zur Endstation Zoo Zürich)",
         "summary": "Wenn es in Zürich nasskalt und trüb ist, fühlt sich ein Besuch in der 11'000 m² grossen Masoala-Regenwald-Halle wie ein Direktflug nach Madagaskar an. Bei angenehmen 28°C und hoher Luftfeuchtigkeit spazieren Familien auf Dschungelpfaden und Hängebrücken, während freilebende Rote Varis (Lemuren), Flughunde und bunte Vögel direkt über den Köpfen vorbeiziehen. Auch die überdachten Innenbereiche der Lewa-Savanne (Giraffen und Nashörner) und das Koala-Haus sind ideal bei Regen.",
-        "tip": "Nutzt die Schliessfächer direkt am Eingang der Masoala-Halle, um dicke Winterjacken und Schirme abzulegen – im Tropenhaus reichen T-Shirt und leichte Kleidung."
+        "tip": "Nutzt die Schliessfächer direkt am Eingang der Masoala-Halle, um dicke Winterjacken und Schirme abzulegen – im Tropenhaus reichen T-Shirt und leichte Kleidung.",
+        "imageUrl": "/images/blogs/blog-osm-spot-zoo-zurich.jpg"
       },
       {
         "rank": 4,
@@ -3268,7 +3354,8 @@ const BLOG_POSTS = [
         "badge": "Wasserparadies · 12 rasante Rutschen",
         "location": "Gwattstrasse 12, 8808 Pfäffikon SZ (S5/S8/S25 bis Pfäffikon SZ, dann Bus 195 bis Seedamm-Center / Alpamare)",
         "summary": "Europas legendärer Indoor-Wasserpark liegt nur 30 Minuten von Zürich entfernt am oberen Zürichsee. 12 adrenalingeladene Rutschen mit über 2.1 Kilometern Gesamtlänge, ein riesiges Indoor-Wellenbad mit Meeresbrandung und die rasante Alpa-Bob-Reifenbahn garantieren Action pur. Wer Entspannung sucht, taucht in die dampfenden 36°C warmen Jod-Sole-Thermalbecken im Aussenbereich ein, während der Regen auf die Wasseroberfläche prasselt.",
-        "tip": "Prüft SBB RailAway für ermässigte Kombi-Billette aus Zug und Eintritt. Für die kleinsten Geschwister gibt es einen separaten 200 m² grossen Kleinkinderbereich mit Minirutschen."
+        "tip": "Prüft SBB RailAway für ermässigte Kombi-Billette aus Zug und Eintritt. Für die kleinsten Geschwister gibt es einen separaten 200 m² grossen Kleinkinderbereich mit Minirutschen.",
+        "imageUrl": "/images/blogs/blog-spot-3.jpg"
       },
       {
         "rank": 5,
@@ -3277,7 +3364,8 @@ const BLOG_POSTS = [
         "badge": "Märchenschloss · Direkt am Zürcher HB",
         "location": "Museumstrasse 2, 8001 Zürich (Unmittelbar hinter dem Hauptbahnhof Zürich / Tram 4, 11, 13, 14, 17)",
         "summary": "Das Landesmuseum wirkt wie ein verwinkeltes Märchenschloss und ist nur wenige Schritte vom Zürcher Hauptbahnhof entfernt – ideal bei strömendem Regen. Die Dauerausstellung «Ein Teppich voller Geschichten» lädt Kinder ein, historische Segelschiffe zu erkunden, in ein Nomadenzelt zu schlüpfen und durch winterliche Wälder zu reisen. Dazu warten echte Ritterrüstungen, Kutschen und Verkleidungsstationen.",
-        "tip": "Freier Eintritt für alle Kinder unter 16 Jahren! Auch Erwachsene mit Schweizer Museumspass oder Raiffeisen MemberPlus-Karte geniessen kostenlosen Eintritt."
+        "tip": "Freier Eintritt für alle Kinder unter 16 Jahren! Auch Erwachsene mit Schweizer Museumspass oder Raiffeisen MemberPlus-Karte geniessen kostenlosen Eintritt.",
+        "imageUrl": "/images/blogs/blog-spot-landesmuseum-zurich.jpg"
       },
       {
         "rank": 6,
@@ -3286,7 +3374,8 @@ const BLOG_POSTS = [
         "badge": "Gratis Eintritt · Echter Erdbebensimulator",
         "location": "Sonneggstrasse 5, 8092 Zürich (ETH Hauptgebäude / Tram 6, 9, 10 bis ETH/Universitätsspital oder Polybahn ab Central)",
         "summary": "Im spektakulären Glas-Lichthof des Departements Erdwissenschaften an der ETH Zürich tauchen Kinder in die Kräfte unseres Planeten ein. Der absolute Star ist die hydraulische Erdbeben-Simulationsplattform: Hier erleben Familien historische Beben in sicherer Umgebung am eigenen Körper. Zudem gibt es leuchtende Mineralien im Dunkelraum, echte Meteoriten zum Anfassen und riesige Bergkristalle.",
-        "tip": "Der Museumseintritt ist komplett kostenlos! Öffentliche Vorführungen des Erdbebensimulators finden an ausgewählten Familiensonntagen statt (Plätze online reservieren)."
+        "tip": "Der Museumseintritt ist komplett kostenlos! Öffentliche Vorführungen des Erdbebensimulators finden an ausgewählten Familiensonntagen statt (Plätze online reservieren).",
+        "imageUrl": "/images/blogs/blog-spot-focusterra-eth.jpg"
       },
       {
         "rank": 7,
@@ -3295,7 +3384,8 @@ const BLOG_POSTS = [
         "badge": "Interaktive Fussball-Arena · Enge",
         "location": "Seestrasse 27, 8002 Zürich (Direkt gegenüber dem Bahnhof Enge / Tram 5, 6, 7 bis Bahnhof Enge)",
         "summary": "Ein Highlight für junge Fussball-Fans direkt gegenüber dem Bahnhof Enge. Im obersten Stockwerk wartet das «Football Lab»: eine riesige interaktive Flipper-Arena, in der Kinder mit echten Fussbällen auf digitale Sensorwände schiessen, um Schusskraft, Passgenauigkeit und Dribbling-Geschwindigkeit zu messen. Zudem kann man in echten Kommentatoren-Kabinen legendäre WM-Tore kommentieren und den echten WM-Pokal bestaunen.",
-        "tip": "Jeden Sonntag ist «Family Sunday» mit kostenlosen Rätselrallyes, Schminkaktionen und Kreativ-Workshops für Kinder."
+        "tip": "Jeden Sonntag ist «Family Sunday» mit kostenlosen Rätselrallyes, Schminkaktionen und Kreativ-Workshops für Kinder.",
+        "imageUrl": "/images/events/event-fifa-museum-family-sundays.jpg"
       },
       {
         "rank": 8,
@@ -3304,7 +3394,8 @@ const BLOG_POSTS = [
         "badge": "Verrückte Welten · Optische Täuschungen",
         "location": "Werdmühlestrasse 10, 8001 Zürich (3 Gehminuten vom Zürcher HB und der Bahnhofstrasse)",
         "summary": "Auf drei farbenfrohen Etagen stellt das WOW Museum die Wahrnehmung auf den Kopf. Dutzende optische Täuschungen, unendliche Spiegellabyrinthe, Kaleidoskope und Überkopf-Räume lassen Kinder an der Decke spazieren oder scheinbar schwerelos schweben. Es verbindet spielerische Physik mit purem Familienspass.",
-        "tip": "Akkus voll aufladen! Am Boden markieren Fotopunkte die perfekten Kamerapositionen, um verblüffende Fotos für das Familienalbum zu schiessen."
+        "tip": "Akkus voll aufladen! Am Boden markieren Fotopunkte die perfekten Kamerapositionen, um verblüffende Fotos für das Familienalbum zu schiessen.",
+        "imageUrl": "/images/blogs/blog-spot-120.jpg"
       },
       {
         "rank": 9,
@@ -3313,7 +3404,8 @@ const BLOG_POSTS = [
         "badge": "Mega-Spielplatz · 4'000 m² Action",
         "location": "Lerzenstrasse 27, 8953 Dietikon (S3/S11/S12 bis Dietikon, dann Bus 309 bis Silbern)",
         "summary": "Das Trampolino in Dietikon ist der grösste Hallenspielplatz der Schweiz und bietet auf 4'000 Quadratmetern unendliche Bewegungsmöglichkeiten. Ein riesiger Klettervulkan mit Steilrutsche, Elektro-Gokarts, Autoscooter, eine echte kleine Indoor-Achterbahn, Trampolinanlagen und endlose Kletterlabyrinthe lassen Kinderherzen höherschlagen. Für die Kleinsten gibt es einen eigenen Softplay-Bereich.",
-        "tip": "Antirutschsocken sind für Kinder Pflicht. Grosser Pluspunkt für das Budget: Eigene Picknicks und Snacks dürfen im Sitzbereich konsumiert werden!"
+        "tip": "Antirutschsocken sind für Kinder Pflicht. Grosser Pluspunkt für das Budget: Eigene Picknicks und Snacks dürfen im Sitzbereich konsumiert werden!",
+        "imageUrl": "/images/blogs/blog-spot-21.jpg"
       },
       {
         "rank": 10,
@@ -3322,7 +3414,8 @@ const BLOG_POSTS = [
         "badge": "Freestyle-Trampoline & Riesen-Airbags",
         "location": "Oberglatterstrasse 35, 8153 Rümlang (S9/S15 bis Rümlang, dann 10 Minuten Fussweg oder Bus 510)",
         "summary": "Über 3'000 m² Sprungfläche in Rümlang nahe dem Flughafen Zürich: Das Flip Lab bietet professionelle olympische Trampoline, Wall-Running-Wände, weiche Airbag-Sprungkissen, Völkerball-Trampolinfelder und Basketball-Slam-Dunk-Bahnen. Vor jedem Sprungslot führen geschulte Coaches ein gemeinsames Warm-up durch.",
-        "tip": "Sprungzeiten unbedingt vorab online buchen. Die speziellen Flip-Lab-Gripsocken sind Pflicht (können bei Folgebesuchen wiederverwendet werden)."
+        "tip": "Sprungzeiten unbedingt vorab online buchen. Die speziellen Flip-Lab-Gripsocken sind Pflicht (können bei Folgebesuchen wiederverwendet werden).",
+        "imageUrl": "/images/blogs/blog-spot-55.webp"
       },
       {
         "rank": 11,
@@ -3331,7 +3424,8 @@ const BLOG_POSTS = [
         "badge": "Weltberühmte Fossilien & echte Skelette",
         "location": "Zürichstrasse 69, 8607 Aathal (S14 bis Bahnhof Aathal, dann 5 Minuten gemütlicher Fussweg)",
         "summary": "Eines der bedeutendsten Dinosauriermuseen Europas, berühmt für echte Skelette aus eigenen US-Grabungen, darunter der weltbekannte Allosaurus «Big Al Two». Kinder begegnen lebensgrossen, brüllenden Dino-Modellen, dürfen versteinertes Dinosaurier-Holz und Knochen anfassen, erkunden eine Mineraliengrotte und schauen Präparatoren im Glaslabor über die Schulter.",
-        "tip": "Am Eingang nach der Dino-Suchrallye fragen: Kinder, die die Fragen lösen, erhalten im Shop einen kleinen Glücks-Edelstein geschenkt."
+        "tip": "Am Eingang nach der Dino-Suchrallye fragen: Kinder, die die Fragen lösen, erhalten im Shop einen kleinen Glücks-Edelstein geschenkt.",
+        "imageUrl": "/images/blogs/blog-spot-sauriermuseum-aathal.jpg"
       },
       {
         "rank": 12,
@@ -3340,7 +3434,8 @@ const BLOG_POSTS = [
         "badge": "600 Mio. Jahre Leben · Interaktiver Pfad",
         "location": "Englischviertelstrasse 9, 8032 Zürich (Tram 3/8 bis Hottingerplatz oder Tram 3/9 bis Kunsthaus)",
         "summary": "Ein faszinierendes Erlebnismuseum zur menschlichen Biologie und Evolution. Auf dem Mitmach-Entdeckerpfad dürfen Kinder echte Tierfossilien und Bernsteine unter der Lupe untersuchen, menschliche und tierische Skelette vergleichen und ihre Sinne an Tast- und Hörstationen testen. Die obere Etage vermittelt kindgerecht die biologische Entwicklung vom Embryo bis ins Alter.",
-        "tip": "Kinder unter 6 Jahren geniessen freien Eintritt. Die Entdecker-Schubladen laden zum eigenständigen Anfassen und Forschen ein."
+        "tip": "Kinder unter 6 Jahren geniessen freien Eintritt. Die Entdecker-Schubladen laden zum eigenständigen Anfassen und Forschen ein.",
+        "imageUrl": "/images/blogs/blog-spot-kulturama-zurich.jpg"
       },
       {
         "rank": 13,
@@ -3349,7 +3444,8 @@ const BLOG_POSTS = [
         "badge": "Gratis Eintritt · 1'500 Tierpräparate",
         "location": "Karl-Schmid-Strasse 4, 8006 Zürich (Tram 5, 6, 9 bis ETH/Universitätsspital oder Polybahn ab Central)",
         "summary": "Ein Klassiker auf dem Zürcher Hochschulhügel mit freiem Eintritt für alle Besucher. Über 1'500 Tierpräparate zeigen die heimische Tierwelt der Schweiz sowie die globale Artenvielfalt. An Hörstationen lauschen Kinder echten Vogelstimmen und Wolfsheulen, Mikroskope zeigen Schmetterlingsflügel in Nahaufnahme und das gewaltige Mammutskelett bringt alle zum Staunen.",
-        "tip": "Kombiniert den Besuch mit dem nur 300 Meter entfernten focusTerra auf der ETH-Terrasse für einen perfekten, 100% kostenlosen Wissenschaftsnachmittag."
+        "tip": "Kombiniert den Besuch mit dem nur 300 Meter entfernten focusTerra auf der ETH-Terrasse für einen perfekten, 100% kostenlosen Wissenschaftsnachmittag.",
+        "imageUrl": "/images/blogs/blog-spot-zoologisches-museum-uzh.jpg"
       },
       {
         "rank": 14,
@@ -3367,7 +3463,8 @@ const BLOG_POSTS = [
         "badge": "Historische Trams · Glocken & Führerstand",
         "location": "Forchstrasse 260, 8008 Zürich (Tram 11 oder Forchbahn S18 direkt bis Haltestelle Burgwies)",
         "summary": "Im denkmalgeschützten Tramdepot Burgwies von 1912 erwacht Zürcher Verkehrsgeschichte zum Leben. Kinder dürfen die historischen Holzsitze testen, auf den Fahrerstand klettern, an Notbremsleinen ziehen und echte Messing-Fussglocken läuten. In der Spielecke wartet eine riesige Brio-Holzeisenbahnanlage.",
-        "tip": "Jeden letzten Sonntag im Monat (ausser Dezember) verkehrt die historische Museumslinie 21 vom Hauptbahnhof und Bellevue direkt zum Depot Burgwies."
+        "tip": "Jeden letzten Sonntag im Monat (ausser Dezember) verkehrt die historische Museumslinie 21 vom Hauptbahnhof und Bellevue direkt zum Depot Burgwies.",
+        "imageUrl": "/images/blogs/blog-spot-tram-museum-burgwies.jpg"
       },
       {
         "rank": 16,
@@ -3376,7 +3473,8 @@ const BLOG_POSTS = [
         "badge": "Laufende Mühle · 2-stöckige Rutschbahn",
         "location": "Seefeldstrasse 231, 8008 Zürich (S6/S16 bis Tiefenbrunnen oder Tram 2/4 bis Bahnhof Tiefenbrunnen)",
         "summary": "Eine über 110 Jahre alte, voll funktionsfähige Industriemühle direkt am Zürichsee. Kinder schlüpfen in weiche Filzpantoffeln, bestaunen die rüttelnden Mehlsiebe und Mahlwalzen, mahlen Korn an echten Handmühlen und sausen die legendäre Holzrutschbahn hinab, über die früher schwere Getreidesäcke transportiert wurden.",
-        "tip": "Jeden Sonntagnachmittag findet das beliebte Familien-Backen statt: Kinder kneten und flechten ihren eigenen Zopf oder Brötchen und backen sie im Steinofen."
+        "tip": "Jeden Sonntagnachmittag findet das beliebte Familien-Backen statt: Kinder kneten und flechten ihren eigenen Zopf oder Brötchen und backen sie im Steinofen.",
+        "imageUrl": "/images/blogs/blog-spot-muehlerama-zurich.jpg"
       },
       {
         "rank": 17,
@@ -3385,7 +3483,8 @@ const BLOG_POSTS = [
         "badge": "Gratis Wärme · 4'500 Wüstenkakteen",
         "location": "Mythenquai 88, 8002 Zürich (Bus 161/165 ab Bürkliplatz bis Haltestelle Sukkulentensammlung)",
         "summary": "Eine der bedeutendsten Sukkulenten- und Kakteensammlungen der Erde mit über 4'500 Arten in sieben warmen Glashäusern direkt am Zürichsee. Wenn draussen nasskalter Regen fällt, fühlt sich der Spaziergang zwischen mannshohen Säulenkakteen, Agaven und madagassischen Dickblattgewächsen wie eine Expedition in die Wüste Arizonas an.",
-        "tip": "Der Eintritt ist an 365 Tagen im Jahr komplett kostenlos! Am Eingang liegt ein liebevoll illustriertes Rätselheft für Kinder bereit."
+        "tip": "Der Eintritt ist an 365 Tagen im Jahr komplett kostenlos! Am Eingang liegt ein liebevoll illustriertes Rätselheft für Kinder bereit.",
+        "imageUrl": "/images/blogs/blog-spot-sukkulenten-sammlung-zurich.webp"
       },
       {
         "rank": 18,
@@ -3394,7 +3493,8 @@ const BLOG_POSTS = [
         "badge": "Gratis Eintritt · Futuristische Tropen-Kuppeln",
         "location": "Zollikerstrasse 107, 8008 Zürich (Tram 11 bis Hegibachplatz oder Bus 77 direkt bis Botanischer Garten)",
         "summary": "Drei markante, kuppelförmige Schauhäuser, die wie Raumstationen in die Weinegg-Hügel gebettet sind. Im Inneren herrscht feucht-warme Tropenluft (26°C): Riesen-Seerosenblätter aus dem Amazonas, exotische Orchideen, fleischfressende Kannenpflanzen und plätschernde Wasserläufe machen den Rundgang zu einem herrlichen Sinneserlebnis bei schlechtem Wetter.",
-        "tip": "Komplett kostenloser Eintritt! Ein idealer, barrierefreier Rückzugsort für Eltern mit Kinderwagen oder Kleinkindern."
+        "tip": "Komplett kostenloser Eintritt! Ein idealer, barrierefreier Rückzugsort für Eltern mit Kinderwagen oder Kleinkindern.",
+        "imageUrl": "/images/blogs/blog-spot-botanischer-garten-uzh.jpg"
       },
       {
         "rank": 19,
@@ -3403,7 +3503,8 @@ const BLOG_POSTS = [
         "badge": "Gemütliche Spielwelt · 1 bis 8 Jahre",
         "location": "Riedstrasse 3, 8953 Dietikon (S3/S12 bis Dietikon, dann Bus 309 bis Moosmatt)",
         "summary": "Ein liebevoll gestaltetes Indoor-Paradies in Dietikon, ideal für Babys, Kleinkinder und jüngere Schulkinder. Ausgestattet mit Elektro-Minikarts, Riesen-Schaumstoff-Legosteinen, breiten Wellenrutschen, Klettertürmen, Hüpfburgen und einem abgetrennten Bällebad für die Allerkleinsten.",
-        "tip": "Das Café ist so angeordnet, dass Eltern bei einem Kaffee das gesamte Spielgeschehen entspannt im Blick behalten. Sockenpflicht."
+        "tip": "Das Café ist so angeordnet, dass Eltern bei einem Kaffee das gesamte Spielgeschehen entspannt im Blick behalten. Sockenpflicht.",
+        "imageUrl": "/images/blogs/blog-osm-spot-1903.webp"
       },
       {
         "rank": 20,
@@ -3412,7 +3513,8 @@ const BLOG_POSTS = [
         "badge": "Actionsport · 6'000 m² Hallenfläche",
         "location": "Lagerplatz 17, 8400 Winterthur (10 Gehminuten ab Winterthur HB oder Bus 1 bis Lokwerk)",
         "summary": "Europas grösste Actionsporthalle in den geschichtsträchtigen Sulzer-Industriehallen in Winterthur. Auf 6'000 m² toben sich aktive Kids und Teens auf Asphalt-Pumptracks mit BMX-Bikes und Stunt-Scootern aus, erobern Skatepools, bezwingen Ninja-Warrior-Hindernisse und springen von Trampolinen in riesige Luftkissen.",
-        "tip": "Mietmaterial (BMX, Scooter, Skateboards und Helme) gibt es direkt vor Ort. Perfekt für energiereiche Kinder ab 6 Jahren."
+        "tip": "Mietmaterial (BMX, Scooter, Skateboards und Helme) gibt es direkt vor Ort. Perfekt für energiereiche Kinder ab 6 Jahren.",
+        "imageUrl": "/images/blogs/blog-spot-62.jpg"
       },
       {
         "rank": 21,
@@ -3421,7 +3523,8 @@ const BLOG_POSTS = [
         "badge": "Indoor-Elektro-Karts & Zukunfts-Technik",
         "location": "Türliackerstrasse 4, 8957 Spreitenbach (Limmattalbahn Tram 20 direkt zur Umwelt Arena)",
         "summary": "Ein spektakulärer Bau, der Nachhaltigkeit für Kinder greifbar macht. Das absolute Highlight ist der 300 Meter lange Indoor-Testparcours im Untergeschoss: Hier düsen Kinder mit Elektro-Karts, Segways, E-Trottinetts und lustigen Spassvelos über die Piste. Auf den oberen Etagen warten 45 interaktive Stationen mit Touchscreens und Quizspielen.",
-        "tip": "Bequem erreichbar mit der modernen Limmattalbahn (Tram 20) ab Zürich-Altstetten oder Killwangen-Spreitenbach – hält direkt vor dem Eingang."
+        "tip": "Bequem erreichbar mit der modernen Limmattalbahn (Tram 20) ab Zürich-Altstetten oder Killwangen-Spreitenbach – hält direkt vor dem Eingang.",
+        "imageUrl": "/images/blogs/blog-spot-119.jpg"
       },
       {
         "rank": 22,
@@ -3430,7 +3533,8 @@ const BLOG_POSTS = [
         "badge": "Dschungel-Kletterwelt · Mehrstöckig",
         "location": "Ifangstrasse 8, 8153 Rümlang (S9/S15 bis Rümlang, dann Bus 510 bis Riedmatt)",
         "summary": "Ein farbenfroher Dschungel-Spielplatz mit mehrstöckigen Klettergerüsten, Seilbrücken, Röhrenrutschen, Bällekannonen-Arenen und einem weich gepolsterten Kleinkindbereich für Kinder unter 4 Jahren.",
-        "tip": "Schnelles Gratis-WLAN und zahlreiche Cafétische für Eltern, die bei Schmuddelwetter etwas Remote-Work erledigen möchten, während die Kids toben."
+        "tip": "Schnelles Gratis-WLAN und zahlreiche Cafétische für Eltern, die bei Schmuddelwetter etwas Remote-Work erledigen möchten, während die Kids toben.",
+        "imageUrl": "/images/blogs/blog-osm-spot-5343.jpg"
       },
       {
         "rank": 23,
@@ -3439,7 +3543,8 @@ const BLOG_POSTS = [
         "badge": "Elektro-Karts & Schwarzlicht-Minigolf",
         "location": "Schützenmattstrasse 30, 8180 Bülach (S9/S15 bis Bülach, dann Bus 530/531 bis Schützenmatt)",
         "summary": "Eine moderne Familien-Erlebniswelt im Zürcher Unterland: Elektro-Minikarts auf rutschfester Piste, ein spannendes Laser-Labyrinth, eine 9-Loch-Schwarzlicht-Minigolfanlage und Klettertürme begeistern Kinder jeden Alters.",
-        "tip": "Die Lounge bietet hochwertigen Barista-Kaffee und frische Paninis – spürbar angenehmer für Eltern als gewöhnliche Hallenspielplätze."
+        "tip": "Die Lounge bietet hochwertigen Barista-Kaffee und frische Paninis – spürbar angenehmer für Eltern als gewöhnliche Hallenspielplätze.",
+        "imageUrl": "/images/blogs/blog-osm-spot-2324.jpg"
       },
       {
         "rank": 24,
@@ -3448,7 +3553,8 @@ const BLOG_POSTS = [
         "badge": "Rollenspiel-Stadt · Einkaufszentren",
         "location": "Baslerstrasse 50, 8048 Zürich (Letzipark) und Kalandergasse 1, 8045 Zürich (Sihlcity)",
         "summary": "Eine detailverliebte Ministadt für Kinder von 2 bis 7 Jahren: Echte Rollenspiele an der Kasse eines Mini-Migros-Supermarkts, Einsätze mit Holz-Feuerwehrautos, Plüschtier-Verarztung im Spital oder Mauern auf der Baustelle.",
-        "tip": "Bietet für Kinder von 3 bis 7 Jahren betreute Betreuungsstunden an, damit Eltern Besorgungen im Center in Ruhe erledigen können."
+        "tip": "Bietet für Kinder von 3 bis 7 Jahren betreute Betreuungsstunden an, damit Eltern Besorgungen im Center in Ruhe erledigen können.",
+        "imageUrl": "/images/blogs/blog-spot-56.jpg"
       },
       {
         "rank": 25,
@@ -3457,7 +3563,8 @@ const BLOG_POSTS = [
         "badge": "Gratis für Kinder bis 16 · Kerngruppe",
         "location": "Museumstrasse 52, 8400 Winterthur (Nur 5 Gehminuten ab Bahnhof Winterthur)",
         "summary": "Ein liebevoll gestaltetes Naturmuseum zur heimischen Tierwelt. Das Herzstück für Familien ist der Forschersaal «Kerngruppe»: Kinder dürfen Felle ertasten, in einen begehbaren Biberbau klettern, Insekten unter Vergrösserungsgläsern prüfen und Tierpuzzles lösen.",
-        "tip": "Komplett freier Eintritt für alle Kinder und Jugendlichen bis 16 Jahre! Ideal gelegen für einen Ausflug nach Winterthur."
+        "tip": "Komplett freier Eintritt für alle Kinder und Jugendlichen bis 16 Jahre! Ideal gelegen für einen Ausflug nach Winterthur.",
+        "imageUrl": "/images/blogs/blog-spot-naturmuseum-winterthur.jpg"
       },
       {
         "rank": 26,
@@ -3466,7 +3573,8 @@ const BLOG_POSTS = [
         "badge": "1'000 Jahre alte Burg · Ritter & Drachen",
         "location": "Schloss 1, 8314 Kyburg (SBB bis Winterthur oder Effretikon, dann Postauto 653 direkt zum Schloss)",
         "summary": "150 Meter über der Töss thront die älteste Burgmuseum-Anlage der Schweiz. Kinder erforschen dunkle Kellerverliese, die historische Schlossküche, die Rüstkammer mit echten Schwertern und Helmen und begeben sich per Smartphone-App auf Drachensuche.",
-        "tip": "Achtet auf mittelalterliche Handwerker- und Backtage im Jahresprogramm. Feste Schuhe anziehen wegen historischer Pflastersteine."
+        "tip": "Achtet auf mittelalterliche Handwerker- und Backtage im Jahresprogramm. Feste Schuhe anziehen wegen historischer Pflastersteine.",
+        "imageUrl": "/images/blogs/blog-spot-schloss-kyburg.jpg"
       },
       {
         "rank": 27,
@@ -3475,7 +3583,8 @@ const BLOG_POSTS = [
         "badge": "Familienbad · 65m Röhrenrutsche",
         "location": "Ifangstrasse 13, 8152 Opfikon (Glattbrugg / S7 bis Balsberg oder S5 bis Glattbrugg)",
         "summary": "Ein modernes städtisches Hallenbad mit einer rasanten 65-Meter-Wasserrutsche, einem 25-Meter-Schwimmerbecken, einem warmen 30°C Lernschwimmbecken mit Massagedüsen und einer bunten Kleinkinder-Planschzone mit Wasserfontänen.",
-        "tip": "Sehr familienfreundliche städtische Eintrittspreise – eine preiswerte Alternative zu kommerziellen Wasserparks für einen spontanen Badetag."
+        "tip": "Sehr familienfreundliche städtische Eintrittspreise – eine preiswerte Alternative zu kommerziellen Wasserparks für einen spontanen Badetag.",
+        "imageUrl": "/images/blogs/blog-osm-spot-927.jpg"
       },
       {
         "rank": 28,
@@ -3484,7 +3593,8 @@ const BLOG_POSTS = [
         "badge": "Zentral am Schanzengraben · Warmes Lernbecken",
         "location": "Sihlstrasse 71, 8001 Zürich (Tram 2, 9 bis Stauffacher oder S-Bahn bis Selnau)",
         "summary": "Das traditionsreiche Zürcher Hallenbad aus den 1930er Jahren im Bauhausstil, direkt am malerischen Schanzengraben. Das Bad verfügt über ein 50m-Schwimmbecken, ein separates 30°C warmes Familien- und Lernbecken mit sanften Düsen und grosszügige Familien-Umkleiden.",
-        "tip": "Zentral in Gehdistanz zu Paradeplatz und Stadelhofen gelegen – ideal für eine spontane Badepause mitten in Zürich."
+        "tip": "Zentral in Gehdistanz zu Paradeplatz und Stadelhofen gelegen – ideal für eine spontane Badepause mitten in Zürich.",
+        "imageUrl": "/images/blogs/blog-spot-hallenbad-city-zurich.jpg"
       }
     ],
     "internalLinks": [
@@ -3516,7 +3626,7 @@ const BLOG_POSTS = [
     "category": "Indoor-Spielplätze · Zürich",
     "readTime": "10 Min. Lesezeit",
     "publishedAt": "2026-11-20",
-    "heroImage": "https://lh3.googleusercontent.com/grass-cs/AABkmLfGwI_1AN_bCy6_F5HsacklEwAA4RUL5NhMnDaurQFpDYSaD67bHxrp-HWBSxlf7ZmbCxy_yXRVaWFNmK16nUJ1xBdgWadxF6rj2MeOFle2Rzr7nJUY1-GHB3MFjA3FHlVLkEohFw=s4800-w1000",
+    "heroImage": "/images/blogs/blog-spot-21.jpg",
     "intro": "Wenn das Zürcher Wetter grau und nass ist, brauchen Kinder Raum zum Klettern, Rutschen und Toben. Im Kanton Zürich gibt es eine hervorragende Auswahl an Hallenspielplätzen – von der gigantischen 4'000-m²-Erlebniswelt bis zum gemütlichen Kleinkinder-Paradies mit Barista-Kaffee für die Eltern. Hier sind die 8 besten Indoor-Spielzonen in Zürich und Umgebung im direkten Vergleich.",
     "table": {
       "title": "Zürcher Indoor-Spielplätze im Überblick",
@@ -3594,7 +3704,8 @@ const BLOG_POSTS = [
         "badge": "Grösster Spielpark der Schweiz · 4'000 m²",
         "location": "Lerzenstrasse 27, 8953 Dietikon (S3/S11/S12 bis Dietikon, dann Bus 309 bis Silbern)",
         "summary": "Das Flaggschiff unter den Schweizer Hallenspielplätzen: Auf über 4'000 Quadratmetern finden Kinder einen mächtigen Klettervulkan mit Röhrenrutsche, echte Elektro-Autoscooter, eine Miniactherbahn, Bungee-Trampoline und ein riesiges Klettergerüst. Für Kleinkinder gibt es eine eigene geschützte Softplay-Ecke.",
-        "tip": "Eigene Picknicks und Trinkflaschen sind ausdrücklich erlaubt! Bringt Antirutschsocken für die Kinder mit."
+        "tip": "Eigene Picknicks und Trinkflaschen sind ausdrücklich erlaubt! Bringt Antirutschsocken für die Kinder mit.",
+        "imageUrl": "/images/blogs/blog-spot-21.jpg"
       },
       {
         "rank": 2,
@@ -3603,7 +3714,8 @@ const BLOG_POSTS = [
         "badge": "Freestyle & Profi-Trampoline",
         "location": "Oberglatterstrasse 35, 8153 Rümlang (S9/S15 bis Rümlang, dann Bus 510 oder kurzer Spaziergang)",
         "summary": "Ein Trampolinpark der Spitzenklasse auf 3'000 m²: Neben klassischen Trampolinen gibt es spektakuläre Wall-Running-Anlagen, Sprünge in riesige Luftkissen (Bagjump), ein Basketball-Dunking-Feld und einen Ninja-Parcours.",
-        "tip": "Vorab online Sprungzeit buchen, da Einlasskontingente begrenzt sind. Spezielle Gripsocken sind Pflicht."
+        "tip": "Vorab online Sprungzeit buchen, da Einlasskontingente begrenzt sind. Spezielle Gripsocken sind Pflicht.",
+        "imageUrl": "/images/blogs/blog-spot-55.webp"
       },
       {
         "rank": 3,
@@ -3612,7 +3724,8 @@ const BLOG_POSTS = [
         "badge": "Gemütlich & übersichtlich · 1 bis 8 Jahre",
         "location": "Riedstrasse 3, 8953 Dietikon (S-Bahn bis Dietikon, dann Bus 309)",
         "summary": "Besonders bei Eltern von Kleinkindern und Kindergartenkindern beliebt: Starbie besticht durch Übersichtlichkeit, Sauberkeit und eine herzliche Atmosphäre mit Kettcar-Parcours, Hüpfburgen, Riesen-Bausteinen und Bällebad.",
-        "tip": "Das Bistro bietet einen perfekten Rundumblick auf alle Spielbereiche – ideal, um bei einem Cappuccino zu entspannen."
+        "tip": "Das Bistro bietet einen perfekten Rundumblick auf alle Spielbereiche – ideal, um bei einem Cappuccino zu entspannen.",
+        "imageUrl": "/images/blogs/blog-osm-spot-1903.webp"
       },
       {
         "rank": 4,
@@ -3621,7 +3734,8 @@ const BLOG_POSTS = [
         "badge": "Elektrokarts & Schwarzlicht-Minigolf",
         "location": "Schützenmattstrasse 30, 8180 Bülach (S9/S15 bis Bülach)",
         "summary": "Eine moderne Familienlounge im Zürcher Unterland: Flotte Elektro-Gokarts, ein abenteuerliches Laser-Labyrinth, 9 Löcher leuchtendes Schwarzlicht-Minigolf und ein anspruchsvolles Kletterlabyrinth.",
-        "tip": "Stilvolle Elternlounge mit erstklassigem Kaffee, Salaten und Snacks – deutlich ruhiger als klassische Hallen."
+        "tip": "Stilvolle Elternlounge mit erstklassigem Kaffee, Salaten und Snacks – deutlich ruhiger als klassische Hallen.",
+        "imageUrl": "/images/blogs/blog-osm-spot-2324.jpg"
       },
       {
         "rank": 5,
@@ -3630,7 +3744,8 @@ const BLOG_POSTS = [
         "badge": "Action- & Freestylesport · 6'000 m²",
         "location": "Lagerplatz 17, 8400 Winterthur (Nahe Winterthur HB / Sulzer-Areal)",
         "summary": "Die grösste Freestylehalle Europas begeistert Schulkinder, Jugendliche und sportliche Eltern: Asphalt-Pumptrack für BMX und Scooter, Skate-Bowl, Trampoline mit Schnitzelgrube und Ninja-Warrior-Hindernisse.",
-        "tip": "BMX-Bikes, Stunt-Scooter und Helme können vor Ort gemietet werden. Geeignet ab ca. 5–6 Jahren."
+        "tip": "BMX-Bikes, Stunt-Scooter und Helme können vor Ort gemietet werden. Geeignet ab ca. 5–6 Jahren.",
+        "imageUrl": "/images/blogs/blog-spot-62.jpg"
       },
       {
         "rank": 6,
@@ -3639,7 +3754,8 @@ const BLOG_POSTS = [
         "badge": "Rollenspiel-Paradies · 2 bis 7 Jahre",
         "location": "Letzipark (Baslerstrasse 50) & Sihlcity (Kalandergasse 1), Zürich",
         "summary": "Kreatives Rollenspiel in einer zauberhaften Miniaturstadt: Kinder schlüpfen in die Rolle von Feuerwehrleuten, Ärztinnen, Bauarbeitern oder Einkäufern im Mini-Migros.",
-        "tip": "Stundenweise betreute Kinderbetreuung möglich, ideal um Besorgungen im Einkaufszentrum zu erledigen."
+        "tip": "Stundenweise betreute Kinderbetreuung möglich, ideal um Besorgungen im Einkaufszentrum zu erledigen.",
+        "imageUrl": "/images/blogs/blog-spot-56.jpg"
       },
       {
         "rank": 7,
@@ -3648,7 +3764,8 @@ const BLOG_POSTS = [
         "badge": "Fussball-Action & Riesen-Flipper",
         "location": "Seestrasse 27, 8002 Zürich (Gegenüber Bahnhof Enge)",
         "summary": "Die interaktive Spielebene des FIFA Museums: An digitalen Zielwänden kicken Kinder mit echten Bällen, treten in der riesigen Flipper-Arena an und testen ihre Schussgenauigkeit.",
-        "tip": "Besonders an den Familiensonntagen mit zusätzlichem Kinderprogramm und Schminken ein Volltreffer."
+        "tip": "Besonders an den Familiensonntagen mit zusätzlichem Kinderprogramm und Schminken ein Volltreffer.",
+        "imageUrl": "/images/events/event-fifa-museum-family-sundays.jpg"
       },
       {
         "rank": 8,
@@ -3657,7 +3774,8 @@ const BLOG_POSTS = [
         "badge": "Urbaner Hallenspielplatz · Zürich West",
         "location": "Hohlstrasse 461, 8048 Zürich (Tram 2 bis Freihofstrasse)",
         "summary": "Zentral gelegener Hallenspielplatz in Zürich West: Mehrstöckige Klettertürme, Spiralrutschen, Ballkanonen und eigene Lounge-Bereiche für regnerische Nachmittage.",
-        "tip": "Sehr gut mit dem öffentlichen Verkehr ab Zürcher Innenstadt erreichbar."
+        "tip": "Sehr gut mit dem öffentlichen Verkehr ab Zürcher Innenstadt erreichbar.",
+        "imageUrl": "/images/blogs/blog-osm-spot-5031.webp"
       }
     ],
     "internalLinks": [
@@ -3685,7 +3803,7 @@ const BLOG_POSTS = [
     "category": "Thermalbäder & Wellness · Schweiz",
     "readTime": "12 Min. Lesezeit",
     "publishedAt": "2026-11-20",
-    "heroImage": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsWaq5cSUyJdl57V8-ynHivWr603ZVgMI4kiER6yYFqmfl4rClXH_k8-ZKAjFc6Tzn976plRaRRcDgjC0cHjYZ4tTlWTUDRNs9BiZxohekLGCKD6qhiCOvt2VbqjplZjLTgvlX=s4800-w1200",
+    "heroImage": "/images/blogs/blog-spot-24.jpg",
     "intro": "Nichts wärmt die Familie an kalten Regen- oder Wintertagen so herrlich auf wie ein Bad in mineralreichem Thermalwasser. Doch viele Schweizer Thermalbäder setzen strenge Alterslimiten oder verlangen absolute Ruhe, was mit lebhaften Kindern schnell zu Frust führen kann. In diesem Guide haben wir die 10 besten Schweizer Thermal- und Mineralbäder zusammengestellt, die Familien ausdrücklich willkommen heissen – inklusive exakter Mindestaltersregeln, Becken-Temperaturen und Tipps für Babys und Kleinkinder.",
     "table": {
       "title": "Schweizer Thermalbäder im Familien-Check: Altersregeln auf einen Blick",
@@ -3777,14 +3895,15 @@ const BLOG_POSTS = [
         "badge": "Grösstes Thermalbad der Alpen · Rutschen & Bergblick",
         "location": "Rathausstrasse 32, 3954 Leukerbad (SBB bis Visp/Leuk, dann Bus 471 direkt nach Leukerbad)",
         "summary": "Das grösste Alpentherme-Resort Europas pumpt täglich 3.9 Millionen Liter mineralreiches, 51°C heisses Quellwasser in zehn verschiedene Badebecken (28°C bis 43°C). Für Familien gibt es zwei rasante Röhrenrutschen (inklusive einer Reifenrutsche), ein Kleinkinderbecken mit Spielfiguren und weitläufige Aussenbecken mit Blick auf die schneebedeckten Daubenhorn-Felswände.",
-        "tip": "Kinder unter 6 Jahren baden komplett kostenlos. Im Hauptbadebereich dürfen Kinder ganz normal planschen und spielen."
+        "tip": "Kinder unter 6 Jahren baden komplett kostenlos. Im Hauptbadebereich dürfen Kinder ganz normal planschen und spielen.",
+        "imageUrl": "/images/blogs/blog-spot-24.jpg"
       },
       {
         "rank": 2,
         "name": "Therme Zurzach (Aargau)",
         "badge": "Papa Moll Wasserwelt · Perfekt für Kleinkinder",
         "location": "Badstrasse 44, 5330 Bad Zurzach (S-Bahn S27/S36 bis Bad Zurzach)",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsWaq5cSUyJdl57V8-ynHivWr603ZVgMI4kiER6yYFqmfl4rClXH_k8-ZKAjFc6Tzn976plRaRRcDgjC0cHjYZ4tTlWTUDRNs9BiZxohekLGCKD6qhiCOvt2VbqjplZjLTgvlX=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-therme-zurzach-aargau.jpg",
         "actionHref": "/schwimmbaeder/aargau",
         "actionLabel": "Bäder im Kanton Aargau entdecken",
         "summary": "Die Therme Zurzach speist ihre Becken aus der 39.9°C warmen Glaubersalz-Quelle. Das Highlight für junge Familien ist das abgetrennte Papa Moll Kinderbad: Ein farbenfrohes, 32°C warmes Erlebnisbecken mit Rutschbahnen, Wasserspritzen, interaktiven Kanälen und lebensgrossen Papa-Moll-Figuren.",
@@ -3795,7 +3914,7 @@ const BLOG_POSTS = [
         "name": "Mineralbad & Spa Rigi Kaltbad (Luzern / Schwyz)",
         "badge": "Aussichts-Therme · Botta-Architektur",
         "location": "Rigi Kaltbad (Zahnradbahn ab Vitznau / Goldau oder Luftseilbahn ab Weggis)",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd9gnkntJthafKJKuFQULDsMQ5I1F4sXpxkffB5_778gatZ947cEH1yWP0Xy-AaYSekYCH89Xa4b7ayCE757KkHxqsCWgloa5YsqIr2G5utmDFZdL3iP2WaWqnjxG2VaPVhthxmEQoTRlMe=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-mineralbad-spa-rigi-kaltbad-luzern-schwyz.jpg",
         "actionHref": "/schwimmbaeder/luzern",
         "actionLabel": "Bäder rund um den Vierwaldstättersee",
         "summary": "Entworfen vom weltberühmten Architekten Mario Botta thront dieses Mineralbad hoch über dem Vierwaldstättersee. Das 35°C warme Mineralwasser wird aus der hauseigenen «Drei-Schwestern-Quelle» gespeist. Vom Innenbecken schwimmt man direkt ins Aussenbecken mit unvergesslicher Aussicht auf den See und die Alpen.",
@@ -3806,7 +3925,7 @@ const BLOG_POSTS = [
         "name": "Les Bains de la Gruyère (Charmey, Freiburg)",
         "badge": "Alpen-Panorama · Voralpen-Gemütlichkeit",
         "location": "Gros-Plan 30, 1637 Val-de-Charmey (SBB bis Bulle, dann Bus 260 nach Charmey)",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdEFqTuTd690KgW6QH1kmsLfslZpkRl6OD3-4nXgITSj-Pe8M79Dx3n7-H38y1JkThI7m_yuJNEQkvIGedVmakXzcxD0kfyhoovsMHIzEJ02bIMnKi9WP88JJUJCTkIdyRrPGEb_cMyg50=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-les-bains-de-la-gruyere-charmey-freiburg.jpg",
         "actionHref": "/schwimmbaeder/freiburg",
         "actionLabel": "Bäder im Kanton Freiburg entdecken",
         "summary": "Eingebettet in die idyllischen Freiburger Voralpen bieten die Bains de la Gruyère drei grosse Becken mit 34°C warmem, naturbelassenem Mineralwasser. Whirlpools, Schwanenhalsduschen und das Aussenbecken mit Blick auf den Gipfel des Moléson laden zum Träumen ein.",
@@ -3819,14 +3938,15 @@ const BLOG_POSTS = [
         "badge": "Sanfte Quellen · Grosszügige Familienbecken",
         "location": "Avenue des Bains 22, 1400 Yverdon-les-Bains (SBB bis Yverdon-les-Bains)",
         "summary": "Das traditionsreiche Thermalzentrum am Neuenburgersee nutzt schwefelhaltige Heilquellen (34°C). Die weitläufigen Innen- und Aussenbecken bieten viel Platz für Familien mit Kindern.",
-        "tip": "Bereits für Säuglinge zugelassen (kurze Aufenthalte von 10–15 Minuten im warmen Wasser einhalten)."
+        "tip": "Bereits für Säuglinge zugelassen (kurze Aufenthalte von 10–15 Minuten im warmen Wasser einhalten).",
+        "imageUrl": "/images/blogs/blog-osm-spot-6310.jpg"
       },
       {
         "rank": 6,
         "name": "Bogn Engiadina Scuol (Graubünden)",
         "badge": "Engadiner Bergquell-Therme",
         "location": "Via Bagnera 170, 7550 Scuol (RhB bis Scuol-Tarasp)",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfMqL7x5Rqj0WvygyBBAhGB2uUTqoUrFL6tayttKBwheZcm5Qx5yOSdWapZLPqa04uVqSC8ak4OtwUDsUR1LlbHPGY8Pne0WmA5sf_npayCVzLS7edsWc9_MH659ise5qKpZ212=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-bogn-engiadina-scuol-graubuenden.jpg",
         "actionHref": "/schwimmbaeder/graubuenden",
         "actionLabel": "Bäder in Graubünden entdecken",
         "summary": "Scuol im Unterengadin ist berühmt für seine über zwanzig Mineralquellen. Das Bogn Engiadina bietet sechs Innen- und Aussenbecken mit 34°C warmem Mineralwasser, Strömungskanal und Sprudelliegen vor schneebedeckten Dreitausendern.",
@@ -3849,7 +3969,7 @@ const BLOG_POSTS = [
         "name": "Tamina Therme Bad Ragaz (St. Gallen)",
         "badge": "Architektur-Juwel · 36.5°C Heilquelle",
         "location": "Hans-Albrecht-Strasse, 7310 Bad Ragaz (SBB bis Bad Ragaz)",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcGTPn73iiv4vbx1mOzHLCq_MJsdRmUizjLKpqnbe8RXvcQnVbBD2eN7phIIyZ7yxywpw9-y2to2p1uNz3l059t4OqoNKGtWUqBqgHdIqcefkk8r35yMspHy3EmAqg93HTnX61Uz6XcxEI=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-tamina-therme-bad-ragaz-st-gallen.webp",
         "actionHref": "/schwimmbaeder/st-gallen",
         "actionLabel": "Bäder im Kanton St. Gallen entdecken",
         "summary": "Das legendäre Bad Ragazer Thermalwasser entspringt körperwarm mit 36.5°C in der nahegelegenen Taminaschlucht. Das Bad besticht durch seine schneeweisse, organische Holzarchitektur.",
@@ -3862,14 +3982,15 @@ const BLOG_POSTS = [
         "badge": "Heisseste Quelle der Schweiz (ab 4 Jahren)",
         "location": "Route des Bains 48, 1892 Lavey-Morcles (SBB bis St-Maurice, dann Postauto)",
         "summary": "Mit 62°C sprudelt in Lavey das heisseste Thermalwasser der Schweiz aus dem Fels. Die Aussenbecken (33°C bis 36°C) sind abends spektakulär beleuchtet und von steilen Felswänden umrahmt.",
-        "tip": "Striktes Mindestalter: 4 Jahre (Ausweispflicht bei Kindern!). Ab 4 Jahren aber ein unvergessliches Abendbad."
+        "tip": "Striktes Mindestalter: 4 Jahre (Ausweispflicht bei Kindern!). Ab 4 Jahren aber ein unvergessliches Abendbad.",
+        "imageUrl": "/images/blogs/blog-spot-133.webp"
       },
       {
         "rank": 10,
         "name": "sole uno Wellness-Welt Rheinfelden (Aargau)",
         "badge": "Schweben wie im Toten Meer (ab 4 Jahren)",
         "location": "Roberstenstrasse 31, 4310 Rheinfelden (S-Bahn S1 bis Rheinfelden)",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdmIaYyYHLA7TIp-AVtFVzdqGfvkVR0EH0WCVdmkStOwHI1ODbWJ1k5B4NmyM_hPlaV6Nc4ckqOJjWqW_GUbBk0yuqFXrfLgOx7R1vf7RELrKeAE7lEEBtk29fYH_8l0G_U1Mkz=s4800-w1200",
+        "imageUrl": "/images/blogs/blog-sole-uno-wellness-welt-rheinfelden-aargau.jpg",
         "actionHref": "/schwimmbaeder/aargau",
         "actionLabel": "Bäder im Kanton Aargau entdecken",
         "summary": "Das berühmte Rheinfelder Natursolebad: Im Intensiv-Solebecken mit 12% Salzgehalt schweben Badegäste schwerelos an der Wasseroberfläche, untermalt von beruhigender Unterwassermusik.",
@@ -3901,7 +4022,7 @@ const BLOG_POSTS = [
     "category": "Indoor-Spielplätze · Bern",
     "readTime": "9 Min. Lesezeit",
     "publishedAt": "2026-11-20",
-    "heroImage": "https://lh3.googleusercontent.com/grass-cs/AABkmLfrNJfU_MjmZc_lkAh4PARqDN6VzQaiKVsvcZdnbXv43x6bRNfkAqQ58ulv9oHlsjPPA1a_TJyNULy_dm5rzoeM3kVDPRDed4ybDMBjgWwC4n2p2KZlMDOSvVWF9DZ--zKqxc91hQ=s4800-w1000",
+    "heroImage": "/images/blogs/blog-spot-108.jpg",
     "intro": "Wenn es in der Bundesstadt regnet, müssen Familien keineswegs zu Hause bleiben. Rund um Bern locken aussergewöhnliche Indoor-Erlebniswelten: von urbanen Boulderhallen mit riesigem Holzspielplatz über das geheimnisvolle Sensorium im Emmental bis zum futuristischen Erlebnisbad Bernaqua im Westside.",
     "items": [
       {
@@ -3910,7 +4031,7 @@ const BLOG_POSTS = [
         "name": "Bimano Zent (Bern)",
         "location": "Zentweg 1A, 3006 Bern (Bus 10 or 28 to Zentweg, 2 min walk)",
         "badge": "Wooden Pirate Ship & Kids Boulder Hall",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfrNJfU_MjmZc_lkAh4PARqDN6VzQaiKVsvcZdnbXv43x6bRNfkAqQ58ulv9oHlsjPPA1a_TJyNULy_dm5rzoeM3kVDPRDed4ybDMBjgWwC4n2p2KZlMDOSvVWF9DZ--zKqxc91hQ=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-108.jpg",
         "summary": "Bimano is universally adored by Bernese parents. Set inside a former industrial warehouse at the Zent-Areal, it offers an imaginative wooden play kingdom built around a life-sized pirate ship with rope bridges, secret crawl spaces, and slides. Right next to it is a dedicated kids bouldering hall with soft safety mats, plus a mini skatepark. The on-site organic restaurant \"Zent\" serves fresh seasonal meals and great coffee.",
         "tip": "Children play in non-slip socks or bare feet. On rainy weekends, book your entry slot online to guarantee admission, as capacity is capped to maintain a relaxed atmosphere."
       },
@@ -3920,7 +4041,7 @@ const BLOG_POSTS = [
         "name": "Bernaqua Water & Playworld (Westside Shopping Center, Bern)",
         "location": "Riedbachstrasse 98, 3027 Bern (Direct S-Bahn S5/S52 to Bern Brünnen Westside)",
         "badge": "Europe’s Modern Indoor Water Paradise",
-        "imageUrl": "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/blogs/blog-spot-3.jpg",
         "summary": "Designed by world-famous architect Daniel Libeskind, Bernaqua is one of Switzerland’s grandest aquatic play paradises. It offers 18 indoor and outdoor pools, three giant 80-meter waterslides with light and sound effects, a fast-flowing wild whitewater river, and a tropical toddler jungle with gentle bubbling geysers and animal water cannons.",
         "tip": "Combine Bernaqua with the Pathé multiplex cinema and shopping mall inside Westside. The train from Bern HB takes just 8 minutes."
       },
@@ -3930,7 +4051,7 @@ const BLOG_POSTS = [
         "name": "Sensorium im Rüttihubelbad (Walkwil / Emmental)",
         "location": "Rüttihubel 29, 3512 Walkwil (S-Bahn S2 to Worb Dorf, then PostBus 791 to Rüttihubelbad)",
         "badge": "Interactive Playground of the Senses",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfrNJfU_MjmZc_lkAh4PARqDN6VzQaiKVsvcZdnbXv43x6bRNfkAqQ58ulv9oHlsjPPA1a_TJyNULy_dm5rzoeM3kVDPRDed4ybDMBjgWwC4n2p2KZlMDOSvVWF9DZ--zKqxc91hQ=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-108.jpg",
         "summary": "Based on the philosophical ideas of Hugo Kükelhaus, the Sensorium is an extraordinary indoor sensory laboratory. Across three wooden floors, kids can strike giant bronze gongs to feel sound waves vibrate through water, walk barefoot over pine cones and river stones, look through kaleidoscopic color wheels, and explore optical illusions in complete darkness.",
         "tip": "Includes a cozy organic bakery café and outdoor sensory barefoot trail. Children under 6 enter free, and the entire facility is stroller accessible."
       },
@@ -3940,7 +4061,7 @@ const BLOG_POSTS = [
         "name": "Funland Thun (Allmendingen)",
         "location": "Schorenstrasse 39, 3645 Thun (Bus 1/5 from Thun Bahnhof to Schoren)",
         "badge": "Classic Soft-Play Adventure Park",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdLZajvorVB5avLYxQIv6loSfQ5wd4wNiLMpAfTq41lSBrB555TLWib0sc8AyEuRk_g8QAD6cFe42OwKuGyEcvKhkz6hGJFbzj3dV1HBT5t6F-tRzQfkyyzUkbDBIFwr3QKM9i9=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-22.jpg",
         "summary": "Just 20 minutes south of Bern on Lake Thun, Funland is a massive indoor playground offering everything children love: bouncy castles, multi-lane racing slides, ball pit cannons, soft foam obstacle courses, and pedal go-karts. A tranquil, separated toddler playground provides safe fun for toddlers with soft building blocks and mini slides.",
         "tip": "Free on-site parking and friendly café with fair prices. Ideal for burning off steam before or after taking a boat cruise on Lake Thun."
       },
@@ -3950,7 +4071,7 @@ const BLOG_POSTS = [
         "name": "Spiez Indoor Funpark (Lake Thun)",
         "location": "Schachenstrasse 31, 3700 Spiez (SBB to Spiez, then local bus)",
         "badge": "Lake Thun Family Fun Arena",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdLZajvorVB5avLYxQIv6loSfQ5wd4wNiLMpAfTq41lSBrB555TLWib0sc8AyEuRk_g8QAD6cFe42OwKuGyEcvKhkz6hGJFbzj3dV1HBT5t6F-tRzQfkyyzUkbDBIFwr3QKM9i9=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-22.jpg",
         "summary": "A wonderful indoor play retreat nestled on Lake Thun. It features large trampoline boxes, climbing towers, soft foam obstacle runs, and indoor pedal-karting. The friendly staff and manageable size make it a favorite for parents wanting to keep visual contact with multiple children at once.",
         "tip": "Combine with a winter walk along the Spiez castle bay or a visit to the historic medieval Spiez Castle."
       },
@@ -3960,7 +4081,7 @@ const BLOG_POSTS = [
         "name": "Jump Factory & Trampoline Arena Bern Region",
         "location": "Gewerbestrasse 12, 3123 Belp (S-Bahn S3/S31 to Belp, 7 min walk)",
         "badge": "High-Flying Trampoline Sports",
-        "imageUrl": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/blogs/blog-spot-21.jpg",
         "summary": "For active school kids and teenagers, Bern’s regional trampoline park offers wall-to-wall interconnected jump beds, a foam pit for mastering aerial flips, a gladiator battle beam, and slam-dunk basketball hoops. Great high-energy music and enthusiastic staff keep the energy electric.",
         "tip": "Grip jump socks required. Great for birthday parties and older siblings who have outgrown traditional soft play."
       }
@@ -3990,7 +4111,7 @@ const BLOG_POSTS = [
     "category": "Indoor-Spielplätze · Luzern",
     "readTime": "9 Min. Lesezeit",
     "publishedAt": "2026-11-20",
-    "heroImage": "https://lh3.googleusercontent.com/grass-cs/AABkmLepahhudVNIuiDjegNJWHZvInORwCwNCxt86k6C8GI25a8B9PrJroAmcssOv98bwX2KBflRAHnxkJrVtJuWU7o6C_DmW_m_6k58TXHYkFhZ71NBUp4wY0dcUijLeHuAkohskM9L=s4800-w1000",
+    "heroImage": "/images/blogs/blog-spot-60.jpg",
     "intro": "Rund um den Vierwaldstättersee und die Leuchtenstadt Luzern gibt es auch bei verregnetem Wetter jede Menge zu entdecken. Allen voran steht das weltberühmte Verkehrshaus der Schweiz, ergänzt durch moderne Kletterhallen, interaktive Museen und familienfreundliche Hallenbäder.",
     "items": [
       {
@@ -3999,7 +4120,7 @@ const BLOG_POSTS = [
         "name": "Kids Arena Emmenbrücke (Lucerne)",
         "location": "Rüeggisingerstrasse 152, 6032 Emmenbrücke (S-Bahn S1/S9 to Emmenbrücke Gersag, 5 min walk)",
         "badge": "Central Switzerland’s #1 Indoor Playpark",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLepahhudVNIuiDjegNJWHZvInORwCwNCxt86k6C8GI25a8B9PrJroAmcssOv98bwX2KBflRAHnxkJrVtJuWU7o6C_DmW_m_6k58TXHYkFhZ71NBUp4wY0dcUijLeHuAkohskM9L=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-60.jpg",
         "summary": "Kids Arena in Emmenbrücke is the gold standard for indoor play in Canton Lucerne. Spanning three expansive levels, kids navigate a massive climbing labyrinth filled with suspension bridges, spiral tube slides, a steep wave slide, spider climb towers, and electric mini-race cars. A designated, padded toddler zone with sensory soft shapes and ball pools ensures safe play for children under 3.",
         "tip": "Birthday party packages here are legendary among local Lucerne families. The cafeteria offers panoramic views of the entire play hall so you can watch your kids while enjoying an espresso."
       },
@@ -4009,7 +4130,7 @@ const BLOG_POSTS = [
         "name": "Swiss Transport Museum Junior Roadwork & Arena (Verkehrshaus)",
         "location": "Lidostrasse 5, 6006 Lucerne (Bus 6/8/24 to Verkehrshaus or S-Bahn to Verkehrshaus station)",
         "badge": "Interactive Hands-On Construction Realm",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLekt3FV8Hn71-UoYy8mEIq076R2DJi2KscxTzmmAaL9NkENF-mQZqUf1bs5pGYVb64-vSRM03c5hech9Ky_Y9XLxLBIFNNIry2DtqqjCJilp2C4A9KIL5E3PThBl9Eu0l97-g8djQ=s4800-w1000",
+        "imageUrl": "/images/events/event-verkehrshaus-planetarium-kids.jpg",
         "summary": "Inside Switzerland’s most visited museum, children don hard hats and fluorescent vests to operate miniature electric road-building diggers, transport foam paving stones on wheelbarrows, and build realistic bridges. Inside the road transport hall, kids also pedal go-karts along a realistic street network with working traffic lights, zebra crossings, and train gates.",
         "tip": "Combine the roadwork arena with the museum’s indoor Planetarium show or chocolate tour at the Swiss Chocolate Adventure downstairs."
       },
@@ -4019,7 +4140,7 @@ const BLOG_POSTS = [
         "name": "Kiddy Dome Swiss Adventure Park (Rickenbach)",
         "location": "Industriestrasse 21, 6221 Rickenbach LU (25 min drive from Lucerne city center)",
         "badge": "6,000 m² Mega Adventure Kingdom",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdFh7dMhAz1P3OfaSyCA-wDJZCHE4vFqdm4M9f1LvxGipBe_e_YugdiDN7r4fE8w5zeHuxl4qsv__RtakYgKKyq7GuXGebZtgi-dgQnoE6BkIVBGCXDYWYVTQf0YJnawx6NvQx2=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-20.jpg",
         "summary": "Easily accessible from anywhere in Canton Lucerne, Kiddy Dome is an absolute paradise for high-energy play. Highlights include a 60-meter indoor donut sledging track, a four-lane speed slide, trampoline dodgeball, an indoor zip line course, interactive climbing walls, and a multi-level foam-ball cannon arena.",
         "tip": "Children must wear grip socks, and comfortable athletic wear is recommended for parents wishing to climb alongside younger kids."
       },
@@ -4029,7 +4150,7 @@ const BLOG_POSTS = [
         "name": "Pilatus Indoor Bouldering & Seilpark (Kriens)",
         "location": "Schauensee, 6010 Kriens (Trolleybus 1 from Lucerne station to Kriens Zentrum)",
         "badge": "Rainproof Family Climbing",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkUUpHfaDEQQUrV6cTWN93YZmGkDWU49iPnVr8VEA8NJwZOtT4gGLZtbI_Dv7MiSRsUldyNe9wgyTSFRjhmmnFJzmQ1Z3yFAf1LsoZeHxQH4wLymDPf8sKfvApPXhS99pRmQerJNId5APo=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-53.jpg",
         "summary": "When wet weather cancels your outdoor hike on Mount Pilatus, head to the indoor climbing and bouldering facilities at the foot of the mountain in Kriens. The center features dedicated family bouldering zones with thick safety mats, child-friendly colorful grip routes, and traverse walls where kids can safely learn the fundamentals of climbing.",
         "tip": "Climbing shoes are available for rent in all children’s sizes. Perfect for kids from age 4 and up."
       },
@@ -4039,7 +4160,7 @@ const BLOG_POSTS = [
         "name": "Freiruum Spielruum (Nearby Zug)",
         "location": "Zählerweg 5, 6300 Zug (18 min direct S-Bahn S1 from Lucerne station)",
         "badge": "Trampoline Park, Parkour & Streetfood",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjwER1f7E5WX7nRFjSLzfL7ROTF_2C6pxA_oL_oaaW_pqgSpwkP_qd1IAlReSxZ2tCcZDx3I8eQusZPZryYg93XV7JSoBnBzCd3gNdUJc4A_KSabzx4lWTzi6KkxroRzJo0z-3PQrB8VrT=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-61.webp",
         "summary": "Just an 18-minute train ride from Lucerne, Freiruum is Central Switzerland’s trendiest urban family destination. The massive indoor hall includes a dedicated trampoline park, a ninja warrior track, a boulder area, and a wooden children’s playground, all surrounded by over 20 street-food market stalls serving wood-fired pizza, momos, and fresh crêpes.",
         "tip": "The ultimate parent win: kids burn energy in the monitored trampoline hall while parents relax with fresh espresso or artisanal food nearby."
       },
@@ -4049,7 +4170,7 @@ const BLOG_POSTS = [
         "name": "Hallenbad Mooshüsli & Lido Warm Water Splash (Emmen)",
         "location": "Mooshüslistrasse 43, 6032 Emmen (Bus 41 to Mooshüsli)",
         "badge": "Indoor Aquatic & Water Slide Fun",
-        "imageUrl": "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/blogs/blog-spot-42.webp",
         "summary": "Mooshüsli is Canton Lucerne’s favorite indoor family pool complex. It features a heated leisure pool with gentle current channels, massage jets, a dedicated non-swimmer pool with mini slides, a wide family slide, and a warm baby paddling basin with water toys. Excellent locker and family changing room amenities.",
         "tip": "Pack swimming goggles and floating armbands for non-swimmers. Family tickets are very reasonably priced compared to private waterparks."
       }
@@ -4079,7 +4200,7 @@ const BLOG_POSTS = [
     "category": "Indoor-Spielplätze · Basel",
     "readTime": "9 Min. Lesezeit",
     "publishedAt": "2026-11-20",
-    "heroImage": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnKYvU4FyPl6ULuUMCAI1fjYXiDpl7BzQQHKRQ3bj6ECsZjhmIdLljVw6rNVuG6AR92v_XGGT6SgKI0OMOnv1zMaP83hx4MAwPkUVe-Rp-pU1wHRVI8qX23T5u4jRX_mcQEb4ZEN7wRhE=s4800-w1000",
+    "heroImage": "/images/blogs/blog-spot-59.png",
     "intro": "Die Kulturstadt am Rheinknie hält auch für Schlechtwettertage grossartige Familien-Erlebnisse bereit: von rasanten Trampolin-Arenen und dem beliebten Spielzeug Welten Museum bis zu den tropischen Warmhäusern des «Zolli» und dem grossen Wasserpark Aquabasilea.",
     "items": [
       {
@@ -4088,7 +4209,7 @@ const BLOG_POSTS = [
         "name": "Jump Factory Basel (Muttenz)",
         "location": "Gärtnerstrasse 46, 4132 Muttenz (Tram 14 to Muttenz Dorf or S-Bahn S1/S3 to Muttenz)",
         "badge": "2,500 m² Freestyle Trampoline Hall",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnKYvU4FyPl6ULuUMCAI1fjYXiDpl7BzQQHKRQ3bj6ECsZjhmIdLljVw6rNVuG6AR92v_XGGT6SgKI0OMOnv1zMaP83hx4MAwPkUVe-Rp-pU1wHRVI8qX23T5u4jRX_mcQEb4ZEN7wRhE=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-spot-59.png",
         "summary": "Covering 2,500 square meters, Jump Factory Basel is the undisputed trampoline Mecca of northwestern Switzerland. It packs high-performance Olympic trampolines, tumble tracks, a giant stunt airbag, slam-dunk basketball lanes, a ninja warrior obstacle trail, and a battle beam above soft foam cubes.",
         "tip": "Special \"Family Jump\" rates run on weekend mornings with softer music and dedicated lanes for children under 6. Grip socks are mandatory."
       },
@@ -4098,7 +4219,7 @@ const BLOG_POSTS = [
         "name": "Bambini-Playland (Pratteln)",
         "location": "Gewerbestrasse 18, 4133 Pratteln (S-Bahn S1/S3 to Pratteln, then Bus 80 to Rankacker)",
         "badge": "Basel-Landschaft’s Favorite Soft Play Castle",
-        "imageUrl": "https://images.unsplash.com/photo-1596464716127-f2a82984de30?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/blogs/blog-spot-59.png",
         "summary": "Bambini-Playland is a warm, colorful wonderland for toddlers and elementary school kids. The centerpiece is a multi-story play fortress with rope bridges, giant ball pit ball cannons, spiral tube slides, a racing wave slide, and a pedal car track. A soft, fully padded toddler pen allows babies and toddlers to explore safely away from older children.",
         "tip": "Features a large family café with homemade snacks, coffee, and birthday party rooms. Outside picnic snacks for infants are welcome."
       },
@@ -4118,7 +4239,7 @@ const BLOG_POSTS = [
         "name": "Aquabasilea Indoor Water World (Pratteln)",
         "location": "Hardstrasse 57, 4133 Pratteln (S-Bahn S1/S3 to Pratteln, 5 min walk)",
         "badge": "Switzerland’s Most Diverse Water Adventure",
-        "imageUrl": "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=900&auto=format&fit=crop&q=80",
+        "imageUrl": "/images/blogs/blog-spot-3.jpg",
         "summary": "Aquabasilea is an unforgettable day trip for families. It boasts 7 adrenaline-pumping waterslides including steep tube drops, a giant wave pool simulating ocean tides, a lazy mountain river, and a tropical pirate ship splash park with water cannons and shallow bubbling pools for toddlers.",
         "tip": "Family combi-tickets save significant money compared to individual tickets. Directly connected to the Courtyard by Marriott hotel for weekend getaways."
       },
@@ -4128,7 +4249,7 @@ const BLOG_POSTS = [
         "name": "Royal Kids Basel (Saint-Louis Border)",
         "location": "Rue de Séville, 68300 Saint-Louis (Tram 3 from Basel Barfüsserplatz to Gare de Saint-Louis)",
         "badge": "Giant Castle & Sledging Ramp",
-        "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLe21Ug64lCGOnMq8G39OJcks6iNwI_J7S7i01Ni8Svfq7QxbpY0uUgwU0315bR84LaDUjMY-U01fxmvcZXbyvTFwlwv6QtYrp1xjgTliHw8kbj-HG0i2npmss7nnTZWTnPnrDaeAVzmCiE=s4800-w1000",
+        "imageUrl": "/images/blogs/blog-osm-spot-5303.jpg",
         "summary": "Just across the Basel border and directly accessible via Basel Tram line 3, Royal Kids is an expansive indoor play hall. Children conquer giant multi-tiered obstacle mazes, zip lines, an indoor sledging ramp, a mini soccer turf court, and interactive bouncy castles.",
         "tip": "Very popular with Basel families due to affordable euro admission prices and convenient direct tram access from Basel city center."
       },
@@ -4315,7 +4436,7 @@ const BLOG_POSTS = [
         "location": "Klosterplatz & Hauptstrasse, 8840 Einsiedeln (S13 or S40 train directly to Einsiedeln)",
         "actionHref": "/?event=event-zt-152272",
         "actionLabel": "View Event & Weather",
-        "imageUrl": "https://www.zuerich.com/sites/default/files/keyvisual/web_zurich_einsiedeln_weihnachtsmarkt_01.jpg",
+        "imageUrl": "/images/blogs/blog-einsiedler-weihnachtsmarkt-einsiedeln-schwyz.jpg",
         "summary": "Framed by the monumental, illuminated facade of the 1,000-year-old Benedictine Monastery of Einsiedeln, this is one of the most picturesque markets in Central Switzerland. Along the wide abbey square and village streets, 140 wooden huts sell handmade wooden toys, regional alpine cheeses, and wool goods. Children can visit Diorama Bethlehem (the world’s largest crib featuring over 450 hand-carved wooden figures in authentic biblical scenes) and explore the historic Goldapfel bakery museum.",
         "tip": "The market runs for just 10 days in late November/early December. Arrive by mid-afternoon to visit the Abbey and the nativity diorama before crowds peak at dusk when the monastery illuminates."
       },
@@ -4540,7 +4661,7 @@ const BLOG_POSTS = [
         "location": "Klosterplatz & Hauptstrasse, 8840 Einsiedeln (S13 oder S40 direkt nach Einsiedeln)",
         "actionHref": "/?event=event-zt-152272",
         "actionLabel": "Event-Details & Wetter",
-        "imageUrl": "https://www.zuerich.com/sites/default/files/keyvisual/web_zurich_einsiedeln_weihnachtsmarkt_01.jpg",
+        "imageUrl": "/images/blogs/blog-einsiedler-weihnachtsmarkt-einsiedeln-schwyz.jpg",
         "summary": "Vor der gewaltigen, beleuchteten Kulisse der 1'000-jährigen barocken Klosteranlage Einsiedeln erstreckt sich dieser traditionsreiche Markt. Über 140 festliche Holzhütten säumen den Klosterplatz und die Hauptstrasse. Kinder bestaunen das «Diorama Bethlehem» (die weltgrösste Weihnachtskrippe mit über 450 handgeschnitzten Holzfiguren) und besuchen die historische Schafbock- und Lebkuchenbäckerei Goldapfel.",
         "tip": "Der Markt dauert traditionell nur 10 Tage (Ende November bis Anfang Dezember). Am besten am frühen Nachmittag anreisen, um die Klosterkirche und das Krippen-Diorama vor der Dämmerung in Ruhe zu besuchen."
       },
