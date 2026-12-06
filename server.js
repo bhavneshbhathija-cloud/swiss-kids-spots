@@ -130,7 +130,13 @@ if (DATA_DIR !== PUBLIC_DIR && fs.existsSync(repoHarvestedPath)) {
             
             // Sync if persistent volume has the legacy 7009 uncleaned file, spot count mismatch, or missing Wahlenpark
             const liveWahlenpark = liveSpots.find(s => s.id === 'osm-spot-307');
+            // Photo-only updates keep the spot count identical, so also compare how many
+            // spots still carry expiring Google CDN photo links / how many use self-hosted photos.
+            const countGoogle = arr => arr.filter(s => (s.imageUrl || '').includes('googleusercontent.com')).length;
+            const countLocal = arr => arr.filter(s => (s.imageUrl || '').startsWith('/images/')).length;
+            const photosOutdated = countGoogle(liveSpots) > countGoogle(repoSpots) || countLocal(liveSpots) < countLocal(repoSpots);
             const isStale = liveSpots.length === 7009 || 
+                            photosOutdated ||
                             liveSpots.length !== repoSpots.length || 
                             !liveWahlenpark || 
                             liveWahlenpark.name !== 'Wahlenpark';
@@ -189,7 +195,7 @@ const transportCache = {};
 // Helper to validate image URLs (including strict safety keywords)
 function isValidImageUrl(url) {
     if (!url || typeof url !== 'string') return false;
-    if (url.startsWith('/uploads/')) return true;
+    if (url.startsWith('/uploads/') || url.startsWith('/images/')) return true;
     const badKeywords = [
         'adsystem', 'analytics', 'pixel', 'tracker', 'adserver', 'advertisement', 'doubleclick', 'telemetry', 'statcounter',
         'porn', 'nude', 'naked', 'sexy', 'adult', 'erotic', 'nsfw', 'xxx', 'boobs', 'sex', 'lingerie', 'playboy', 'sensual',
