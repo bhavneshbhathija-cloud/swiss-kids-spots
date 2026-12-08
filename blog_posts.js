@@ -6891,6 +6891,948 @@ const BLOG_POSTS = [
         "label": "Interaktive Karte & Live-Wetter"
       }
     ]
+  },
+  {
+    "slug": "best-kid-friendly-cafes-play-areas-switzerland",
+    "lang": "en",
+    "translationSlug": "beste-kinderfreundliche-cafes-spielecke-schweiz",
+    "title": "12 Best Kid-Friendly Cafés with Play Areas in Switzerland (2026)",
+    "subtitle": "Where parents can actually drink a hot coffee in Zürich, Lucerne, Bern, Basel, Winterthur, Zug & Geneva — with opening hours and 2-person cost estimates.",
+    "metaDescription": "Discover the 12 best kid-friendly cafés with indoor & outdoor playrooms in Switzerland (Zürich, Lucerne, Bern, Basel, Winterthur, Zug, Geneva) with opening hours and prices for 2.",
+    "category": "Family Cafés · Switzerland",
+    "readTime": "8 min read",
+    "publishedAt": "2026-12-08",
+    "heroImage": "/images/blogs/cafe-lula-kids-4.jpg",
+    "intro": "Trying to enjoy a warm coffee or brunch with toddlers in Switzerland is much easier when your café has a real playroom, fenced garden, or softplay corner. Below are 12 parent-loved cafés across Zürich, Lucerne, Bern, Basel, Winterthur, Zug, and Geneva — complete with opening hours, realistic cost estimates for 2 people (1 adult + 1 child or 2 guests), and multi-photo galleries.",
+    "items": [
+      {
+        "rank": 1,
+        "name": "Kafi für Dich (Zürich, Kreis 4)",
+        "location": "Stauffacherstrasse 141, 8004 Zürich (Tram 8 to Bäckeranlage)",
+        "badge": "CHF 22–32 for 2 · Free Play Corner",
+        "summary": "A beloved neighborhood café and family living room right across from Bäckeranlage park. Features a cozy indoor play corner with toy chests, a wooden rocking horse, and a giant chalkboard, plus free syrup for children. Opening Hours: Mon–Fri 08:00–22:00, Sat 09:00–22:00, Sun 09:00–18:00. Cost for 2: ~CHF 22–32 (2 coffees + cakes/pastries; no play fee).",
+        "tip": "Pair your coffee with a play session across the street at the huge Bäckeranlage playground.",
+        "actionHref": "/?q=Z%C3%BCrich",
+        "actionLabel": "Explore Zürich Spots on Map",
+        "imageUrl": "/images/blogs/cafe-kafi-fuer-dich-1.jpg",
+        "images": [
+          "/images/blogs/cafe-kafi-fuer-dich-1.jpg",
+          "/images/blogs/cafe-kafi-fuer-dich-2.jpg",
+          "/images/blogs/cafe-kafi-fuer-dich-3.jpg",
+          "/images/blogs/cafe-kafi-fuer-dich-4.jpg"
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "Lula Kids Café (Lucerne)",
+        "location": "Central Lucerne (see lulakids.ch for exact tram/bus stop)",
+        "badge": "CHF 30–45 for 2 · 550 m² Indoor Playground",
+        "summary": "Built from the ground up as a hybrid specialty coffee shop and 550 m² indoor playground for kids up to 150 cm. Includes a dedicated baby/toddler zone, climbing structures, ball pit, and role-play corners while parents relax with barista coffee. Opening Hours: Daily daytime family hours (check lulakids.ch for current daily slots). Cost for 2: ~CHF 30–45 (play entry CHF 11.90 under 100 cm / CHF 21.90 up to 150 cm + coffee & cake).",
+        "tip": "Bring grippy socks for children; no advance booking is typically needed on weekdays.",
+        "actionHref": "/?q=Luzern",
+        "actionLabel": "Explore Lucerne Spots on Map",
+        "imageUrl": "/images/blogs/cafe-lula-kids-4.jpg",
+        "images": [
+          "/images/blogs/cafe-lula-kids-4.jpg",
+          "/images/blogs/cafe-lula-kids-2.jpg",
+          "/images/blogs/cafe-lula-kids-3.jpg"
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "The Magical Café (Basel, Rosental)",
+        "location": "Max-Kämpf-Platz, 4058 Basel (Tram 14/2 to Musical Theater)",
+        "badge": "CHF 25–38 for 2 · Large Toddler Playroom",
+        "summary": "Created by a mother of four specifically for families with babies and toddlers. Parents sit in the bright front café serving homemade cupcakes, soups, and barista coffee while kids play in the large rear playroom (mini-slide, climbing frame, monitor visibility). Opening Hours: Tue–Fri 10:00–17:00 (Sat–Sun often reserved for private birthday parties). Cost for 2: ~CHF 25–38 (standard café menu + small minimum spend for playroom use).",
+        "tip": "Check their website calendar before heading over on weekends, as Saturdays and Sundays are frequently booked for birthdays.",
+        "actionHref": "/?q=Basel",
+        "actionLabel": "Explore Basel Spots on Map",
+        "imageUrl": "/images/blogs/cafe-magical-basel-1.jpg",
+        "images": [
+          "/images/blogs/cafe-magical-basel-1.jpg",
+          "/images/blogs/cafe-magical-basel-2.jpg",
+          "/images/blogs/cafe-magical-basel-3.jpg",
+          "/images/blogs/cafe-magical-basel-4.jpg"
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "Just Bloom (Geneva, Confédération Centre)",
+        "location": "Rue de la Confédération 8, 1204 Genève (Tram 12/14/18 to Bel-Air)",
+        "badge": "CHF 30–42 for 2 · Sensory Maze & Role-Play",
+        "summary": "Geneva’s modern family concept space inside Confédération Centre combining healthy seasonal café food with two dedicated play zones: Be.Playful (mini-kitchen and market) and Be.Active (padded indoor sensory maze). Opening Hours: Mon & Wed–Sat 10:00–19:00, Sun 10:00–18:00 (Closed Tue). Cost for 2: ~CHF 30–42 (CHF 15 per child for a 2-hour play slot; free under 10 months + coffee/snack).",
+        "tip": "Great central rainy-day stop while shopping in downtown Geneva.",
+        "actionHref": "/?q=Gen%C3%A8ve",
+        "actionLabel": "Explore Geneva Spots on Map",
+        "imageUrl": "/images/blogs/cafe-just-bloom-geneva-1.jpg",
+        "images": [
+          "/images/blogs/cafe-just-bloom-geneva-1.jpg",
+          "/images/blogs/cafe-just-bloom-geneva-2.jpg",
+          "/images/blogs/cafe-just-bloom-geneva-3.jpg",
+          "/images/blogs/cafe-just-bloom-geneva-4.jpg"
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "Chlii & Gross Familienoase (Winterthur)",
+        "location": "Sulzerallee 82, 8404 Winterthur (S-Bahn to Winterthur Grüze / Bus 5)",
+        "badge": "CHF 25–35 for 2 · Dedicated Baby & Toddler Oasis",
+        "summary": "A purpose-built family oasis designed for children up to ~6 years old. Offers separated baby crawling mats, play kitchens, wooden toys, LEGO, Tonieboxes, a syrup bar, and an outdoor toy terrace while parents enjoy fresh waffles and cake. Opening Hours: Tue–Fri 09:30–17:00, Sat & school holidays 10:00–17:00 (Closed Sun–Mon). Cost for 2: ~CHF 25–35 (café drinks, waffles/cakes).",
+        "tip": "Reserve a table online ahead of time — laptops and dogs are not permitted so the space stays calm and child-safe.",
+        "actionHref": "/?q=Winterthur",
+        "actionLabel": "Explore Winterthur Spots on Map",
+        "imageUrl": "/images/blogs/cafe-chlii-gross-winterthur-1.jpg",
+        "images": [
+          "/images/blogs/cafe-chlii-gross-winterthur-1.jpg",
+          "/images/blogs/cafe-chlii-gross-winterthur-2.jpg",
+          "/images/blogs/cafe-chlii-gross-winterthur-3.jpg",
+          "/images/blogs/cafe-chlii-gross-winterthur-4.jpg"
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "Kafi Freud (Zürich, Milchbuck)",
+        "location": "Schaffhauserstrasse 118, 8057 Zürich (Tram 7/9/10/14 to Milchbuck)",
+        "badge": "CHF 20–30 for 2 · Duplo & Brio Corner",
+        "summary": "A relaxed, welcoming neighborhood café near Irchelpark with a cozy sofa area, children’s books, Duplo blocks, and Brio wooden train tracks, plus baby chairs and changing tables. Opening Hours: Mon–Fri ~07:30–18:00, Sat ~08:30–17:00, Sun ~09:00–17:00. Cost for 2: ~CHF 20–30 (2 drinks + pastries; free play corner).",
+        "tip": "Only a 4-minute walk from Irchelpark’s streams and playgrounds.",
+        "actionHref": "/?spot=spot-27",
+        "actionLabel": "Open Irchelpark Area on Map",
+        "imageUrl": "/images/blogs/cafe-kafi-freud-1.jpg",
+        "images": [
+          "/images/blogs/cafe-kafi-freud-1.jpg",
+          "/images/blogs/cafe-kafi-freud-2.jpg",
+          "/images/blogs/cafe-kafi-freud-3.jpg",
+          "/images/blogs/cafe-kafi-freud-4.jpg"
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "Coffee and Deeds (Zürich, Schwamendingen)",
+        "location": "Winterthurerstrasse 524, 8051 Zürich (Tram 7/9 to Schwamendingerplatz)",
+        "badge": "CHF 20–28 for 2 · Indoor Playroom",
+        "summary": "A warm, community-focused neighborhood café featuring a dedicated indoor playroom stocked with toys and books, stroller-friendly seating, and babyccinos for little guests. Opening Hours: Tue–Sat ~08:30–17:30, Sun ~09:30–16:00 (Closed Mon). Cost for 2: ~CHF 20–28 (coffees, babyccino & homemade cake).",
+        "tip": "Ideal rainy-morning hangout if you want a calmer vibe than central Zürich.",
+        "actionHref": "/?q=Z%C3%BCrich",
+        "actionLabel": "Explore Zürich Spots on Map",
+        "imageUrl": "/images/blogs/cafe-coffee-and-deeds-1.jpg",
+        "images": [
+          "/images/blogs/cafe-coffee-and-deeds-1.jpg",
+          "/images/blogs/cafe-coffee-and-deeds-2.jpg",
+          "/images/blogs/cafe-coffee-and-deeds-3.jpg",
+          "/images/blogs/cafe-coffee-and-deeds-4.jpg"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "Fork & Bottle (Zürich, Wollishofen / Allmend)",
+        "location": "Allmendstrasse 20, 8002 Zürich (S4 to Zürich Brunau)",
+        "badge": "CHF 45–65 for 2 · Fenced Outdoor Playground",
+        "summary": "A beloved family gastropub and weekend brunch spot right by Allmend Park with a fully enclosed outdoor play area and indoor toy box for rainy days. Opening Hours: Wed–Fri 17:00–23:00, Sat 10:00–23:00, Sun 10:00–22:00 (Closed Mon–Tue). Cost for 2: ~CHF 45–65 (brunch/lunch plates & drinks; free play area).",
+        "tip": "Book a garden table on sunny weekend mornings so kids can play safely inside the fenced yard.",
+        "actionHref": "/?q=Z%C3%BCrich",
+        "actionLabel": "Explore Zürich Spots on Map",
+        "imageUrl": "/images/blogs/cafe-fork-and-bottle-1.jpg",
+        "images": [
+          "/images/blogs/cafe-fork-and-bottle-1.jpg",
+          "/images/blogs/cafe-fork-and-bottle-2.jpg",
+          "/images/blogs/cafe-fork-and-bottle-3.jpg",
+          "/images/blogs/cafe-fork-and-bottle-4.jpg"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "Bakery Bakery (Bern, Länggasse & Wyler)",
+        "location": "Falkenplatz 10, 3012 Bern & Gertrud-Woker-Strasse 4, 3014 Bern",
+        "badge": "CHF 22–34 for 2 · Separate Kids Playroom",
+        "summary": "Bern’s favorite vegan bakery cafés are famous among local parents because both the Falkenplatz (Länggasse) and Gertrud-Woker-Strasse branches feature separate toy-filled playrooms. Opening Hours: Daily ~08:00–18:00 (varies slightly by branch). Cost for 2: ~CHF 22–34 (coffee, hot chocolate & croissants/cakes; free playroom).",
+        "tip": "Falkenplatz is just a 5-minute walk behind Bern main station — super easy before catching a train.",
+        "actionHref": "/?q=Bern",
+        "actionLabel": "Explore Bern Spots on Map",
+        "imageUrl": "/images/blogs/cafe-bakery-bakery-bern-1.jpg",
+        "images": [
+          "/images/blogs/cafe-bakery-bakery-bern-1.jpg",
+          "/images/blogs/cafe-bakery-bakery-bern-2.jpg",
+          "/images/blogs/cafe-bakery-bakery-bern-3.jpg",
+          "/images/blogs/cafe-bakery-bakery-bern-4.jpg"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "Familienzentrum Bern Bistro (Bern, Egelsee)",
+        "location": "Egelgasse 74, 3006 Bern (Tram 6/7/8 to Egelsee)",
+        "badge": "CHF 15–25 for 2 · Playroom & Garden",
+        "summary": "A welcoming community center dedicated to families with babies and toddlers, offering a cozy low-cost bistro, a large indoor playroom, and a shaded garden. Opening Hours: Tue–Fri daytime hours (check familienzentrum-bern.ch for open bistro mornings). Cost for 2: ~CHF 15–25 (very budget-friendly family pricing).",
+        "tip": "One of the easiest places in Bern to meet other parents with babies and toddlers.",
+        "actionHref": "/?q=Bern",
+        "actionLabel": "Explore Bern Spots on Map",
+        "imageUrl": "/images/blogs/cafe-familienzentrum-bern-1.jpg",
+        "images": [
+          "/images/blogs/cafe-familienzentrum-bern-1.jpg",
+          "/images/blogs/cafe-familienzentrum-bern-2.jpg",
+          "/images/blogs/cafe-familienzentrum-bern-3.jpg",
+          "/images/blogs/cafe-familienzentrum-bern-4.jpg"
+        ]
+      },
+      {
+        "rank": 11,
+        "name": "Neubad Bistro (Lucerne)",
+        "location": "Bireggstrasse 36, 6003 Luzern (Bus 4 to Steghof)",
+        "badge": "CHF 20–32 for 2 · Former Pool Playroom",
+        "summary": "Set inside Lucerne’s repurposed historic indoor swimming pool, Neubad’s bistro has a relaxed family atmosphere with a generous indoor playroom (ride-on cars, books, toys) and a small outdoor playground. Opening Hours: Tue–Sun daytime through evening (Closed Mon). Cost for 2: ~CHF 20–32 (drinks & cakes/snacks; free playroom).",
+        "tip": "Check Neubad’s event calendar for weekend family concerts and flea markets.",
+        "actionHref": "/?q=Luzern",
+        "actionLabel": "Explore Lucerne Spots on Map",
+        "imageUrl": "/images/blogs/cafe-neubad-1.jpg",
+        "images": [
+          "/images/blogs/cafe-neubad-1.jpg",
+          "/images/blogs/cafe-neubad-2.jpg",
+          "/images/blogs/cafe-neubad-3.jpg",
+          "/images/blogs/cafe-neubad-4.jpg"
+        ]
+      },
+      {
+        "rank": 12,
+        "name": "Crêperie Intermezzo & Freiruum Spiilruum (Zug)",
+        "location": "Kolinplatz 13 & Zugerstrasse 77, 6300 Zug",
+        "badge": "CHF 25–42 for 2 · Old Town & Indoor Hall",
+        "summary": "In Zug’s Old Town, Crêperie Intermezzo offers sweet/savory crêpes with a separated play corner and chalkboard; 10 minutes away, Freiruum houses the huge \"Spiilruum\" indoor climbing/building world next to street-food cafés. Opening Hours: Tue–Sun daytime & evening. Cost for 2: ~CHF 25–42 (crêpes or coffee + snacks).",
+        "tip": "Combine Intermezzo with a stroll along Lake Zug’s promenade playgrounds.",
+        "actionHref": "/?q=Zug",
+        "actionLabel": "Explore Zug Spots on Map",
+        "imageUrl": "/images/blogs/cafe-intermezzo-zug-1.jpg",
+        "images": [
+          "/images/blogs/cafe-intermezzo-zug-1.jpg",
+          "/images/blogs/cafe-intermezzo-zug-2.jpg",
+          "/images/blogs/cafe-intermezzo-zug-3.jpg",
+          "/images/blogs/cafe-intermezzo-zug-4.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "beste-kinderfreundliche-cafes-spielecke-schweiz",
+    "lang": "de",
+    "translationSlug": "best-kid-friendly-cafes-play-areas-switzerland",
+    "title": "12 beste kinderfreundliche Cafés mit Spielecke in der Schweiz (2026)",
+    "subtitle": "Wo Eltern in Zürich, Luzern, Bern, Basel, Winterthur, Zug & Genf entspannt Kaffee trinken können – mit Öffnungszeiten und Preisen für 2 Personen.",
+    "metaDescription": "Die 12 besten kinderfreundlichen Cafés mit Spielzimmer & Spielecke in der Schweiz (Zürich, Luzern, Bern, Basel, Winterthur, Zug, Genf) inkl. Öffnungszeiten und Kosten für 2.",
+    "category": "Familiencafés · Schweiz",
+    "readTime": "8 Min. Lesezeit",
+    "publishedAt": "2026-12-08",
+    "heroImage": "/images/blogs/cafe-lula-kids-4.jpg",
+    "intro": "Mit Kleinkindern einen warmen Kaffee zu geniessen gelingt am besten dort, wo es eine echte Spielecke, ein abgetrenntes Spielzimmer oder einen eingezäunten Garten gibt. Hier sind 12 bewährte Familiencafés in Zürich, Luzern, Bern, Basel, Winterthur, Zug und Genf – mit Öffnungszeiten, Kosten für 2 Personen (z. B. 1 Erwachsener + 1 Kind) und Fotogalerien.",
+    "items": [
+      {
+        "rank": 1,
+        "name": "Kafi für Dich (Zürich, Kreis 4)",
+        "location": "Stauffacherstrasse 141, 8004 Zürich (Tram 8 bis Bäckeranlage)",
+        "badge": "CHF 22–32 für 2 · Gratis Spielecke",
+        "summary": "Der Klassiker vis-à-vis der Bäckeranlage: gemütliches Quartierbistro mit Spielzeugkiste, Schaukelpferd, grosser Kreidetafel und Gratis-Sirup für Kinder. Öffnungszeiten: Mo–Fr 08:00–22:00, Sa 09:00–22:00, So 09:00–18:00. Kosten für 2: ca. CHF 22–32 (Kaffee, Kuchen/Gebäck; kein Eintritt).",
+        "tip": "Ideal kombinierbar mit dem grossen Spielplatz direkt gegenüber auf der Bäckeranlage.",
+        "actionHref": "/?q=Z%C3%BCrich",
+        "actionLabel": "Zürcher Ausflugsziele auf Karte",
+        "imageUrl": "/images/blogs/cafe-kafi-fuer-dich-1.jpg",
+        "images": [
+          "/images/blogs/cafe-kafi-fuer-dich-1.jpg",
+          "/images/blogs/cafe-kafi-fuer-dich-2.jpg",
+          "/images/blogs/cafe-kafi-fuer-dich-3.jpg",
+          "/images/blogs/cafe-kafi-fuer-dich-4.jpg"
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "Lula Kids Café (Luzern)",
+        "location": "Zentrum Luzern (aktuelle Adresse/Busverbindung auf lulakids.ch)",
+        "badge": "CHF 30–45 für 2 · 550 m² Indoorspielplatz",
+        "summary": "Ein echtes Kindercafé mit 550 m² grossem Indoorspielplatz für Kinder bis 150 cm: Babybereich, Klettergerüst, Bällebad und Rollenspiel-Zonen, während Eltern guten Barista-Kaffee geniessen. Öffnungszeiten: Täglich tagsüber (aktuelle Slots auf lulakids.ch). Kosten für 2: ca. CHF 30–45 (Spieleintritt CHF 11.90 unter 100 cm / CHF 21.90 bis 150 cm + Kaffee & Kuchen).",
+        "tip": "Rutschsocken einpacken; unter der Woche meist ohne Reservation möglich.",
+        "actionHref": "/?q=Luzern",
+        "actionLabel": "Luzerner Spots auf Karte",
+        "imageUrl": "/images/blogs/cafe-lula-kids-4.jpg",
+        "images": [
+          "/images/blogs/cafe-lula-kids-4.jpg",
+          "/images/blogs/cafe-lula-kids-2.jpg",
+          "/images/blogs/cafe-lula-kids-3.jpg"
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "The Magical Café (Basel, Rosental)",
+        "location": "Max-Kämpf-Platz, 4058 Basel (Tram 14/2 bis Musical Theater)",
+        "badge": "CHF 25–38 für 2 · Grosses Spielzimmer",
+        "summary": "Von einer Vierfach-Mutter speziell für Familien mit Babys und Kleinkindern gegründet: vorne gemütliches Café mit Cupcakes und Suppen, hinten ein grosses, einsehbares Spielzimmer mit Rutsche und Kletterbereich. Öffnungszeiten: Di–Fr 10:00–17:00 (Sa–So oft für Kindergeburtstage reserviert). Kosten für 2: ca. CHF 25–38 (Konsumation inkl. kleinem Mindestumsatz fürs Spielzimmer).",
+        "tip": "Am Wochenende vorher kurz online prüfen, ob private Geburtstage stattfinden.",
+        "actionHref": "/?q=Basel",
+        "actionLabel": "Basler Spots auf Karte",
+        "imageUrl": "/images/blogs/cafe-magical-basel-1.jpg",
+        "images": [
+          "/images/blogs/cafe-magical-basel-1.jpg",
+          "/images/blogs/cafe-magical-basel-2.jpg",
+          "/images/blogs/cafe-magical-basel-3.jpg",
+          "/images/blogs/cafe-magical-basel-4.jpg"
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "Just Bloom (Genf, Confédération Centre)",
+        "location": "Rue de la Confédération 8, 1204 Genf (Tram 12/14/18 bis Bel-Air)",
+        "badge": "CHF 30–42 für 2 · Spiel- & Bewegungszonen",
+        "summary": "Modernes Familiencafé mitten in Genf mit gesunder Küche und zwei Spielbereichen: Be.Playful (Kinderküche & Marktstand) sowie Be.Active (gepolstertes Indoor-Labyrinth). Öffnungszeiten: Mo & Mi–Sa 10:00–19:00, So 10:00–18:00 (Di geschlossen). Kosten für 2: ca. CHF 30–42 (CHF 15 pro Kind für 2 Stunden Spielzeit; unter 10 Monaten gratis + Kaffee/Snack).",
+        "tip": "Perfekter Schlechtwetter-Stopp beim Stadtbummel in Genf.",
+        "actionHref": "/?q=Gen%C3%A8ve",
+        "actionLabel": "Genfer Spots auf Karte",
+        "imageUrl": "/images/blogs/cafe-just-bloom-geneva-1.jpg",
+        "images": [
+          "/images/blogs/cafe-just-bloom-geneva-1.jpg",
+          "/images/blogs/cafe-just-bloom-geneva-2.jpg",
+          "/images/blogs/cafe-just-bloom-geneva-3.jpg",
+          "/images/blogs/cafe-just-bloom-geneva-4.jpg"
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "Chlii & Gross Familienoase (Winterthur)",
+        "location": "Sulzerallee 82, 8404 Winterthur (S-Bahn bis Winterthur Grüze / Bus 5)",
+        "badge": "CHF 25–35 für 2 · Baby- & Kleinkindoase",
+        "summary": "Speziell auf Kinder bis ca. 6 Jahre ausgerichtet: getrennte Krabbelmatten für Babys, Spielküche, Holzspielsachen, Lego, Tonieboxen, Sirupbar und Spielterrasse draussen. Öffnungszeiten: Di–Fr 09:30–17:00, Sa & Schulferien 10:00–17:00 (So–Mo geschlossen). Kosten für 2: ca. CHF 25–35 (Getränke, Waffeln/Kuchen).",
+        "tip": "Tisch vorher online reservieren; Laptops und Hunde sind nicht erlaubt.",
+        "actionHref": "/?q=Winterthur",
+        "actionLabel": "Winterthurer Spots auf Karte",
+        "imageUrl": "/images/blogs/cafe-chlii-gross-winterthur-1.jpg",
+        "images": [
+          "/images/blogs/cafe-chlii-gross-winterthur-1.jpg",
+          "/images/blogs/cafe-chlii-gross-winterthur-2.jpg",
+          "/images/blogs/cafe-chlii-gross-winterthur-3.jpg",
+          "/images/blogs/cafe-chlii-gross-winterthur-4.jpg"
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "Kafi Freud (Zürich, Milchbuck)",
+        "location": "Schaffhauserstrasse 118, 8057 Zürich (Tram 7/9/10/14 bis Milchbuck)",
+        "badge": "CHF 20–30 für 2 · Duplo- & Brio-Ecke",
+        "summary": "Entspanntes Quartiercafé nahe dem Irchelpark mit Sofaecke, Kinderbüchern, Duplo-Steinen und Brio-Holzeisenbahn sowie Wickeltisch und Kinderstühlen. Öffnungszeiten: Mo–Fr ca. 07:30–18:00, Sa ca. 08:30–17:00, So ca. 09:00–17:00. Kosten für 2: ca. CHF 20–30 (2 Getränke + Gebäck).",
+        "tip": "Nur 4 Gehminuten vom Irchelpark mit seinen Bächen und Spielplätzen entfernt.",
+        "actionHref": "/?spot=spot-27",
+        "actionLabel": "Irchelpark auf Karte öffnen",
+        "imageUrl": "/images/blogs/cafe-kafi-freud-1.jpg",
+        "images": [
+          "/images/blogs/cafe-kafi-freud-1.jpg",
+          "/images/blogs/cafe-kafi-freud-2.jpg",
+          "/images/blogs/cafe-kafi-freud-3.jpg",
+          "/images/blogs/cafe-kafi-freud-4.jpg"
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "Coffee and Deeds (Zürich, Schwamendingen)",
+        "location": "Winterthurerstrasse 524, 8051 Zürich (Tram 7/9 bis Schwamendingerplatz)",
+        "badge": "CHF 20–28 für 2 · Eigenes Spielzimmer",
+        "summary": "Herzliches Quartiercafé mit einem eigenen, gemütlichen Spielzimmer voller Bücher und Spielsachen, viel Platz für Kinderwagen und Babyccinos. Öffnungszeiten: Di–Sa ca. 08:30–17:30, So ca. 09:30–16:00 (Mo geschlossen). Kosten für 2: ca. CHF 20–28.",
+        "tip": "Toller ruhiger Treffpunkt an regnerischen Vormittagen.",
+        "actionHref": "/?q=Z%C3%BCrich",
+        "actionLabel": "Zürcher Spots auf Karte",
+        "imageUrl": "/images/blogs/cafe-coffee-and-deeds-1.jpg",
+        "images": [
+          "/images/blogs/cafe-coffee-and-deeds-1.jpg",
+          "/images/blogs/cafe-coffee-and-deeds-2.jpg",
+          "/images/blogs/cafe-coffee-and-deeds-3.jpg",
+          "/images/blogs/cafe-coffee-and-deeds-4.jpg"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "Fork & Bottle (Zürich, Wollishofen / Allmend)",
+        "location": "Allmendstrasse 20, 8002 Zürich (S4 bis Zürich Brunau)",
+        "badge": "CHF 45–65 für 2 · Eingezäunter Spielplatz",
+        "summary": "Beliebtes Familienrestaurant direkt bei der Allmend mit einem komplett eingezäunten Outdoor-Spielbereich plus Spielsachen drinnen für Regentage. Öffnungszeiten: Mi–Fr 17:00–23:00, Sa 10:00–23:00, So 10:00–22:00 (Mo–Di geschlossen). Kosten für 2: ca. CHF 45–65 (Brunch/Essen & Getränke).",
+        "tip": "Am sonnigen Wochenende frühzeitig einen Gartentisch beim Spielbereich reservieren.",
+        "actionHref": "/?q=Z%C3%BCrich",
+        "actionLabel": "Zürcher Spots auf Karte",
+        "imageUrl": "/images/blogs/cafe-fork-and-bottle-1.jpg",
+        "images": [
+          "/images/blogs/cafe-fork-and-bottle-1.jpg",
+          "/images/blogs/cafe-fork-and-bottle-2.jpg",
+          "/images/blogs/cafe-fork-and-bottle-3.jpg",
+          "/images/blogs/cafe-fork-and-bottle-4.jpg"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "Bakery Bakery (Bern, Länggasse & Wyler)",
+        "location": "Falkenplatz 10, 3012 Bern & Gertrud-Woker-Strasse 4, 3014 Bern",
+        "badge": "CHF 22–34 für 2 · Abgetrennte Spielzimmer",
+        "summary": "Die beliebten veganen Bäckerei-Cafés in Bern punkten am Falkenplatz (Länggasse) und an der Gertrud-Woker-Strasse mit separaten, gut ausgestatteten Kinderspielzimmern. Öffnungszeiten: Täglich ca. 08:00–18:00. Kosten für 2: ca. CHF 22–34 (Kaffee, heisse Schoggi & Gipfeli/Kuchen).",
+        "tip": "Der Standort Falkenplatz liegt nur 5 Gehminuten hinter dem Bahnhof Bern.",
+        "actionHref": "/?q=Bern",
+        "actionLabel": "Berner Spots auf Karte",
+        "imageUrl": "/images/blogs/cafe-bakery-bakery-bern-1.jpg",
+        "images": [
+          "/images/blogs/cafe-bakery-bakery-bern-1.jpg",
+          "/images/blogs/cafe-bakery-bakery-bern-2.jpg",
+          "/images/blogs/cafe-bakery-bakery-bern-3.jpg",
+          "/images/blogs/cafe-bakery-bakery-bern-4.jpg"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "Familienzentrum Bern Bistro (Bern, Egelsee)",
+        "location": "Egelgasse 74, 3006 Bern (Tram 6/7/8 bis Egelsee)",
+        "badge": "CHF 15–25 für 2 · Spielzimmer & Garten",
+        "summary": "Familientreffpunkt beim Egelsee mit günstigem Bistro, grossem Indoor-Spielzimmer und schattigem Garten für Babys und Kleinkinder. Öffnungszeiten: Di–Fr tagsüber (genaue Bistro-Zeiten auf familienzentrum-bern.ch). Kosten für 2: ca. CHF 15–25.",
+        "tip": "Unkomplizierter Ort, um andere Berner Familien kennenzulernen.",
+        "actionHref": "/?q=Bern",
+        "actionLabel": "Berner Spots auf Karte",
+        "imageUrl": "/images/blogs/cafe-familienzentrum-bern-1.jpg",
+        "images": [
+          "/images/blogs/cafe-familienzentrum-bern-1.jpg",
+          "/images/blogs/cafe-familienzentrum-bern-2.jpg",
+          "/images/blogs/cafe-familienzentrum-bern-3.jpg",
+          "/images/blogs/cafe-familienzentrum-bern-4.jpg"
+        ]
+      },
+      {
+        "rank": 11,
+        "name": "Neubad Bistro (Luzern)",
+        "location": "Bireggstrasse 36, 6003 Luzern (Bus 4 bis Steghof)",
+        "badge": "CHF 20–32 für 2 · Spielzimmer im alten Hallenbad",
+        "summary": "Im ehemaligen Hallenbad befindet sich heute ein familiäres Bistro mit grossem Spielzimmer (Bobbycars, Bücher, Spielsachen) und kleinem Aussenspielplatz. Öffnungszeiten: Di–So tagsüber bis abends (Mo geschlossen). Kosten für 2: ca. CHF 20–32.",
+        "tip": "Lohnt sich besonders an Wochenenden mit Familienprogramm oder Flohmarkt.",
+        "actionHref": "/?q=Luzern",
+        "actionLabel": "Luzerner Spots auf Karte",
+        "imageUrl": "/images/blogs/cafe-neubad-1.jpg",
+        "images": [
+          "/images/blogs/cafe-neubad-1.jpg",
+          "/images/blogs/cafe-neubad-2.jpg",
+          "/images/blogs/cafe-neubad-3.jpg",
+          "/images/blogs/cafe-neubad-4.jpg"
+        ]
+      },
+      {
+        "rank": 12,
+        "name": "Crêperie Intermezzo & Freiruum Spiilruum (Zug)",
+        "location": "Kolinplatz 13 & Zugerstrasse 77, 6300 Zug",
+        "badge": "CHF 25–42 für 2 · Altstadt & Indoor-Spielwelt",
+        "summary": "Mitten in der Zuger Altstadt bietet die Crêperie Intermezzo eine abgetrennte Spielecke und Wandtafel; wenige Minuten entfernt wartet im Freiruum der grosse «Spiilruum» direkt neben dem Food-Bereich. Öffnungszeiten: Di–So tagsüber & abends. Kosten für 2: ca. CHF 25–42.",
+        "tip": "Perfekt kombinierbar mit einem Spaziergang entlang der Zuger Seepromenade.",
+        "actionHref": "/?q=Zug",
+        "actionLabel": "Zuger Spots auf Karte",
+        "imageUrl": "/images/blogs/cafe-intermezzo-zug-1.jpg",
+        "images": [
+          "/images/blogs/cafe-intermezzo-zug-1.jpg",
+          "/images/blogs/cafe-intermezzo-zug-2.jpg",
+          "/images/blogs/cafe-intermezzo-zug-3.jpg",
+          "/images/blogs/cafe-intermezzo-zug-4.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "best-family-hotels-kids-play-areas-switzerland-europe",
+    "lang": "en",
+    "translationSlug": "beste-familienhotels-indoorspielplatz-schweiz-nachbarlaender",
+    "title": "14 Best Family Hotels with Indoor Play Areas (Switzerland, Germany, Austria, Italy & France)",
+    "subtitle": "Weekend & holiday escapes with mega softplay worlds, waterslides, and kids’ clubs — including nightly cost estimates for 2 people and childcare timings.",
+    "metaDescription": "14 top family hotels with indoor playgrounds, kids clubs & water parks in Switzerland, Black Forest, Allgäu, Austria, South Tyrol & France — with 2-person nightly rates & club hours.",
+    "category": "Family Hotels · CH & Neighbors",
+    "readTime": "9 min read",
+    "publishedAt": "2026-12-08",
+    "heroImage": "/images/blogs/hotel-stoos-lodge-1.jpg",
+    "intro": "Whether you want a car-free Swiss mountain lodge or an easy 1.5–4 hour drive across the border to Germany, Austria, Italy, or France, these 14 family hotels go far beyond a tiny toy corner. Each entry includes typical nightly costs for 2 people (1 adult + 1 child or 2 guests), kids’ club and indoor playroom opening hours, and 4 local photos.",
+    "items": [
+      {
+        "rank": 1,
+        "name": "Märchenhotel Braunwald (Glarus, Switzerland)",
+        "location": "Braunwald, 8784 Glarus (Car-free: SBB to Linthal + Braunwaldbahn funicular)",
+        "badge": "CHF 400–700+/night for 2 (Half-Board) · Childcare 09:00–21:00",
+        "summary": "Often rated Switzerland’s top family hotel, featuring a huge Europa-Park-designed indoor play world (\"Märlibaum\" with rope bridges and treehouses), indoor waterslide, petting zoo with alpacas, and evening fairy tales. Kids’ Club Hours: Märliland open daily 09:00–21:00 (12h/day). Cost for 2: ~CHF 400–700+/night (half-board & childcare typically included).",
+        "tip": "At 18:00, kids gather for live fairy-tale storytelling before eating dinner together with Locomotive Emma.",
+        "actionHref": "/?q=Braunwald",
+        "actionLabel": "Explore Braunwald on Map",
+        "imageUrl": "/images/blogs/hotel-maerchenhotel-braunwald-1.jpg",
+        "images": [
+          "/images/blogs/hotel-maerchenhotel-braunwald-1.jpg",
+          "/images/blogs/hotel-maerchenhotel-braunwald-2.jpg",
+          "/images/blogs/hotel-maerchenhotel-braunwald-3.jpg",
+          "/images/blogs/hotel-maerchenhotel-braunwald-4.jpg"
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "Stoos Lodge (Schwyz, Switzerland)",
+        "location": "Stoosplatz 3, 6433 Stoos (~55 min from Zürich + steepest funicular)",
+        "badge": "CHF 190–490+/night for 2 · 8m Restaurant Slide",
+        "summary": "A modern car-free lifestyle family hotel with a 200 m² indoor fun park (ball pit, trampoline, climbing wall) and an 8-meter slide dropping straight from the restaurant into the play zone. Kids’ Club Hours: Accredited Berg-Kita open Mon–Sat 08:00–18:00 (indoor play zone open daily). Cost for 2: ~CHF 190–490+/night; Berg-Kita ~CHF 30 half-day / CHF 60 full day for guests.",
+        "tip": "Great value Swiss mountain escape thanks to modular pricing on breakfast and room cleaning.",
+        "actionHref": "/?q=Stoos",
+        "actionLabel": "Explore Stoos on Map",
+        "imageUrl": "/images/blogs/hotel-stoos-lodge-1.jpg",
+        "images": [
+          "/images/blogs/hotel-stoos-lodge-1.jpg",
+          "/images/blogs/hotel-stoos-lodge-2.jpg",
+          "/images/blogs/hotel-stoos-lodge-3.jpg",
+          "/images/blogs/hotel-stoos-lodge-4.jpg"
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "Valbella Resort (Valbella / Lenzerheide, Switzerland)",
+        "location": "Voa da Valbella 133, 7077 Valbella (~1h45 from Zürich)",
+        "badge": "CHF 240–395+/night for 2 · 420 m² LEGO KidsInn",
+        "summary": "A Graubünden mountain classic anchored by the 420–450 m² \"KidsInn\" indoor play paradise designed in collaboration with LEGO, plus pool and family spa. Kids’ Club Hours: Supervised Murmeli club open daily 09:00–11:00 & 16:00–20:00 (ages 2+). Cost for 2: ~CHF 240–395+/night.",
+        "tip": "Right next to Lenzerheide’s Globi hiking trail in summer and beginner ski slopes in winter.",
+        "actionHref": "/?q=Lenzerheide",
+        "actionLabel": "Explore Lenzerheide on Map",
+        "imageUrl": "/images/blogs/hotel-valbella-resort-1.jpg",
+        "images": [
+          "/images/blogs/hotel-valbella-resort-1.jpg",
+          "/images/blogs/hotel-valbella-resort-2.jpg",
+          "/images/blogs/hotel-valbella-resort-3.jpg",
+          "/images/blogs/hotel-valbella-resort-4.jpg"
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "Swiss Holiday Park (Morschach, Switzerland)",
+        "location": "Dorfstrasse 10, 6443 Morschach (~55 min from Zürich/Lucerne)",
+        "badge": "CHF 220–420+/night for 2 · Waterpark & Softplay",
+        "summary": "Switzerland’s largest family holiday resort above Lake Lucerne with an indoor-outdoor adventure pool, waterslides, sports hall, softplay, bowling, and outdoor playgrounds. Kids’ Club Hours: TOM’s Kids Club 09:30–19:30 (high season) / 09:30–17:15 (low season). Cost for 2: ~CHF 220–420+/night across hotel rooms or apartments.",
+        "tip": "Book early for school-holiday weekends — waterpark access is included for overnight guests.",
+        "actionHref": "/?q=Morschach",
+        "actionLabel": "Explore Morschach on Map",
+        "imageUrl": "/images/blogs/hotel-swiss-holiday-park-1.jpg",
+        "images": [
+          "/images/blogs/hotel-swiss-holiday-park-1.jpg",
+          "/images/blogs/hotel-swiss-holiday-park-2.jpg",
+          "/images/blogs/hotel-swiss-holiday-park-3.jpg",
+          "/images/blogs/hotel-swiss-holiday-park-4.jpg"
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "AVES Hotel Savognin (Graubünden, Switzerland)",
+        "location": "Stradung 48, 7460 Savognin (~1h55 from Zürich)",
+        "badge": "CHF 120–200+/night for 2 · 2-Story Indoor Play Tower",
+        "summary": "A budget-friendly modern Alpine basecamp featuring a 50 m² two-story indoor playground with climbing wall, tunnel, and rope garden, plus outdoor swings by the restaurant. Play Area Hours: Open all day for hotel guests (unstaffed self-play concept). Cost for 2: ~CHF 120–200+/night.",
+        "tip": "One of the most affordable stylish family stays in the Swiss Alps.",
+        "actionHref": "/?q=Savognin",
+        "actionLabel": "Explore Savognin on Map",
+        "imageUrl": "/images/blogs/hotel-aves-savognin-1.jpg",
+        "images": [
+          "/images/blogs/hotel-aves-savognin-1.jpg",
+          "/images/blogs/hotel-aves-savognin-2.jpg",
+          "/images/blogs/hotel-aves-savognin-3.jpg",
+          "/images/blogs/hotel-aves-savognin-4.jpg"
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "Feldberger Hof (Black Forest, Germany)",
+        "location": "Dr.-Pilet-Spur 1, 79868 Feldberg (~1h45 from Zürich / ~1h15 from Basel)",
+        "badge": "€400–700+/night for 2 (All-Inclusive) · Fundorena Access",
+        "summary": "The Black Forest’s flagship all-inclusive family resort with Happy’s Kinderland indoor play area and direct access to the huge Fundorena indoor hall (trampolines, climbing walls, indoor riding). Kids’ Club Hours: Ages 3–15 up to 60 hrs/week (7 days); baby care (6m–2y) ~40 hrs/week across 6 days. Cost for 2: ~€400–700+/night (All-Inclusive Premium).",
+        "tip": "Ideal rainy-day insurance because Fundorena keeps active kids busy indoors for hours.",
+        "actionHref": "/?q=Basel",
+        "actionLabel": "View Basel Border Area",
+        "imageUrl": "/images/blogs/hotel-feldberger-hof-1.jpg",
+        "images": [
+          "/images/blogs/hotel-feldberger-hof-1.jpg",
+          "/images/blogs/hotel-feldberger-hof-2.jpg",
+          "/images/blogs/hotel-feldberger-hof-3.jpg",
+          "/images/blogs/hotel-feldberger-hof-4.jpg"
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "Hotel Vier Jahreszeiten am Schluchsee (Black Forest, Germany)",
+        "location": "Am Riesenbühl 4, 79859 Schluchsee (~1h15 from Zürich / Basel)",
+        "badge": "€180–350+/night for 2 · 1,500 m² Indoor Playground",
+        "summary": "Just over an hour from Zürich, featuring the massive 1,500 m² \"Zum Kuckuck\" indoor playground, indoor pool, and family spa. Play & Club Hours: \"Zum Kuckuck\" open daily 09:00–21:00; Spatzenclub childcare (ages 3+) daily 10:00–16:00. Cost for 2: ~€180–350+/night (kids under 3 free; ages 3–5 ~€29, 6–11 ~€65/night).",
+        "tip": "One of the closest big indoor-playground hotels to Zürich for a quick 2-night weekend.",
+        "actionHref": "/?q=Schaffhausen",
+        "actionLabel": "View Northern Border Area",
+        "imageUrl": "/images/blogs/hotel-vier-jahreszeiten-schluchsee-1.jpg",
+        "images": [
+          "/images/blogs/hotel-vier-jahreszeiten-schluchsee-1.jpg",
+          "/images/blogs/hotel-vier-jahreszeiten-schluchsee-2.jpg",
+          "/images/blogs/hotel-vier-jahreszeiten-schluchsee-3.jpg",
+          "/images/blogs/hotel-vier-jahreszeiten-schluchsee-4.jpg"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "Familotel Allgäuer Berghof (Allgäu, Germany)",
+        "location": "Alpe Eck 1, 87527 Ofterschwang (~2h30 from Zürich)",
+        "badge": "€420–720+/night for 2 (All-Inclusive) · 1,100 m² Play World",
+        "summary": "A top-ranked German Kinderhotel boasting a 1,100 m² indoor play world with a 5-slide climbing tree, \"BallaBalla\" softplay, and indoor sandpit. Kids’ Club Hours: Ages 3+ daily 09:00–12:00, 15:00–17:30, and 18:00–20:30. Cost for 2: ~€420–720+/night (family all-inclusive).",
+        "tip": "Car-free hillside setting means older kids can roam safely outdoors too.",
+        "actionHref": "/?q=St.%20Gallen",
+        "actionLabel": "View Eastern Border Area",
+        "imageUrl": "/images/blogs/hotel-allgaeuer-berghof-1.jpg",
+        "images": [
+          "/images/blogs/hotel-allgaeuer-berghof-1.jpg",
+          "/images/blogs/hotel-allgaeuer-berghof-2.jpg",
+          "/images/blogs/hotel-allgaeuer-berghof-3.jpg",
+          "/images/blogs/hotel-allgaeuer-berghof-4.jpg"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "Familienhotel Lagant (Brandnertal, Vorarlberg, Austria)",
+        "location": "Mühledörfle 137, 6708 Brand (~1h35 from Zürich)",
+        "badge": "€200–350+/night for 2 · 600 m² Indoor Adventure Hall",
+        "summary": "A relaxed Austrian family hotel just across the Liechtenstein/St. Gallen border with a 600 m² indoor adventure hall (knight’s castle, climbing wall, football goals) and age-grouped workshops. Kids’ Club Hours: Up to 56 hrs/week for ages 3–17 (plus seasonal baby care). Cost for 2: ~€200–350+/night.",
+        "tip": "Very easy drive from Zürich/St. Gallen — great value compared to Swiss alpine resorts.",
+        "actionHref": "/?q=Buchs",
+        "actionLabel": "View Vorarlberg Border Area",
+        "imageUrl": "/images/blogs/hotel-lagant-brandnertal-1.jpg",
+        "images": [
+          "/images/blogs/hotel-lagant-brandnertal-1.jpg",
+          "/images/blogs/hotel-lagant-brandnertal-2.jpg",
+          "/images/blogs/hotel-lagant-brandnertal-3.jpg",
+          "/images/blogs/hotel-lagant-brandnertal-4.jpg"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "Falkensteiner Family Hotel Montafon (Vorarlberg, Austria)",
+        "location": "Latschau-Grüneck 11, 6774 Tschagguns (~1h45 from Zürich)",
+        "badge": "€380–600+/night for 2 (Full Board) · Childcare from 6 Months",
+        "summary": "Modern eco-luxury family hotel in Montafon with softplay zones, climbing walls, multimedia rooms, and outdoor \"Ecotainment\" nature programs. Kids’ Club Hours: Daily complimentary childcare from 6 months up to teens (Falkys, Falkons & Teens). Cost for 2: ~€380–600+/night (gourmet full board).",
+        "tip": "Located right beside the Golm mountain railway and Alpine Coaster.",
+        "actionHref": "/?q=Sargans",
+        "actionLabel": "View Sargans / Montafon Gate",
+        "imageUrl": "/images/blogs/hotel-falkensteiner-montafon-1.jpg",
+        "images": [
+          "/images/blogs/hotel-falkensteiner-montafon-1.jpg",
+          "/images/blogs/hotel-falkensteiner-montafon-2.jpg",
+          "/images/blogs/hotel-falkensteiner-montafon-3.jpg",
+          "/images/blogs/hotel-falkensteiner-montafon-4.jpg"
+        ]
+      },
+      {
+        "rank": 11,
+        "name": "Falkensteiner Family Resort Lido (South Tyrol, Italy)",
+        "location": "Via dei Bagni 12, 39030 Chienes / Kiens (~4h from Zürich)",
+        "badge": "€340–550+/night for 2 (Full Board+) · Rooftop Ski Slope & 120m Slide",
+        "summary": "Iconic South Tyrol family resort featuring a rooftop \"Falky-Land\" softplay zone, all-season rooftop dry ski slope, trampoline park, traffic track, and 120-meter indoor water slide. Kids’ Club Hours: Daily ~09:00–21:00 (from 4 weeks old, included). Cost for 2: ~€340–550+/night (Full Board Plus).",
+        "tip": "Worth the drive for school-holiday weeks when you want non-stop water & rooftop action.",
+        "actionHref": "/?q=Zernez",
+        "actionLabel": "View South Tyrol Route",
+        "imageUrl": "/images/blogs/hotel-falkensteiner-lido-1.jpg",
+        "images": [
+          "/images/blogs/hotel-falkensteiner-lido-1.jpg",
+          "/images/blogs/hotel-falkensteiner-lido-2.jpg",
+          "/images/blogs/hotel-falkensteiner-lido-3.jpg",
+          "/images/blogs/hotel-falkensteiner-lido-4.jpg"
+        ]
+      },
+      {
+        "rank": 12,
+        "name": "Feuerstein Nature Family Resort (South Tyrol, Italy)",
+        "location": "Pflersch 185, 39041 Brennero (~3h45 from Zürich)",
+        "badge": "€500–750+/night for 2 (Full Board) · Montessori Play Barn",
+        "summary": "Luxury Montessori-inspired nature resort with a massive indoor play barn, mud/water play rooms, woodworking studio, and animal stables. Kids’ Club Hours: ~70 hrs/week, daily 09:00–16:00 & 18:00–21:00 (from newborn 0m+ included). Cost for 2: ~€500–750+/night.",
+        "tip": "Book the 3-night midweek or seasonal packages for the best per-night value.",
+        "actionHref": "/?q=Lugano",
+        "actionLabel": "View Southern Route",
+        "imageUrl": "/images/blogs/hotel-feuerstein-south-tyrol-1.jpg",
+        "images": [
+          "/images/blogs/hotel-feuerstein-south-tyrol-1.jpg",
+          "/images/blogs/hotel-feuerstein-south-tyrol-2.jpg",
+          "/images/blogs/hotel-feuerstein-south-tyrol-3.jpg",
+          "/images/blogs/hotel-feuerstein-south-tyrol-4.jpg"
+        ]
+      },
+      {
+        "rank": 13,
+        "name": "Évian Resort – Hôtel Ermitage & Royal (Lake Geneva, France)",
+        "location": "1230 Av. du Léman, 74500 Évian-les-Bains (~1h from Geneva / CGN ferry from Lausanne)",
+        "badge": "€500–900+/night for 2 · 1,000 m² Kid’s Resort",
+        "summary": "Grand lakeside resort across from Lausanne featuring a 1,000 m² Kid’s Resort with indoor/outdoor play areas, kids’ pool, mini-golf, and creative workshops. Kids’ Club Hours: Daily 09:00–18:00 year-round (plus 19:30–22:00 in school holidays). Cost for 2: ~€500–900+/night; Kid’s Club (3–17) is free for guests (Baby Club 4–36m ~€70–165).",
+        "tip": "From Lausanne, you can cross Lake Geneva on the CGN passenger ferry in 35 minutes!",
+        "actionHref": "/?q=Lausanne",
+        "actionLabel": "View Lake Geneva Area",
+        "imageUrl": "/images/blogs/hotel-evian-resort-1.jpg",
+        "images": [
+          "/images/blogs/hotel-evian-resort-1.jpg",
+          "/images/blogs/hotel-evian-resort-2.jpg",
+          "/images/blogs/hotel-evian-resort-3.jpg",
+          "/images/blogs/hotel-evian-resort-4.jpg"
+        ]
+      },
+      {
+        "rank": 14,
+        "name": "Center Parcs Les Trois Forêts (Alsace / Lorraine, France)",
+        "location": "Rue de Bertrambois, 57790 Hattigny (~2h45 from Basel)",
+        "badge": "€130–350+/night for 2 (Cottage) · Aqua Mundo & BALUBA",
+        "summary": "The closest French Center Parcs to Switzerland, set in a huge forest with themed cottages, the subtropical Aqua Mundo indoor waterpark, BALUBA indoor softplay world, and petting farm. Park Hours: Aqua Mundo & BALUBA open daily ~09:00/10:00 through evening. Cost for 2: ~€130–350+/night (waterpark & softplay included).",
+        "tip": "Best booked as a 3-night weekend or 4-night midweek cottage break outside French school holidays.",
+        "actionHref": "/?q=Basel",
+        "actionLabel": "View Basel Border Route",
+        "imageUrl": "/images/blogs/hotel-center-parcs-trois-forets-1.jpg",
+        "images": [
+          "/images/blogs/hotel-center-parcs-trois-forets-1.jpg",
+          "/images/blogs/hotel-center-parcs-trois-forets-2.jpg",
+          "/images/blogs/hotel-center-parcs-trois-forets-3.jpg",
+          "/images/blogs/hotel-center-parcs-trois-forets-4.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "beste-familienhotels-indoorspielplatz-schweiz-nachbarlaender",
+    "lang": "de",
+    "translationSlug": "best-family-hotels-kids-play-areas-switzerland-europe",
+    "title": "14 beste Familienhotels mit Indoorspielplatz (Schweiz, Deutschland, Österreich, Italien & Frankreich)",
+    "subtitle": "Wochenend- & Ferientipps mit riesigen Softplay-Welten, Wasserrutschen und Kids-Clubs – inklusive Übernachtungspreisen für 2 Personen und Betreuungszeiten.",
+    "metaDescription": "14 Top-Familienhotels mit Indoorspielplatz & Kinderbetreuung in der Schweiz, Schwarzwald, Allgäu, Vorarlberg, Südtirol & Frankreich inkl. Preisen für 2 und Öffnungszeiten.",
+    "category": "Familienhotels · CH & Nachbarn",
+    "readTime": "9 Min. Lesezeit",
+    "publishedAt": "2026-12-08",
+    "heroImage": "/images/blogs/hotel-stoos-lodge-1.jpg",
+    "intro": "Ob autofreies Schweizer Berghotel oder 1,5–4 Stunden Anfahrt über die Grenze nach Deutschland, Österreich, Italien oder Frankreich: Diese 14 Familienhotels bieten weit mehr als eine kleine Spielecke. Bei jedem Haus findest du ungefähre Kosten pro Nacht für 2 Personen, Kids-Club- und Spielplatz-Zeiten sowie 4 lokale Fotos.",
+    "items": [
+      {
+        "rank": 1,
+        "name": "Märchenhotel Braunwald (Glarus, Schweiz)",
+        "location": "Braunwald, 8784 Glarus (Autofrei: SBB bis Linthal + Braunwaldbahn)",
+        "badge": "CHF 400–700+/Nacht für 2 (HP) · Betreuung 09:00–21:00",
+        "summary": "Eines der bekanntesten Kinderhotels der Schweiz mit Europa-Park-Indoorwelt («Märlibaum» mit Hängebrücken & Baumhäusern), Hallenbad-Rutsche, Alpakas und abendlicher Märchenstunde. Öffnungszeiten Kids-Club: Märliland täglich 09:00–21:00 Uhr. Kosten für 2: ca. CHF 400–700+/Nacht (meist inkl. Halbpension & Betreuung).",
+        "tip": "Um 18:00 Uhr gibt es täglich eine Märchenstunde, danach serviert Lokomotive Emma das Kinderabendessen.",
+        "actionHref": "/?q=Braunwald",
+        "actionLabel": "Braunwald auf Karte ansehen",
+        "imageUrl": "/images/blogs/hotel-maerchenhotel-braunwald-1.jpg",
+        "images": [
+          "/images/blogs/hotel-maerchenhotel-braunwald-1.jpg",
+          "/images/blogs/hotel-maerchenhotel-braunwald-2.jpg",
+          "/images/blogs/hotel-maerchenhotel-braunwald-3.jpg",
+          "/images/blogs/hotel-maerchenhotel-braunwald-4.jpg"
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "Stoos Lodge (Schwyz, Schweiz)",
+        "location": "Stoosplatz 3, 6433 Stoos (ca. 55 Min. ab Zürich + Standseilbahn)",
+        "badge": "CHF 190–490+/Nacht für 2 · 8m-Rutsche",
+        "summary": "Modernes autofreies Familienhotel mit 200 m² Indoor Fun Park (Bällebad, Trampolin, Kletterwand) und einer 8 Meter langen Rutsche direkt vom Restaurant in den Spielbereich. Öffnungszeiten: Berg-Kita Mo–Sa 08:00–18:00 (Indoorspielplatz täglich offen). Kosten für 2: ca. CHF 190–490+/Nacht; Berg-Kita ca. CHF 30 halbtags / CHF 60 ganztags.",
+        "tip": "Dank modularem Konzept (Frühstück & Zimmerreinigung optional) sehr flexibel im Preis.",
+        "actionHref": "/?q=Stoos",
+        "actionLabel": "Stoos auf Karte ansehen",
+        "imageUrl": "/images/blogs/hotel-stoos-lodge-1.jpg",
+        "images": [
+          "/images/blogs/hotel-stoos-lodge-1.jpg",
+          "/images/blogs/hotel-stoos-lodge-2.jpg",
+          "/images/blogs/hotel-stoos-lodge-3.jpg",
+          "/images/blogs/hotel-stoos-lodge-4.jpg"
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "Valbella Resort (Valbella / Lenzerheide, Schweiz)",
+        "location": "Voa da Valbella 133, 7077 Valbella (ca. 1h45 ab Zürich)",
+        "badge": "CHF 240–395+/Nacht für 2 · 420 m² LEGO KidsInn",
+        "summary": "Bündner Familienresort mit der 420–450 m² grossen LEGO-Indoorwelt «KidsInn», Hallenbad und Wellnessbereich. Öffnungszeiten Betreuung: Murmeli-Club täglich 09:00–11:00 & 16:00–20:00 (ab 2 Jahren). Kosten für 2: ca. CHF 240–395+/Nacht.",
+        "tip": "Im Sommer direkt am Globi-Wanderweg, im Winter neben den Kinder-Skiliften.",
+        "actionHref": "/?q=Lenzerheide",
+        "actionLabel": "Lenzerheide auf Karte",
+        "imageUrl": "/images/blogs/hotel-valbella-resort-1.jpg",
+        "images": [
+          "/images/blogs/hotel-valbella-resort-1.jpg",
+          "/images/blogs/hotel-valbella-resort-2.jpg",
+          "/images/blogs/hotel-valbella-resort-3.jpg",
+          "/images/blogs/hotel-valbella-resort-4.jpg"
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "Swiss Holiday Park (Morschach, Schweiz)",
+        "location": "Dorfstrasse 10, 6443 Morschach (ca. 55 Min. ab Zürich/Luzern)",
+        "badge": "CHF 220–420+/Nacht für 2 · Erlebnisbad & Softplay",
+        "summary": "Grösstes Ferienresort der Schweiz über dem Vierwaldstättersee mit Erlebnisbad, Wasserrutschen, Sporthalle, Softplay, Bowling und Aussenspielplätzen. Öffnungszeiten Kids-Club: TOM’s Kids Club 09:30–19:30 (Hauptsaison) / 09:30–17:15 (Nebensaison). Kosten für 2: ca. CHF 220–420+/Nacht.",
+        "tip": "Der Eintritt ins Erlebnisbad ist für Übernachtungsgäste inklusive.",
+        "actionHref": "/?q=Morschach",
+        "actionLabel": "Morschach auf Karte",
+        "imageUrl": "/images/blogs/hotel-swiss-holiday-park-1.jpg",
+        "images": [
+          "/images/blogs/hotel-swiss-holiday-park-1.jpg",
+          "/images/blogs/hotel-swiss-holiday-park-2.jpg",
+          "/images/blogs/hotel-swiss-holiday-park-3.jpg",
+          "/images/blogs/hotel-swiss-holiday-park-4.jpg"
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "AVES Hotel Savognin (Graubünden, Schweiz)",
+        "location": "Stradung 48, 7460 Savognin (ca. 1h55 ab Zürich)",
+        "badge": "CHF 120–200+/Nacht für 2 · Zweistöckiger Spielturm",
+        "summary": "Preiswertes Lifestyle-Hotel mit 50 m² grossem, zweistöckigem Indoorspielplatz inklusive Kletterwand, Tunnel und Seilgarten sowie Schaukeln draussen beim Restaurant. Spielbereich: Ganztägig frei zugänglich (ohne fixe Betreuung). Kosten für 2: ca. CHF 120–200+/Nacht.",
+        "tip": "Einer der günstigsten modernen Familien-Tipps in den Bündner Bergen.",
+        "actionHref": "/?q=Savognin",
+        "actionLabel": "Savognin auf Karte",
+        "imageUrl": "/images/blogs/hotel-aves-savognin-1.jpg",
+        "images": [
+          "/images/blogs/hotel-aves-savognin-1.jpg",
+          "/images/blogs/hotel-aves-savognin-2.jpg",
+          "/images/blogs/hotel-aves-savognin-3.jpg",
+          "/images/blogs/hotel-aves-savognin-4.jpg"
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "Feldberger Hof (Schwarzwald, Deutschland)",
+        "location": "Dr.-Pilet-Spur 1, 79868 Feldberg (ca. 1h45 ab Zürich / 1h15 ab Basel)",
+        "badge": "€400–700+/Nacht für 2 (All-Inclusive) · Fundorena",
+        "summary": "Das bekannteste All-Inclusive-Familienhotel im Schwarzwald mit Happy’s Kinderland und direktem Zugang zur riesigen Fundorena-Indoorhalle (Trampoline, Kletterwand, Reithalle). Öffnungszeiten Betreuung: 3–15 Jahre bis 60 Std./Woche (7 Tage); Babys (6–24 Mon.) ca. 40 Std./Woche an 6 Tagen. Kosten für 2: ca. €400–700+/Nacht (All-Inclusive Premium).",
+        "tip": "Dank der Fundorena-Halle absolut wetterunabhängig.",
+        "actionHref": "/?q=Basel",
+        "actionLabel": "Region Basel/Schwarzwald",
+        "imageUrl": "/images/blogs/hotel-feldberger-hof-1.jpg",
+        "images": [
+          "/images/blogs/hotel-feldberger-hof-1.jpg",
+          "/images/blogs/hotel-feldberger-hof-2.jpg",
+          "/images/blogs/hotel-feldberger-hof-3.jpg",
+          "/images/blogs/hotel-feldberger-hof-4.jpg"
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "Hotel Vier Jahreszeiten am Schluchsee (Schwarzwald, Deutschland)",
+        "location": "Am Riesenbühl 4, 79859 Schluchsee (ca. 1h15 ab Zürich / Basel)",
+        "badge": "€180–350+/Nacht für 2 · 1'500 m² Indoorspielplatz",
+        "summary": "Nur gut eine Stunde ab Zürich liegt dieser Klassiker mit dem 1'500 m² grossen Indoorspielplatz «Zum Kuckuck», Hallenbad und Spa. Öffnungszeiten: «Zum Kuckuck» täglich 09:00–21:00; Spatzenclub (ab 3 J.) täglich 10:00–16:00. Kosten für 2: ca. €180–350+/Nacht (Kinder unter 3 gratis; 3–5 J. ca. €29, 6–11 J. ca. €65).",
+        "tip": "Eines der nächstgelegenen grossen Indoorspielplatz-Hotels ab Zürich.",
+        "actionHref": "/?q=Schaffhausen",
+        "actionLabel": "Nordgrenze auf Karte",
+        "imageUrl": "/images/blogs/hotel-vier-jahreszeiten-schluchsee-1.jpg",
+        "images": [
+          "/images/blogs/hotel-vier-jahreszeiten-schluchsee-1.jpg",
+          "/images/blogs/hotel-vier-jahreszeiten-schluchsee-2.jpg",
+          "/images/blogs/hotel-vier-jahreszeiten-schluchsee-3.jpg",
+          "/images/blogs/hotel-vier-jahreszeiten-schluchsee-4.jpg"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "Familotel Allgäuer Berghof (Allgäu, Deutschland)",
+        "location": "Alpe Eck 1, 87527 Ofterschwang (ca. 2h30 ab Zürich)",
+        "badge": "€420–720+/Nacht für 2 (All-Inclusive) · 1'100 m² Spielwelt",
+        "summary": "Top-Kinderhotel mit 1'100 m² grosser Indoor-Spielwelt, Kletterbaum mit 5 Rutschen, «BallaBalla»-Softplay und Indoor-Sandkasten. Öffnungszeiten Kids-Club (ab 3 J.): täglich 09:00–12:00, 15:00–17:30 & 18:00–20:30. Kosten für 2: ca. €420–720+/Nacht (All-Inclusive).",
+        "tip": "Autofreie Alleinlage am Berg – auch draussen perfekt für Kinder.",
+        "actionHref": "/?q=St.%20Gallen",
+        "actionLabel": "Ostgrenze auf Karte",
+        "imageUrl": "/images/blogs/hotel-allgaeuer-berghof-1.jpg",
+        "images": [
+          "/images/blogs/hotel-allgaeuer-berghof-1.jpg",
+          "/images/blogs/hotel-allgaeuer-berghof-2.jpg",
+          "/images/blogs/hotel-allgaeuer-berghof-3.jpg",
+          "/images/blogs/hotel-allgaeuer-berghof-4.jpg"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "Familienhotel Lagant (Brandnertal, Vorarlberg, Österreich)",
+        "location": "Mühledörfle 137, 6708 Brand (ca. 1h35 ab Zürich)",
+        "badge": "€200–350+/Nacht für 2 · 600 m² Indoor-Erlebnishalle",
+        "summary": "Gleich hinter der Grenze im Brandnertal: 600 m² Indoor-Erlebnishalle mit Ritterburg, Kletterwand, Fussballtoren und altersgerechten Spielzimmern. Öffnungszeiten Kids-Club: Bis zu 56 Std./Woche für 3–17 Jahre (saisonal auch Babybetreuung). Kosten für 2: ca. €200–350+/Nacht.",
+        "tip": "Sehr kurze Anreise ab Zürich/Ostschweiz und starkes Preis-Leistungs-Verhältnis.",
+        "actionHref": "/?q=Buchs",
+        "actionLabel": "Grenze Vorarlberg auf Karte",
+        "imageUrl": "/images/blogs/hotel-lagant-brandnertal-1.jpg",
+        "images": [
+          "/images/blogs/hotel-lagant-brandnertal-1.jpg",
+          "/images/blogs/hotel-lagant-brandnertal-2.jpg",
+          "/images/blogs/hotel-lagant-brandnertal-3.jpg",
+          "/images/blogs/hotel-lagant-brandnertal-4.jpg"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "Falkensteiner Family Hotel Montafon (Vorarlberg, Österreich)",
+        "location": "Latschau-Grüneck 11, 6774 Tschagguns (ca. 1h45 ab Zürich)",
+        "badge": "€380–600+/Nacht für 2 (Vollpension) · Betreuung ab 6 Mon.",
+        "summary": "Modernes Design-Familienhotel mit Softplay-Anlagen, Kletterwänden, Multimedia-Räumen und Outdoor-«Ecotainment»-Programm. Öffnungszeiten Kids-Club: Tägliche kostenlose Betreuung ab 6 Monaten bis ins Teenie-Alter. Kosten für 2: ca. €380–600+/Nacht (Vollpension).",
+        "tip": "Direkt neben der Golmerbahn und dem Alpine Coaster gelegen.",
+        "actionHref": "/?q=Sargans",
+        "actionLabel": "Region Sargans auf Karte",
+        "imageUrl": "/images/blogs/hotel-falkensteiner-montafon-1.jpg",
+        "images": [
+          "/images/blogs/hotel-falkensteiner-montafon-1.jpg",
+          "/images/blogs/hotel-falkensteiner-montafon-2.jpg",
+          "/images/blogs/hotel-falkensteiner-montafon-3.jpg",
+          "/images/blogs/hotel-falkensteiner-montafon-4.jpg"
+        ]
+      },
+      {
+        "rank": 11,
+        "name": "Falkensteiner Family Resort Lido (Südtirol, Italien)",
+        "location": "Via dei Bagni 12, 39030 Kiens (ca. 4h ab Zürich)",
+        "badge": "€340–550+/Nacht für 2 (VP+) · Dach-Skipiste & 120m-Rutsche",
+        "summary": "Legendäres Südtiroler Familienresort mit Rooftop-«Falky-Land», ganzjähriger Trocken-Skipiste auf dem Hoteldach, Trampolinpark und 120 m langer Wasserrutsche. Öffnungszeiten Kids-Club: Täglich ca. 09:00–21:00 Uhr (ab 4 Wochen inklusive). Kosten für 2: ca. €340–550+/Nacht (Vollpension Plus).",
+        "tip": "Lohnt sich besonders für längere Schulferien-Wochen mit Action-Garantie.",
+        "actionHref": "/?q=Zernez",
+        "actionLabel": "Route Richtung Südtirol",
+        "imageUrl": "/images/blogs/hotel-falkensteiner-lido-1.jpg",
+        "images": [
+          "/images/blogs/hotel-falkensteiner-lido-1.jpg",
+          "/images/blogs/hotel-falkensteiner-lido-2.jpg",
+          "/images/blogs/hotel-falkensteiner-lido-3.jpg",
+          "/images/blogs/hotel-falkensteiner-lido-4.jpg"
+        ]
+      },
+      {
+        "rank": 12,
+        "name": "Feuerstein Nature Family Resort (Südtirol, Italien)",
+        "location": "Pflersch 185, 39041 Brenner (ca. 3h45 ab Zürich)",
+        "badge": "€500–750+/Nacht für 2 (VP) · Montessori-Spielscheune",
+        "summary": "Montessori-inspiriertes Luxus-Naturhotel mit riesiger Indoor-Spielscheune, Matsch- und Wasserwelt, Holzwerkstatt und Stall. Öffnungszeiten Kids-Club: Ca. 70 Std./Woche, täglich 09:00–16:00 & 18:00–21:00 Uhr (ab Geburt inklusive). Kosten für 2: ca. €500–750+/Nacht.",
+        "tip": "Mit 3-Nächte-Paketen unter der Woche deutlich günstiger pro Nacht.",
+        "actionHref": "/?q=Lugano",
+        "actionLabel": "Südroute auf Karte",
+        "imageUrl": "/images/blogs/hotel-feuerstein-south-tyrol-1.jpg",
+        "images": [
+          "/images/blogs/hotel-feuerstein-south-tyrol-1.jpg",
+          "/images/blogs/hotel-feuerstein-south-tyrol-2.jpg",
+          "/images/blogs/hotel-feuerstein-south-tyrol-3.jpg",
+          "/images/blogs/hotel-feuerstein-south-tyrol-4.jpg"
+        ]
+      },
+      {
+        "rank": 13,
+        "name": "Évian Resort – Hôtel Ermitage & Royal (Genfersee, Frankreich)",
+        "location": "1230 Av. du Léman, 74500 Évian-les-Bains (ca. 1h ab Genf / Schiff ab Lausanne)",
+        "badge": "€500–900+/Nacht für 2 · 1'000 m² Kid’s Resort",
+        "summary": "Luxusresort direkt gegenüber von Lausanne mit 1'000 m² grossem Kid’s Resort, Indoor-/Outdoor-Spielbereichen, Kinderpool und Workshops. Öffnungszeiten Kid’s Club: Täglich 09:00–18:00 (Ferien zusätzlich 19:30–22:00). Kosten für 2: ca. €500–900+/Nacht; Kid’s Club (3–17 J.) gratis (Baby Club 4–36 Mon. ca. €70–165).",
+        "tip": "Ab Lausanne in nur 35 Minuten bequem mit dem CGN-Schiff erreichbar.",
+        "actionHref": "/?q=Lausanne",
+        "actionLabel": "Genfersee auf Karte",
+        "imageUrl": "/images/blogs/hotel-evian-resort-1.jpg",
+        "images": [
+          "/images/blogs/hotel-evian-resort-1.jpg",
+          "/images/blogs/hotel-evian-resort-2.jpg",
+          "/images/blogs/hotel-evian-resort-3.jpg",
+          "/images/blogs/hotel-evian-resort-4.jpg"
+        ]
+      },
+      {
+        "rank": 14,
+        "name": "Center Parcs Les Trois Forêts (Elsass / Lothringen, Frankreich)",
+        "location": "Rue de Bertrambois, 57790 Hattigny (ca. 2h45 ab Basel)",
+        "badge": "€130–350+/Nacht für 2 (Ferienhaus) · Aqua Mundo & BALUBA",
+        "summary": "Der nächstgelegene Center Parcs ab der Schweiz: Themen-Ferienhäuser im Wald, tropisches Erlebnisbad Aqua Mundo, grosse Indoor-Spielwelt BALUBA und Bauernhof. Öffnungszeiten: Täglich ca. 09:00/10:00 bis abends. Kosten für 2: ca. €130–350+/Nacht (Bad & BALUBA inklusive).",
+        "tip": "Ausserhalb der französischen Schulferien als 3-Nächte-Wochenende oder 4-Nächte-Kurztrip ideal.",
+        "actionHref": "/?q=Basel",
+        "actionLabel": "Region Basel auf Karte",
+        "imageUrl": "/images/blogs/hotel-center-parcs-trois-forets-1.jpg",
+        "images": [
+          "/images/blogs/hotel-center-parcs-trois-forets-1.jpg",
+          "/images/blogs/hotel-center-parcs-trois-forets-2.jpg",
+          "/images/blogs/hotel-center-parcs-trois-forets-3.jpg",
+          "/images/blogs/hotel-center-parcs-trois-forets-4.jpg"
+        ]
+      }
+    ]
   }
 ];
 
