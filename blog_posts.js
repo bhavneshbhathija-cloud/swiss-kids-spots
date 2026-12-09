@@ -6902,7 +6902,7 @@ const BLOG_POSTS = [
     "category": "Family Cafés · Switzerland",
     "readTime": "8 min read",
     "publishedAt": "2026-12-08",
-    "heroImage": "/images/blogs/cafe-lula-kids-4.jpg",
+    "heroImage": "/images/blogs/cafe-lula-kids-1.jpg",
     "intro": "Trying to enjoy a warm coffee or brunch with toddlers in Switzerland is much easier when your café has a real playroom, fenced garden, or softplay corner. Below are 12 parent-loved cafés across Zürich, Lucerne, Bern, Basel, Winterthur, Zug, and Geneva — complete with opening hours, realistic cost estimates for 2 people (1 adult + 1 child or 2 guests), and multi-photo galleries.",
     "items": [
       {
@@ -6931,11 +6931,12 @@ const BLOG_POSTS = [
         "tip": "Bring grippy socks for children; no advance booking is typically needed on weekdays.",
         "actionHref": "/?q=Luzern",
         "actionLabel": "Explore Lucerne Spots on Map",
-        "imageUrl": "/images/blogs/cafe-lula-kids-4.jpg",
+        "imageUrl": "/images/blogs/cafe-lula-kids-1.jpg",
         "images": [
-          "/images/blogs/cafe-lula-kids-4.jpg",
+          "/images/blogs/cafe-lula-kids-1.jpg",
           "/images/blogs/cafe-lula-kids-2.jpg",
-          "/images/blogs/cafe-lula-kids-3.jpg"
+          "/images/blogs/cafe-lula-kids-3.jpg",
+          "/images/blogs/cafe-lula-kids-4.jpg"
         ]
       },
       {
@@ -7120,7 +7121,7 @@ const BLOG_POSTS = [
     "category": "Familiencafés · Schweiz",
     "readTime": "8 Min. Lesezeit",
     "publishedAt": "2026-12-08",
-    "heroImage": "/images/blogs/cafe-lula-kids-4.jpg",
+    "heroImage": "/images/blogs/cafe-lula-kids-1.jpg",
     "intro": "Mit Kleinkindern einen warmen Kaffee zu geniessen gelingt am besten dort, wo es eine echte Spielecke, ein abgetrenntes Spielzimmer oder einen eingezäunten Garten gibt. Hier sind 12 bewährte Familiencafés in Zürich, Luzern, Bern, Basel, Winterthur, Zug und Genf – mit Öffnungszeiten, Kosten für 2 Personen (z. B. 1 Erwachsener + 1 Kind) und Fotogalerien.",
     "items": [
       {
@@ -7149,11 +7150,12 @@ const BLOG_POSTS = [
         "tip": "Rutschsocken einpacken; unter der Woche meist ohne Reservation möglich.",
         "actionHref": "/?q=Luzern",
         "actionLabel": "Luzerner Spots auf Karte",
-        "imageUrl": "/images/blogs/cafe-lula-kids-4.jpg",
+        "imageUrl": "/images/blogs/cafe-lula-kids-1.jpg",
         "images": [
-          "/images/blogs/cafe-lula-kids-4.jpg",
+          "/images/blogs/cafe-lula-kids-1.jpg",
           "/images/blogs/cafe-lula-kids-2.jpg",
-          "/images/blogs/cafe-lula-kids-3.jpg"
+          "/images/blogs/cafe-lula-kids-3.jpg",
+          "/images/blogs/cafe-lula-kids-4.jpg"
         ]
       },
       {
