@@ -840,7 +840,7 @@ function deHomePage() {
       { hreflang: 'x-default', href: '/' }
     ],
     h1: 'Familienausflüge, Spielplätze & Wanderungen in der Schweiz',
-    ogImage: `${SITE}/images/blogs/blog-spot-1.jpg`,
+    ogImage: `${SITE}/images/blogs/spot-spot-16-3.jpg`,
     extraSchema: [
       { '@context': 'https://schema.org', '@type': 'WebSite', name: 'SwissForKids Schweiz', url: `${SITE}/de`, inLanguage: 'de-CH' },
       deFaq
