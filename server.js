@@ -2,6 +2,7 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const https = require('https');
+const crypto = require('crypto');
 
 const PORT = process.env.PORT || 3000;
 const PUBLIC_DIR = __dirname;
@@ -26,12 +27,20 @@ if (fs.existsSync(envPath)) {
         console.warn('Failed to parse .env in server.js:', e.message);
     }
 }
-const ADMIN_PIN = process.env.ADMIN_PIN || 'Getgoing42!';
+const ADMIN_PIN = (process.env.ADMIN_PIN || '').trim();
+if (!ADMIN_PIN) {
+    console.warn('[Security] ADMIN_PIN is not set in environment/.env — admin endpoints are locked.');
+}
 
-function checkAdminAuth(req, parsedUrl) {
-    const pinHeader = req.headers['x-admin-pin'];
-    const pinQuery = parsedUrl ? parsedUrl.searchParams.get('adminPin') : null;
-    return (pinHeader && pinHeader === ADMIN_PIN) || (pinQuery && pinQuery === ADMIN_PIN);
+function safePinMatch(candidate) {
+    if (!ADMIN_PIN || typeof candidate !== 'string') return false;
+    const a = crypto.createHash('sha256').update(candidate.trim()).digest();
+    const b = crypto.createHash('sha256').update(ADMIN_PIN).digest();
+    return crypto.timingSafeEqual(a, b);
+}
+
+function checkAdminAuth(req) {
+    return safePinMatch(req.headers['x-admin-pin']);
 }
 
 // Determine persistent data directory (default to public dir, but support persistent disk on Render/Railway)
@@ -361,10 +370,33 @@ function fetchBingImages(query, type) {
 }
 
 const server = http.createServer(async (req, res) => {
-    // Enable CORS for frontend API calls
+    // Security headers + CORS for frontend API calls
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('X-Frame-Options', 'SAMEORIGIN');
+    res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
     res.setHeader('Access-Control-Allow-Origin', '*');
     res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
-    res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type, x-admin-pin');
+
+    // Global POST body size cap (15 MB) to prevent memory exhaustion DoS
+    if (req.method === 'POST') {
+        const contentLen = parseInt(req.headers['content-length'] || '0', 10);
+        if (contentLen > 15 * 1024 * 1024) {
+            res.writeHead(413, { 'Content-Type': 'application/json' });
+            res.end(JSON.stringify({ error: 'Payload too large' }));
+            req.destroy();
+            return;
+        }
+        let receivedBytes = 0;
+        req.on('data', chunk => {
+            receivedBytes += chunk.length;
+            if (receivedBytes > 15 * 1024 * 1024 && !res.writableEnded) {
+                res.writeHead(413, { 'Content-Type': 'application/json' });
+                res.end(JSON.stringify({ error: 'Payload too large' }));
+                req.destroy();
+            }
+        });
+    }
 
     if (req.method === 'OPTIONS') {
         res.writeHead(204);
@@ -1088,11 +1120,11 @@ ${coords.map((pt, i) => {
     // API Endpoint: Verify Admin PIN
     if (pathname === '/api/admin/verify-pin' && req.method === 'POST') {
         let body = '';
-        req.on('data', chunk => body += chunk);
+        req.on('data', chunk => { if (body.length < 4096) body += chunk; });
         req.on('end', () => {
             try {
                 const data = JSON.parse(body || '{}');
-                const valid = String(data.pin || '').trim() === String(ADMIN_PIN).trim();
+                const valid = safePinMatch(String(data.pin || ''));
                 res.writeHead(200, { 'Content-Type': 'application/json' });
                 return res.end(JSON.stringify({ valid }));
             } catch (e) {
@@ -1619,7 +1651,7 @@ ${coords.map((pt, i) => {
         return;
     }
 
-    // API Endpoint: CORS image proxy to prevent tainted canvases when exporting posts
+    // API Endpoint: CORS image proxy to prevent tainted canvases when exporting posts (allowlisted HTTPS hosts only)
     if (pathname === '/api/proxy-image') {
         const imageUrl = parsedUrl.searchParams.get('url');
         if (!imageUrl) {
@@ -1627,18 +1659,47 @@ ${coords.map((pt, i) => {
             res.end(JSON.stringify({ error: 'Missing url parameter' }));
             return;
         }
+        const ALLOWED_PROXY_HOSTS = new Set([
+            'swissforkids.ch',
+            'www.swissforkids.ch',
+            'images.unsplash.com',
+            'images.schweizmobil.ch',
+            'thumb.wikimedia.org',
+            'upload.wikimedia.org',
+            'lh3.googleusercontent.com'
+        ]);
+        let targetUrl;
+        try {
+            targetUrl = new URL(imageUrl);
+        } catch (e) {
+            res.writeHead(400, { 'Content-Type': 'application/json' });
+            res.end(JSON.stringify({ error: 'Invalid url parameter' }));
+            return;
+        }
+        if (targetUrl.protocol !== 'https:' || !ALLOWED_PROXY_HOSTS.has(targetUrl.hostname.toLowerCase())) {
+            res.writeHead(403, { 'Content-Type': 'application/json' });
+            res.end(JSON.stringify({ error: 'Host not permitted by image proxy' }));
+            return;
+        }
 
         try {
-            const client = imageUrl.startsWith('https') ? https : http;
-            client.get(imageUrl, { headers: { 'User-Agent': 'Mozilla/5.0' } }, (imageRes) => {
-                // If it is a redirect, follow it once (simple follow)
+            https.get(targetUrl.href, { headers: { 'User-Agent': 'Mozilla/5.0' } }, (imageRes) => {
+                // If it is a redirect, follow it once only if redirect host is also allowlisted
                 if (imageRes.statusCode >= 300 && imageRes.statusCode < 400 && imageRes.headers.location) {
-                    const redirectUrl = imageRes.headers.location.startsWith('http') 
-                        ? imageRes.headers.location 
-                        : new URL(imageRes.headers.location, imageUrl).href;
-                    
-                    const redirectClient = redirectUrl.startsWith('https') ? https : http;
-                    redirectClient.get(redirectUrl, { headers: { 'User-Agent': 'Mozilla/5.0' } }, (redRes) => {
+                    let redirectUrl;
+                    try {
+                        redirectUrl = new URL(imageRes.headers.location, targetUrl.href);
+                    } catch (e) {
+                        res.writeHead(400);
+                        res.end('Invalid Redirect URL');
+                        return;
+                    }
+                    if (redirectUrl.protocol !== 'https:' || !ALLOWED_PROXY_HOSTS.has(redirectUrl.hostname.toLowerCase())) {
+                        res.writeHead(403);
+                        res.end('Redirect host not permitted');
+                        return;
+                    }
+                    https.get(redirectUrl.href, { headers: { 'User-Agent': 'Mozilla/5.0' } }, (redRes) => {
                         res.writeHead(redRes.statusCode, {
                             'Content-Type': redRes.headers['content-type'] || 'image/jpeg',
                             'Access-Control-Allow-Origin': '*',
@@ -1672,7 +1733,27 @@ ${coords.map((pt, i) => {
         return;
     }
 
-    // Serve Static Files
+    // Serve Static Files (block dotfiles, backend scripts, and private data JSONs)
+    const BLOCKED_STATIC_EXACT = new Set([
+        '/server.js', '/seo.js', '/analytics.js', '/collect_events.js',
+        '/package.json', '/package-lock.json', '/postal-codes-raw.json',
+        '/osm_hike_pois_cache.json', '/feedback.json', '/group_checkins.json',
+        '/community_submissions.json', '/analytics.json', '/reviews.json',
+        '/spots_harvested.backup.json'
+    ]);
+    const cleanPath = pathname === '/' ? '/index.html' : pathname;
+    const baseSegment = path.basename(cleanPath);
+    if (
+        baseSegment.startsWith('.') ||
+        cleanPath.includes('/.') ||
+        BLOCKED_STATIC_EXACT.has(cleanPath.toLowerCase()) ||
+        (cleanPath.endsWith('.js') && !['/app.js', '/analytics-client.js', '/blog_posts.js'].includes(cleanPath))
+    ) {
+        res.writeHead(403, { 'Content-Type': 'text/plain' });
+        res.end('Forbidden');
+        return;
+    }
+
     let filePath;
     let isDataFile = false;
     
@@ -1682,28 +1763,17 @@ ${coords.map((pt, i) => {
     } else if (pathname === '/events.json') {
         filePath = path.join(__dirname, 'events.json');
         isDataFile = true;
-    } else if (pathname === '/feedback.json') {
-        filePath = path.join(DATA_DIR, 'feedback.json');
-        isDataFile = true;
-    } else if (pathname === '/group_checkins.json') {
-        filePath = path.join(DATA_DIR, 'group_checkins.json');
-        isDataFile = true;
-    } else if (pathname === '/community_submissions.json') {
-        filePath = path.join(DATA_DIR, 'community_submissions.json');
-        isDataFile = true;
-    } else if (pathname === '/analytics.json') {
-        filePath = path.join(DATA_DIR, 'analytics.json');
-        isDataFile = true;
     } else if (pathname.startsWith('/uploads/')) {
         const safeFilename = path.basename(pathname);
         filePath = path.join(uploadsDir, safeFilename);
         isDataFile = true;
     } else {
-        filePath = path.join(PUBLIC_DIR, pathname === '/' ? 'index.html' : pathname);
+        filePath = path.resolve(PUBLIC_DIR, '.' + cleanPath);
     }
     
-    // Simple path traversal check (skip for data files outside PUBLIC_DIR)
-    if (!isDataFile && !filePath.startsWith(PUBLIC_DIR)) {
+    // Strict path traversal check
+    const resolvedPublic = path.resolve(PUBLIC_DIR) + path.sep;
+    if (!isDataFile && !path.resolve(filePath).startsWith(resolvedPublic)) {
         res.writeHead(403, { 'Content-Type': 'text/plain' });
         res.end('Forbidden');
         return;
