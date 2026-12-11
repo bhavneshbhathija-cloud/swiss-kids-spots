@@ -337,10 +337,10 @@ function sectionHub(sec) {
   }).join('');
   const total = Object.values(g).flatMap(c => Object.values(c)).reduce((t, a) => t + a.length, 0);
   return page({
-    title: `${def.title} in der Schweiz – ${total} Orte für Familien | SwissForKids`,
-    description: `${total} ${def.title} für Kinder in allen Kantonen der Schweiz. Nach Kanton und Ort sortiert, mit Karte und Wetter-Check.`,
+    title: `${def.title} in der Schweiz (2026) – ${total} Orte mit Karte & Wetter | SwissForKids`,
+    description: `Entdecke ${total} ${def.title} für Kinder in allen Kantonen der Schweiz. Nach Kanton & Gemeinde sortiert, inkl. Live-Wetter, ÖV-Anfahrt & Karte.`,
     canonical: `/${sec}`, h1: `${def.title} in der Schweiz`,
-    breadcrumbs: [['Start', '/'], [def.title, `/${sec}`]],
+    breadcrumbs: [['Start', '/de'], [def.title, `/${sec}`]],
     body: `<p>Finde ${def.title} für Kinder in deiner Nähe – ${total} Orte in der ganzen Schweiz. Wähle deinen Kanton:</p><ul class="list">${rows}</ul>${appLink('', '', 'Karte mit Umkreissuche öffnen').replace('/?=', '/?')}`
   });
 }
@@ -355,10 +355,10 @@ function sectionCanton(sec, kt) {
   const cityRows = Object.keys(cities).sort((a, b) => cities[b].length - cities[a].length || a.localeCompare(b, 'de'))
     .map(c => `<li><a href="/${sec}/${ks}/${slugify(c)}">${esc(def.title)} in ${esc(c)}</a> <span class="muted">${cities[c].length}</span></li>`).join('');
   return page({
-    title: `${def.title} im Kanton ${cn} – ${total} Orte | SwissForKids`,
-    description: `${total} ${def.title} für Kinder im Kanton ${cn}, nach Gemeinde sortiert. Mit Karte, Umkreissuche und Wetter-Check.`,
+    title: `${total} ${def.title} im Kanton ${cn} (2026) – Karte & Tipps | SwissForKids`,
+    description: `Alle ${total} ${def.title} für Kinder im Kanton ${cn}, nach Gemeinde sortiert. Mit kostenloser Karte, ÖV-Anfahrt und Live-Wettercheck.`,
     canonical: `/${sec}/${ks}`, h1: `${def.title} im Kanton ${cn}`, noindex: total < MIN_ITEMS_TO_INDEX,
-    breadcrumbs: [['Start', '/'], [def.title, `/${sec}`], [cn, `/${sec}/${ks}`]],
+    breadcrumbs: [['Start', '/de'], [def.title, `/${sec}`], [cn, `/${sec}/${ks}`]],
     body: `<p>Im Kanton ${esc(cn)} kennen wir ${total} ${esc(def.title)} in ${Object.keys(cities).length} Gemeinden.</p><ul class="list">${cityRows}</ul>`
   });
 }
@@ -377,10 +377,10 @@ function sectionCity(sec, kt, citySlug) {
     (named.length ? `, darunter ${named.map(esc).join(', ')}.` : '.') +
     ` Öffne einen Eintrag auf der Karte, um Lage, Anfahrt mit dem ÖV und das aktuelle Wetter zu sehen.`;
   return page({
-    title: `${def.title} in ${city} – ${n} ${n === 1 ? 'Ort' : 'Orte'} für Kinder | SwissForKids`,
-    description: `${n} ${def.title} für Kinder in ${city} (${kt}): Übersicht mit Karte, ÖV-Anfahrt und Wetter-Check.`,
+    title: `${n} ${def.title} in ${city} (${kt}) – Karte & Wetter 2026 | SwissForKids`,
+    description: `${n} ${def.title} für Familien in ${city} (${cn}): mit Öffnungszeiten, Preisen, ÖV-Anfahrt und aktuellem Wetter-Check.`,
     canonical: `/${sec}/${ks}/${slugify(city)}`, h1: `${def.title} in ${city}`, noindex: n < MIN_ITEMS_TO_INDEX,
-    breadcrumbs: [['Start', '/'], [def.title, `/${sec}`], [cn, `/${sec}/${ks}`], [city, `/${sec}/${ks}/${slugify(city)}`]],
+    breadcrumbs: [['Start', '/de'], [def.title, `/${sec}`], [cn, `/${sec}/${ks}`], [city, `/${sec}/${ks}/${slugify(city)}`]],
     body: `<p>${intro}</p><ul class="list">${sortItems(items).map(spotLine).join('')}</ul>`
   });
 }
@@ -410,13 +410,35 @@ function curatedPage(slug) {
     },
     geo: (s.lat != null && s.lng != null) ? { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lng } : undefined
   };
+  const isFree = !s.fees || /free|gratis|kostenlos/i.test(s.fees);
+  const spotFaq = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: `Wo befindet sich ${s.name}?`,
+        acceptedAnswer: { '@type': 'Answer', text: `${s.name} liegt in ${s.zip} ${s.city} (Kanton ${cn})${s.address ? `, Adresse: ${s.address}` : ''}.` }
+      },
+      {
+        '@type': 'Question',
+        name: `Was kostet der Eintritt bei ${s.name}?`,
+        acceptedAnswer: { '@type': 'Answer', text: s.fees ? `Eintritt / Kosten: ${s.fees}.` : `${s.name} ist voraussichtlich kostenlos bzw. öffentlich zugänglich.` }
+      },
+      {
+        '@type': 'Question',
+        name: `Welche Infrastruktur gibt es vor Ort?`,
+        acceptedAnswer: { '@type': 'Answer', text: `${s.amenities && s.amenities.length ? `Ausstattung: ${s.amenities.join(', ')}. ` : ''}${s.hours ? `Öffnungszeiten: ${s.hours}.` : 'Auf der SwissForKids-Karte findest du Live-Wetter und SBB-ÖV-Verbindungen.'}` }
+      }
+    ]
+  };
   return page({
-    title: `${s.name}, ${s.city} – ${TYPE_DE[s.type] || 'Ausflug'} für Kinder | SwissForKids`,
-    description: `${s.name} in ${s.city}: ${(s.description || '').slice(0, 130)}`,
+    title: `${s.name}, ${s.city} – ${TYPE_DE[s.type] || 'Ausflug'} (${isFree ? 'Gratis' : 'Infos & ÖV'}) | SwissForKids`,
+    description: `${s.name} in ${s.city} (${cn}): ${(s.description || '').slice(0, 115)} Jetzt mit Karte, ÖV & Live-Wetter entdecken.`,
     canonical: `/ausflug/${slug}`, h1: `${s.name}, ${s.city}`,
     ogImage: fullImageUrl(heroImg),
-    extraSchema: attractionSchema,
-    breadcrumbs: [['Start', '/'], [def[1].title, `/${def[0]}`], [cn, `/${def[0]}/${ks}`], [s.name, `/ausflug/${slug}`]],
+    extraSchema: [attractionSchema, spotFaq],
+    breadcrumbs: [['Start', '/de'], [def[1].title, `/${def[0]}`], [cn, `/${def[0]}/${ks}`], [s.name, `/ausflug/${slug}`]],
     body: `${heroImg ? `<p><img src="${esc(heroImg)}" alt="${esc(s.name)}" style="width:100%;max-height:360px;object-fit:cover;border-radius:12px" loading="lazy" referrerpolicy="no-referrer"></p>` : ''}
 <div class="facts">${facts}</div>${s.description ? `<div class="card"><p>${esc(s.description)}</p></div>` : ''}
 ${s.amenities.length ? `<p class="tags">${s.amenities.map(a => `<span>${esc(a)}</span>`).join('')}</p>` : ''}
@@ -464,13 +486,34 @@ function hikePage(slug) {
     address: { '@type': 'PostalAddress', addressLocality: h.city || h.startStop || undefined, addressRegion: cn, addressCountry: 'CH' },
     geo: (h.lat != null && h.lng != null) ? { '@type': 'GeoCoordinates', latitude: h.lat, longitude: h.lng } : undefined
   };
+  const hikeFaq = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: `Wie lang und schwierig ist die Wanderung ${h.name}?`,
+        acceptedAnswer: { '@type': 'Answer', text: `Distanz: ${h.distanceKm ?? '?'} km, Dauer: ${h.durationText || 'ca. 1–3 Std.'}, Schwierigkeit: ${h.difficulty || 'Familienwanderung'}.` }
+      },
+      {
+        '@type': 'Question',
+        name: `Ist ${h.name} kinderwagentauglich?`,
+        acceptedAnswer: { '@type': 'Answer', text: h.stroller ? `Ja, ${h.name} ist als kinderwagentaugliche Familienwanderung markiert.` : `Nein, diese Route wird mit dem Kinderwagen nicht empfohlen (Kraxe oder Trage mitnehmen).` }
+      },
+      {
+        '@type': 'Question',
+        name: `Wie erfolgt die ÖV-Anreise nach ${h.name}?`,
+        acceptedAnswer: { '@type': 'Answer', text: `${h.startStop ? `Start-Haltestelle: ${h.startStop}` : `Region ${h.city || cn}`}${h.endStop ? `, Ziel: ${h.endStop}` : ''}. Aktuelle SBB-Verbindungen sind direkt auf SwissForKids verlinkt.` }
+      }
+    ]
+  };
   return page({
-    title: `${h.name} – Familienwanderung${h.winter ? ' & Winterwanderung' : ''} (${h.distanceKm} km) | SwissForKids`,
-    description: `${h.name}: ${h.distanceKm} km, ${h.durationText}, ${h.difficulty}. ${h.description}`.slice(0, 155),
+    title: `${h.name} (${h.distanceKm} km${h.stroller ? ' · Kinderwagen' : ''}${h.winter ? ' · Winter' : ''}) – Familienwanderung | SwissForKids`,
+    description: `${h.name} im Kanton ${cn}: ${h.distanceKm} km, ${h.durationText}, ${h.difficulty}. Mit ÖV-Anreise, Höhenprofil & Wettercheck.`,
     canonical: `/wandern/${slug}`, h1: h.name,
     ogImage: fullImageUrl(heroImg),
-    extraSchema: hikeSchema,
-    breadcrumbs: [['Start', '/'], ['Wandern', '/wandern'], [cn, `/wandern/kanton/${slugify(cn)}`], [h.name, `/wandern/${slug}`]],
+    extraSchema: [hikeSchema, hikeFaq],
+    breadcrumbs: [['Start', '/de'], ['Wandern', '/wandern'], [cn, `/wandern/kanton/${slugify(cn)}`], [h.name, `/wandern/${slug}`]],
     body: `${heroImg ? `<p><img src="${esc(heroImg)}" alt="${esc(h.name)}" style="width:100%;max-height:360px;object-fit:cover;border-radius:12px" loading="lazy" referrerpolicy="no-referrer"></p>` : ''}
 <div class="facts">${f}</div><div class="card"><p>${esc(h.description)}</p></div>
 ${appLink('hike', h.id, 'Route, Höhenprofil & ÖV-Verbindung öffnen')}
@@ -704,11 +747,27 @@ function blogPostPage(slug, requestedLang) {
           url: seoUrl || cleanAction || `${SITE}${canonical}#rank-${it.rank}`
         };
       })
-    }
+    },
+    ...(post.items.length >= 2 ? [{
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: isDe ? `Welche sind die Top-Empfehlungen für «${post.title}»?` : `What are the top recommendations in "${post.title}"?`,
+          acceptedAnswer: { '@type': 'Answer', text: post.items.slice(0, 3).map(x => `${x.rank}. ${x.name} (${x.badge})`).join(' · ') }
+        },
+        {
+          '@type': 'Question',
+          name: isDe ? `Gibt es ÖV-Verbindungen und Kartenlinks für diese Ausflüge?` : `Are public transit directions and map links included?`,
+          acceptedAnswer: { '@type': 'Answer', text: isDe ? 'Ja, jeder Eintrag enthält den Standort, aktuelle Tipps sowie einen direkten Link auf die interaktive SwissForKids-Karte mit Live-Wetter und SBB-Haltestellen.' : 'Yes, every entry includes location details, parent tips, and a direct link to the interactive SwissForKids map with live weather and SBB stops.' }
+        }
+      ]
+    }] : [])
   ];
 
   const breadcrumbs = isDe
-    ? [['Start', '/'], ['Ratgeber & Blog', '/de/blog'], [post.title, canonical]]
+    ? [['Start', '/de'], ['Ratgeber & Blog', '/de/blog'], [post.title, canonical]]
     : [['Home', '/'], ['Family Guides & Blog', '/blog'], [post.title, canonical]];
 
   return page({
@@ -736,6 +795,87 @@ function blogPostPage(slug, requestedLang) {
   });
 }
 
+function deHomePage() {
+  const totalSpots = Object.keys(state.spotById).length;
+  const totalHikes = Object.keys(state.hikes).length;
+  const dePosts = BLOG_POSTS.filter(p => p.lang === 'de').slice(0, 6).map(p =>
+    `<li><a href="/de/blog/${esc(p.slug)}"><strong>${esc(p.title)}</strong></a> <span class="muted">(${esc(p.category)})</span></li>`
+  ).join('');
+  const topCantons = ['zuerich', 'bern', 'luzern', 'basel-stadt', 'aargau', 'st-gallen', 'zug', 'graubuenden'];
+  const cantonLinks = topCantons.map(ks => {
+    const kt = cantonKeyFromSlug(ks);
+    const cn = kt ? CANTONS[kt] : ks;
+    return `<a class="btn-sec" href="/spielplaetze/${ks}" style="margin:4px 6px 4px 0">Spielplätze ${esc(cn)}</a>`;
+  }).join('');
+  const deFaq = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'Was findet man auf SwissForKids?',
+        acceptedAnswer: { '@type': 'Answer', text: `Über ${totalSpots} Spielplätze, Schwimmbäder & Indoorspielplätze sowie ${totalHikes} Familienwanderungen in allen 26 Schweizer Kantonen – inklusive Live-Wettercheck und ÖV-Verbindungen.` }
+      },
+      {
+        '@type': 'Question',
+        name: 'Ist die Nutzung von SwissForKids kostenlos?',
+        acceptedAnswer: { '@type': 'Answer', text: 'Ja, die interaktive Karte, der Wetter-Finder, die Wanderprofile und alle Familien-Ratgeber sind komplett kostenlos nutzbar.' }
+      },
+      {
+        '@type': 'Question',
+        name: 'Gibt es auch Tipps für Regentage und Kinderwagen-Ausflüge?',
+        acceptedAnswer: { '@type': 'Answer', text: 'Ja! Es gibt eigene Verzeichnisse für Indoorspielplätze, Hallenbäder, kinderwagentaugliche Wanderungen, Winterwanderungen sowie Familiencafés mit Spielecke.' }
+      }
+    ]
+  };
+  return page({
+    lang: 'de',
+    title: `SwissForKids Schweiz (2026) – ${totalSpots}+ Spielplätze, Familienwanderungen & Badis`,
+    description: `Entdecke ${totalSpots}+ Spielplätze, ${totalHikes} Familienwanderungen, Schwimmbäder, Indoorspielplätze & Cafés mit Spielecke in der ganzen Schweiz – mit Live-Wetter & ÖV.`,
+    canonical: '/de',
+    alternates: [
+      { hreflang: 'de-CH', href: '/de' },
+      { hreflang: 'de', href: '/de' },
+      { hreflang: 'en', href: '/' },
+      { hreflang: 'x-default', href: '/' }
+    ],
+    h1: 'Familienausflüge, Spielplätze & Wanderungen in der Schweiz',
+    ogImage: `${SITE}/images/blogs/blog-spot-1.jpg`,
+    extraSchema: [
+      { '@context': 'https://schema.org', '@type': 'WebSite', name: 'SwissForKids Schweiz', url: `${SITE}/de`, inLanguage: 'de-CH' },
+      deFaq
+    ],
+    breadcrumbs: [['Start (DE)', '/de']],
+    body: `<div class="lang-switcher">
+      <span class="muted">Sprache:</span>
+      <a class="lang-pill active" href="/de">🇨🇭 Deutsch</a>
+      <a class="lang-pill" href="/">🇬🇧 English (Interactive Map)</a>
+    </div>
+    <p class="subtitle">Finde geprüfte Ausflugsziele für Kinder in deiner Nähe – inklusive Live-MeteoSchweiz-Wettercheck, Kinderwagen-Filter und SBB-Haltestellen.</p>
+    <p><a class="btn" href="/">Interaktive Schweizer Karte &amp; Wetterfinder öffnen</a> <a class="btn-sec" href="/de/blog">Alle Familien-Ratgeber (DE)</a></p>
+    <div class="card">
+      <h2 style="margin-top:0">Nach Kategorie entdecken</h2>
+      <p>
+        <a class="btn-sec" href="/spielplaetze">Spielplätze in der Schweiz</a>
+        <a class="btn-sec" href="/schwimmbaeder">Schwimmbäder &amp; Badis</a>
+        <a class="btn-sec" href="/indoor-spielplaetze">Indoorspielplätze (Regentage)</a>
+        <a class="btn-sec" href="/wandern">Alle ${totalHikes} Familienwanderungen</a>
+        <a class="btn-sec" href="/wandern/kinderwagen">Kinderwagen-Wanderungen</a>
+        <a class="btn-sec" href="/wandern/winter">Winterwanderungen</a>
+      </p>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0">Spielplätze nach Kanton</h2>
+      <p>${cantonLinks}</p>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0">Aktuelle Familien-Ratgeber</h2>
+      <ul class="list">${dePosts}</ul>
+      <p><a href="/de/blog">Alle Schweizer Familien-Ratgeber anzeigen →</a></p>
+    </div>`
+  });
+}
+
 // ---------- Routing ----------
 function render(pathname) {
   const p = decodeURIComponent(pathname).replace(/\/+$/, '') || '/';
@@ -743,6 +883,7 @@ function render(pathname) {
   if (!parts.length) return null;
   const [a, b, c] = parts;
 
+  if (a === 'de' && parts.length === 1) return deHomePage();
   if (a === 'de' && b === 'blog') {
     if (parts.length === 2) return blogHub('de');
     if (parts.length === 3) return blogPostPage(c, 'de');
@@ -796,6 +937,7 @@ function render(pathname) {
 function buildSitemapBuckets() {
   const core = [
     { loc: '/', lastmod: state.latestBlogDate },
+    { loc: '/de', lastmod: state.latestDeBlogDate },
     { loc: '/blog', lastmod: state.latestEnBlogDate }
   ];
   if (BLOG_POSTS.some(p => p.lang === 'de')) {
